@@ -4,4 +4,4 @@
 * [Hierarchical organization](Hierarchical organization)
 * [Roles](Roles)
 * [Technical specifications](Technical specifications)
-* [Manual](Manual)
+* [User guide](User guide)
