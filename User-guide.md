@@ -1,7 +1,7 @@
 The SWAD platform aims to achieve its objectives by providing the features listed below, grouped into 12 groups (tabs):
 
 * First tab, one of the following 6:
-    * System: Global configuration and administration of countries
+    * **System**: Global configuration and administration of countries
         * search institutions, centres, degrees, courses, users and documents
         * listing and editing countries
         * list of pending institutions, centres, degrees and courses
@@ -11,26 +11,26 @@ The SWAD platform aims to achieve its objectives by providing the features liste
         * listing and editing banners
         * listing and editing institutional links
         * listing and editing [plugins](http://openswad.org/ws/)
-    * Country: Management of institutions of the selected country
+    * **Country**: Management of institutions of the selected country
         * search institutions, centres, degrees, courses, users and documents
         * information about the selected country
         * listing and editing institutions of the selected country
-    * Institution: Management of centres of the selected institution
+    * **Institution**: Management of centres of the selected institution
         * search institutions, centres, degrees, courses, users and documents
         * information about the selected institution
         * listing and editing centres of the selected institution
         * listing and editing departments of the selected institution
         * listing and editing places (campuses) of the selected institution
         * listing and editing holidays in the campuses of the selected institution
-    * Centre: Management of degrees of the selected centre
+    * **Centre**: Management of degrees of the selected centre
         * search institutions, centres, degrees, courses, users and documents
         * information about the selected centre
         * listing and editing degrees of the selected centre
-    * Degree: Management of courses of the selected degree
+    * **Degree**: Management of courses of the selected degree
         * search institutions, centres, degrees, courses, users and documents
         * information about the selected degree
         * listing and editing courses of the selected degree
-    * Course: Information and documentation of the selected course
+    * **Course**: Information and documentation of the selected course
         * search institutions, centres, degrees, courses, users and documents
         * information about the selected course
         * teaching guide of the course
@@ -41,7 +41,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
         * bibliography
         * FAQ (Frequently Asked Questions)
         * links
-* Second tab, Assessment: Evaluation of students in the selected subject
+* Second tab, **Assessment**: Evaluation of students in the selected subject
     * information on the evaluation system
     * management of assignments
     * uploading assignments and other works
@@ -51,7 +51,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * exam announcements
     * individualized marks
     * student record card in the course
-* Third tab, Users: Information and group management of groups and users
+* Third tab, **Users**: Information and group management of groups and users
     * enrolment in groups
     * management of types of groups and groups
     * lists and record cards of guests
@@ -63,18 +63,18 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * management of requests for registration
     * user administration
     * lists of connected users
-* Fourth tab, Social: Social networks, forums, chat
-    * social network (timeline)
+* Fourth tab, **Social**: Social networks, forums, chat
+    * social network (time line)
     * social network (users' public profiles)
     * discussion forums
     * chat
-* Fifth tab, Messages: Communication between users
+* Fifth tab, **Messages**: Communication between users
     * event notifications to users
     * global announcements
     * notices
     * internal web messaging between users of the platform
     * email sending to students
-* Sixth tab, Statistics: Statistics and monitoring of visits
+* Sixth tab, **Statistics**: Statistics and monitoring of visits
     * surveys
     * big figures (system utilization)
     * stats on degrees
@@ -85,7 +85,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * global access statistics
         * query by user, date, time, action, degree, course,...
         * clicks in real time
-* Seventh tab, Profile: Personal information of the user identified
+* Seventh tab, **Profile**: Personal information of the user identified
     * sign up
     * login and logout
     * changing role
