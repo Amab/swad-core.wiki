@@ -13,4 +13,6 @@ new one in [PROFILE > Account](PROFILE Account).
 
 2. From a page with a direct access to a specific course within SWAD.
 
+    Example: https://openswad.org/es?crs=49
+   
     In this case you can directly enter a course within SWAD from a page containing a suitable link. If you are a teacher and want to get the link to your course, you have to select the course and copy the link in [SUBJECT > Information](SUBJECT Information) > Shortcut.
