@@ -1,6 +1,6 @@
 Access to platform SWAD can be performed:
 
-1. Directly without specifying a course.
+1. **Without specifying a course**.
 
     Examples: https://openswad.org/ or https://swad.ugr.es/
     
@@ -11,7 +11,7 @@ Access to platform SWAD can be performed:
     If you've never used SWAD, try to log in with your ID and without password (maybe a teacher or administrator has enrolled you). If you are sure that there's no account for you, you can create a
 new one in [PROFILE > Account](PROFILE Account).
 
-2. From a page with a direct access to a specific course within SWAD.
+2. From a page with a **direct link to a specific course** within SWAD.
 
     Example: https://openswad.org/es?crs=49
    
