@@ -87,7 +87,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
         * clicks in real time
 * Seventh tab, **Profile**: Personal information of the user identified
     * sign up
-    * login and logout
+    * [log in](Session > Log in) and log out
     * changing role
     * list of courses
     * time table
