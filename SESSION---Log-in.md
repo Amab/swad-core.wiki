@@ -1,0 +1,16 @@
+Access to platform SWAD can be performed:
+
+1. Directly without specifying a course.
+
+    Examples: https://openswad.org/ or https://swad.ugr.es/
+    
+    SWAD will ask you:
+    1. @nickname or email or ID/passport
+    2. password
+
+    If you've never used SWAD, try to log in with your ID and without password (maybe a teacher or administrator has enrolled you). If you are sure that there's no account for you, you can create a
+new one in [PROFILE > Account](PROFILE > Account).
+
+2. From a page with a direct access to a specific course within SWAD.
+
+    In this case you can directly enter a course within SWAD from a page containing a suitable link. If you are a teacher and want to get the link to your course, you have to select the course and copy the link in [SUBJECT > Information](SUBJECT > Information) > Shortcut.
