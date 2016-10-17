@@ -57,7 +57,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * lists and record cards of guests
     * lists and record cards of students
     * editing fields of custom record cards
-    * attendance control
+    * [attendance control](USERS Attendance)
     * lists, record cards and scheduling of tutorials of teachers
     * lists of administrators
     * management of requests for registration
