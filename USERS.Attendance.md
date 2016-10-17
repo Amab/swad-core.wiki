@@ -1,4 +1,4 @@
-How to control users' attendance using SWAD?
+**How to control users' attendance using SWAD?**
 
 1. Choose one of your courses.
 2. Go to USERS > Attendance.
@@ -8,7 +8,7 @@ How to control users' attendance using SWAD?
 6. Finally click "Save".
 
 
-How to control users' attendance using SWADroid?
+**How to control users' attendance using SWADroid?**
 
 1. You need to have installed the [app SWADroid](https://play.google.com/store/apps/details?id=es.ugr.swad.swadroid) in your Android device (phone or tablet).
 2. Before the roll call you must create an event in SWAD (web) within USERS > Attendance.
