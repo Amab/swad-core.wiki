@@ -57,7 +57,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * lists and record cards of guests
     * lists and record cards of students
     * editing fields of custom record cards
-    * [attendance control](USERS Attendance)
+    * [attendance control](USERS.Attendance)
     * lists, record cards and scheduling of tutorials of teachers
     * lists of administrators
     * management of requests for registration
@@ -87,7 +87,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
         * clicks in real time
 * Seventh tab, **Profile**: Personal information of the user identified
     * sign up
-    * [log in](PROFILE Log in) and log out
+    * [log in](PROFILE.Login) and log out
     * changing role
     * list of courses
     * time table
