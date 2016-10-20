@@ -32,7 +32,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
         * listing and editing courses of the selected degree
     * **Course**: Information and documentation of the selected course
         * search institutions, centres, degrees, courses, users and documents
-        * information about the selected course
+        * [information](COURSE.Information) about the selected course
         * teaching guide of the course
         * agenda / program of lectures and practicals
         * documents (notes, presentations, problems,...)
