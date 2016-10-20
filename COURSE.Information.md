@@ -42,4 +42,6 @@ The COURSE > Information option displays information about the selected course, 
 
         Number of quality indicators (0 to 5) fulfilled by the course.
 
+   The _Print_ icon at the top left of the box shows a printable version of this table, including a QR code associated to the course.
+
 2. The **second box shows a wider textual information**, editable by teachers.
