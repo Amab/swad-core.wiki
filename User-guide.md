@@ -13,18 +13,18 @@ The SWAD platform aims to achieve its objectives by providing the features liste
         * listing and editing [plugins](http://openswad.org/ws/)
     * **Country**: Management of institutions of the selected country
         * search institutions, centres, degrees, courses, users and documents
-        * information about the selected country
+        * [information](COUNTRY.Information) about the selected country
         * listing and editing institutions of the selected country
     * **Institution**: Management of centres of the selected institution
         * search institutions, centres, degrees, courses, users and documents
-        * information about the selected institution
+        * [information](INSTITUTION.Information) about the selected institution
         * listing and editing centres of the selected institution
         * listing and editing departments of the selected institution
         * listing and editing places (campuses) of the selected institution
         * listing and editing holidays in the campuses of the selected institution
     * **Centre**: Management of degrees of the selected centre
         * search institutions, centres, degrees, courses, users and documents
-        * information about the selected centre
+        * [information](CENTRE.Information) about the selected centre
         * listing and editing degrees of the selected centre
     * **Degree**: Management of courses of the selected degree
         * search institutions, centres, degrees, courses, users and documents
