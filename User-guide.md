@@ -52,8 +52,8 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * individualized marks
     * student record card in the course
 * Third tab, **Users**: Information and group management of groups and users
-    * enrolment in groups
-    * management of types of groups and groups
+    * enrolment in [groups](USERS.Groups)
+    * management of [types of groups and groups](USERS.Groups)
     * lists and record cards of guests
     * lists and record cards of students
     * editing fields of custom record cards
