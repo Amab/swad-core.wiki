@@ -27,7 +27,7 @@ The DEGREE > Information option displays a table with basic information about th
 * _Web_
 
     Link to the external website of the degree.
-    Editable by centre administrators, institution administrators and system administrators.
+    Editable by degree administrators, centre administrators, institution administrators and system administrators.
 
 * _Shortcut_
 
