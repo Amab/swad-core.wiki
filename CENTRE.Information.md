@@ -21,7 +21,7 @@ The CENTRE > Information option displays a table with basic information about th
 * _Photo attribution_
 
     Text with photo attribution.
-    Editable by centre administrators, institution administrators and system administrators:
+    Editable by centre administrators, institution administrators and system administrators.
 
 * _Institution_
 
@@ -41,7 +41,7 @@ The CENTRE > Information option displays a table with basic information about th
 * _Web_
 
     Link to the external website of the centre.
-    Editable by institution administrators and system administrators.
+    Editable by centre administrators, institution administrators and system administrators.
 
 * _Shortcut_
 
