@@ -11,7 +11,7 @@
     * Once types of group are created, create groups (USERS > Groups > Edit). Examples: A, B, 1, 2, Mondays 13-15h.
        * You can limit the number of students.
        * You can open groups for the students to sign up.
-       * You can enable file areas for groups.
+       * You can enable file areas (for [documents](COURSE.Documents), [private](COURSE.Private) or [shared](COURSE.Shared) files) for groups.
     * Once the groups are created, you should register in some of them:
        * To set a list of default groups to list students.
        * To enrol students into groups.
