@@ -22,21 +22,28 @@ The SWAD platform aims to achieve its objectives by providing the features liste
         * listing and editing departments of the selected institution
         * listing and editing places (campuses) of the selected institution
         * listing and editing holidays in the campuses of the selected institution
+        * [documents](INSTITUTION.Documents) uploaded by institution administrators
+        * [shared files](INSTITUTION.Shared) between students, teachers and administrators
     * **Centre**: Management of degrees of the selected centre
         * search institutions, centres, degrees, courses, users and documents
         * [information](CENTRE.Information) about the selected centre
         * listing and editing degrees of the selected centre
+        * [documents](CENTRE.Documents) uploaded by centre administrators
+        * [shared files](CENTRE.Shared) between students, teachers and administrators
     * **Degree**: Management of courses of the selected degree
         * search institutions, centres, degrees, courses, users and documents
         * [information](DEGREE.Information) about the selected degree
         * listing and editing courses of the selected degree
+        * [documents](DEGREE.Documents) uploaded by degree administrators
+        * [shared files](DEGREE.Shared) between students, teachers and administrators
     * **Course**: Information and documentation of the selected course
         * search institutions, centres, degrees, courses, users and documents
         * [information](COURSE.Information) about the selected course
         * teaching guide of the course
         * agenda / program of lectures and practicals
-        * documents (notes, presentations, problems,...)
-        * shared files between students and teachers
+        * [documents](COURSE.Documents) (notes, presentations, problems,...)
+        * [private files](COURSE.Private) (only for teachers)
+        * [shared files](COURSE.Shared) between students and teachers
         * class schedule
         * bibliography
         * FAQ (Frequently Asked Questions)
