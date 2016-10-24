@@ -2,7 +2,7 @@ The CENTRE > Information option displays a table with basic information about th
 
 * _Logo_
 
-    Photo of the centre.
+    Logo of the centre.
     Editable by centre administrators, institution administrators and system administrators:
 
     * Mandatory file format: _png_.
