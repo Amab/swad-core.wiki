@@ -2,19 +2,23 @@ The DEGREE > Information option displays a table with basic information about th
 
 * _Centre_
 
+    Centre to which the degree belongs.
     Editable by institution administrators and system administrators.
 
 * _Degree_
 
-    Full name of the degree
+    Full name of the degree.
+    Editable by centre administrators, institution administrators and system administrators.
 
 * _Short name_
 
-    Short name of the degree
+    Short name of the degree.
+    Editable by centre administrators, institution administrators and system administrators.
 
 * _Web_
 
     Link to the external website of the degree.
+    Editable by centre administrators, institution administrators and system administrators.
 
 * _Shortcut_
 
