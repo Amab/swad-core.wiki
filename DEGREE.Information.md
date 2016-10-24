@@ -1,5 +1,14 @@
 The DEGREE > Information option displays a table with basic information about the selected degree, automatically generated, with the following items:
 
+* _Logo_
+
+    Logo of the degree.
+    Editable by degree administrators, centre administrators, institution administrators and system administrators:
+
+    * Mandatory file format: _png_.
+    * Recommended background: transparent.
+    * Mandatory image resolution: 64x64 pixels.
+
 * _Centre_
 
     Centre to which the degree belongs.
