@@ -97,5 +97,5 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * selection of the institution, centre and department
     * websites and social networking
     * personal preferences
-    * briefcase (personal virtual drive)
+    * [briefcase](PROFILE.Briefcase) (personal virtual drive)
     * frequent actions
