@@ -1,4 +1,4 @@
-The SWAD platform aims to achieve its objectives by providing the features listed below, grouped into 12 groups (tabs):
+The SWAD platform aims to achieve its objectives by providing the features listed below, grouped into 7 groups (tabs):
 
 * First tab, one of the following 6:
     * **System**: Global configuration and administration of countries
