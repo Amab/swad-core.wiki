@@ -8,6 +8,7 @@ Depending on your role, you could copy-paste to/from:
 * [DEGREE > Documents](DEGREE.Documents)
 * [DEGREE > Shared](DEGREE.Shared)
 * [COURSE > Documents](COURSE.Documents)
+* [COURSE > Private](COURSE.Private)
 * [COURSE > Shared](COURSE.Shared)
 * [ASSESSMENT > Works](ASSESSMENT.Works)
 * [ASSESSMENT > Marks](ASSESSMENT.Marks)
