@@ -50,13 +50,13 @@ The SWAD platform aims to achieve its objectives by providing the features liste
         * links
 * Second tab, **Assessment**: Evaluation of students in the selected subject
     * information on the evaluation system
-    * management of assignments
+    * management of [assignments](ASSESSMENT.Works)
     * uploading assignments and other works
     * review of assignments and other works submitted by students
     * self-assessment tests
     * academic calendar
     * exam announcements
-    * individualized marks
+    * individualized [marks](ASSESSMENT.Marks)
     * student record card in the course
 * Third tab, **Users**: Information and group management of groups and users
     * enrolment in [groups](USERS.Groups)
