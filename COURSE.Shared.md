@@ -1,0 +1,1 @@
+Sometimes there are documents and files in COURSE > Shared (editable by teachers and students), where students can upload files that will be visible by other students. In some courses there are documents and shared files for [groups](USERS.Groups).
