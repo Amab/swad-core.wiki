@@ -21,7 +21,7 @@ To **create** a new survey, you must click on the plus icon at the top left of t
 
 When you fill in the fields, you must press the button "Create survey". The new survey will be listed.
 
-To **add questions** to the survey, you must click on the survey title to view the survey and then click on the plus icon at the top left of the box "Questions". A form appears with the following fields:
+To **add questions** to the survey, you must click on the survey title to view the survey. Then you must click on the plus icon at the top left of the box "Questions" or the button "New question". A form appears with the following fields:
 
 * Stem. Wording of the question.
 * Type:
