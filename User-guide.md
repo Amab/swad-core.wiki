@@ -82,7 +82,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * internal web messaging between users of the platform
     * email sending to students
 * Sixth tab, **Statistics**: Statistics and monitoring of visits
-    * surveys
+    * [surveys](STATS.Surveys)
     * big figures (system utilization)
     * stats on degrees
     * course indicators
