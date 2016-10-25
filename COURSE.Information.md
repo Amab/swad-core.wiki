@@ -2,44 +2,25 @@ The COURSE > Information option displays information about the selected course, 
 
 1. The **first box shows a table with basic information** about the course, automatically generated, with the following items:
 
-    * _Degree_
-
+    * _Degree_.
         Editable by centre administrators, institution administrators and system administrators.
-
-    * _Course_
-
+    * _Course_.
         Full name of the course
-
-    * _Short name_
-
+    * _Short name_.
         Short name of the course
-
-    * _Year or semester_
-
+    * _Year or semester_.
         Editable by teachers, degree administrators, centre administrators, institution administrators and system administrators.
-
-    * _Institutional code_
-
+    * _Institutional code_.
         Optional. Editable by teachers, degree administrators, centre administrators, institution administrators and system administrators.
-
-    * _Internal code_
-
+    * _Internal code_.
         Automatically generated when the course was created.
-
-    * _Shortcut_
-
+    * _Shortcut_.
         Direct link to the course inside SWAD. You can copy this link and put it in an external web page to enter directly to the course.
-
-    * _Teachers_
-
+    * _Teachers_.
         Current number of teachers registered in the course.
-
-    * _Students_
-
+    * _Students_.
         Current number of teachers registered in the course.
-
-    * _Indicators_
-
+    * _Indicators_.
         Number of quality indicators (0 to 5) fulfilled by the course.
 
    The _Print_ icon at the top left of the box shows a printable version of this table, including a QR code associated to the course.
