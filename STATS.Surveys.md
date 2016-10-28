@@ -5,9 +5,12 @@ If you are inside a course, you can choose to list either the surveys for the gr
 To **create** a new survey, you must click on the plus icon at the top left of the box or the button "New survey". A form appears with the following fields:
 
 * _Scope_. What users will see the survey.
-    * Any user (scope = System)
-    * Users from current degree
-    * Users from current course
+    * _System_. Any user
+    * _Country_. Users from courses in current country
+    * _Institution_. Users from courses in current institution
+    * _Centre_. Users from courses in current centre
+    * _Degree_. Users from courses in current degree
+    * _Course_. Users from current course
 * _Title_. A title for the survey.
 * _Start date_. Date and time when at which the survey will begin to be available.
 * _End date_. Date and time when at which the survey will be unavailable.
@@ -15,7 +18,7 @@ To **create** a new survey, you must click on the plus icon at the top left of t
 * _Users_. What users will see the survey (not exclusive):
     * students
     * teachers
-* _Groups_. What users will see the survey:
+* _Groups_. Only if the scope is _course_. What users will see the survey:
     * The whole course
     * Only selected groups
 
