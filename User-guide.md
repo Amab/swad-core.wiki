@@ -58,7 +58,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * exam announcements
     * individualized [marks](ASSESSMENT.Marks)
     * student record card in the course
-* Third tab, **USERS**: Information and group management of groups and users
+* Third tab, **USERS**: Information and management of groups and users
     * enrolment in [groups](USERS.Groups)
     * management of [types of groups and groups](USERS.Groups)
     * lists and record cards of guests
