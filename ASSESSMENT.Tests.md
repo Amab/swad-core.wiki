@@ -28,10 +28,6 @@ Once completed the test, the student may receive feedback on his/her answers and
 * _High_: the correct answer is displayed on each question
 * _Maximum_: show feedback text
 
-## Results of tests
-
-Teachers can see students exams by clicking on "**Results tests**". After selecting students, a list will appear with all exams and the teacher can examine the results and details of only those exams that the student has marked with "Allow teachers to consult this exam".
-
 ## Grade calculation
 
 For the types of answers T / F, single choice and multiple choice, the rating calculation aims the student to obtain a 0 score when choosing random answers. For a given question, if _N_ is the number of answers (SWAD forces _N_ >= 2), _T_ the number of answers declared as true by the teacher (SWAD forces _T_ >= 1), _F_ the number of answers declared false (_F_ = _N_ - _T_), _H_ the number of hits or correct answers by the student and _E_ the number of errors, the expressions used to calculate the score or result _R_ of the question are:
@@ -41,6 +37,10 @@ For the types of answers T / F, single choice and multiple choice, the rating ca
     * In unique choice answers, _T_ = 1 and _N_ >= 2, so _R_ = _H_ - _E_/(_N_ - 1) 
 * If T = N (all answers are true, only possible in multiple choice answers)
     * _R_ = _H_/_N_ = _H_/_T_
+
+## Results of tests
+
+Teachers can see students exams by clicking on "**Results tests**". After selecting students, a list will appear with all exams and the teacher can examine the results and details of only those exams that the student has marked with "Allow teachers to consult this exam".
 
 # Editing test questions
 
