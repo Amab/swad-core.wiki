@@ -17,6 +17,10 @@ Initially, the student must choose:
 
 SWAD choose random questions from the chosen tags and presents an exam to the student. SWAD incorporates a mechanism to prevent students repeating again and again the same test by pressing the back button of the browser. Once a student has answered a test and this has been evaluated, if he/she returns back to the previous page in the browser and try to reevaluate the same test, the action is denied.
 
+Once the student have finished answering the exam, he/she can optionally activate "Allow teachers to consult this exam" (if so, teachers can see the results and details of the exam). Finally, the student must click "**Done; assess exam**" for the test to be corrected and stored.
+
+Teachers can see students exams by clicking on "**Results tests**". After selecting students, a list will appear with all exams and the teacher can examine the results and details of only those exams that the student has marked with "Allow teachers to consult this exam".
+
 ## Feedback
 
 Once completed the test, the student may receive feedback on his/her answers and the correct answers. Teachers can choose from **five types of feedback** for the student:
