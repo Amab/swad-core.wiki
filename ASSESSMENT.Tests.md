@@ -19,8 +19,6 @@ SWAD choose random questions from the chosen tags and presents an exam to the st
 
 Once the student have finished answering the exam, he/she can optionally activate "Allow teachers to consult this exam" (if so, teachers can see the results and details of the exam). Finally, the student must click "**Done; assess exam**" for the test to be corrected and stored.
 
-Teachers can see students exams by clicking on "**Results tests**". After selecting students, a list will appear with all exams and the teacher can examine the results and details of only those exams that the student has marked with "Allow teachers to consult this exam".
-
 ## Feedback
 
 Once completed the test, the student may receive feedback on his/her answers and the correct answers. Teachers can choose from **five types of feedback** for the student:
@@ -29,6 +27,10 @@ Once completed the test, the student may receive feedback on his/her answers and
 * _Medium_: the score of each question is shown, but not the correct answer
 * _High_: the correct answer is displayed on each question
 * _Maximum_: show feedback text
+
+## Results of tests
+
+Teachers can see students exams by clicking on "**Results tests**". After selecting students, a list will appear with all exams and the teacher can examine the results and details of only those exams that the student has marked with "Allow teachers to consult this exam".
 
 ## Grade calculation
 
@@ -77,6 +79,149 @@ By clicking on _Edit_ icon on the top left corner of the box, a form appears in 
 By clicking on "Show questions" button, a list appears. The teacher can **delete** or **re-edit** (change) any of the questions from the list by clicking on the corresponding icons. In the case of unique or multiple choice answer, you are also allowed to choose whether to **shuffle** the order of the answers.
 
 By default, the questions are listed in alphabetical order by the stem. They can also be sorted by the number of times they have been answered, and by the mean score. The latter criterion allows the teacher to identify the difficulty of the questions or possible errors in the wording or the answers. For the average score, SWAD stored for each question the total score and the number of times it has been answered.
+
+## Exporting / importing test questions
+
+When the teacher is editing one or more questions, he/she can export them to an XML file by clicking on "Export questions". To import questions from an XML file, he/she can click on "Import questions". This allows the teacher to copy questions from one course to another.
+
+The following is an example of XML file with multiple questions:
+
+```
+<?xml version="1.0" encoding="windows-1252"?>
+<test>
+
+<question type="uniqueChoice">
+<tags>
+<tag>Viajes espaciales</tag>
+</tags>
+<stem>&#191;Cuál de los siguientes módulos lunares no alunizó?</stem>
+<feedback>Todas las respuestas corresponden a módulos que alunizaron en las misiones Apolo 11 a Apolo 17, excepto el módulo Aquarius, de la misión Apolo 13, que no alunizó.</feedback>
+<answer shuffle="yes">
+<option correct="no">
+<text>Eagle</text>
+<feedback>Incorrecto. El Eagle alunizó en la misión Apolo 11.</feedback>
+</option>
+<option correct="no">
+<text>Intrepid</text>
+<feedback>Incorrecto. El Intrepid alunizó en la misión Apolo 12.</feedback>
+</option>
+<option correct="yes">
+<text>Aquarius</text>
+<feedback>Correcto. El Aquarius era el módulo de mando de la misión Apolo 13, que no alunizó.</feedback>
+</option>
+<option correct="no">
+<text>Antares</text>
+<feedback>Incorrecto. El Antares alunizó en la misión Apolo 14.</feedback>
+</option>
+<option correct="no">
+<text>Falcon</text>
+<feedback>Incorrecto. El Falcon alunizó en la misión Apolo 15.</feedback>
+</option>
+<option correct="no">
+<text>Orion</text>
+<feedback>Incorrecto. El Orion alunizó en la misión Apolo 16.</feedback>
+</option>
+<option correct="no">
+<text>Challenger</text>
+<feedback>Incorrecto. El Challenger alunizó en la misión Apolo 17.</feedback>
+</option>
+</answer>
+</question>
+
+<question type="text">
+<tags>
+<tag>Cultura general sobre astronomía</tag>
+<tag>Viajes espaciales</tag>
+</tags>
+<stem>&#191;Cuál es el nombre de la primera misión espacial tripulada que alunizó con éxito?</stem>
+<feedback>El Apolo 11 fue la primera misión tripulada en llegar a la superficie de la Luna. La tripulación del Apolo 11 estaba compuesta por el comandante de la misión Neil A. Armstrong; Edwin E. Aldrin Jr., piloto del LEM, apodado Buzz; y Michael Collins, piloto del módulo de mando. El comandante Neil Armstrong fue el primer ser humano que pisó la superficie de la Luna el 21 de julio de 1969 a las 2:56 &#40;hora internacional UTC&#41; al sur del Mar de la Tranquilidad, seis horas y media después de haber alunizado.</feedback>
+<answer>
+<option>
+<text>Apolo 11</text>
+<feedback>En español y números arábigos</feedback>
+</option>
+<option>
+<text>Apolo XI</text>
+<feedback>En español y números romanos</feedback>
+</option>
+<option>
+<text>Apollo 11</text>
+<feedback>En inglés y números arábigos</feedback>
+</option>
+<option>
+<text>Apollo XI</text>
+<feedback>En inglés y números romanos</feedback>
+</option>
+</answer>
+</question>
+
+<question type="multipleChoice">
+<tags>
+<tag>Viajes espaciales</tag>
+</tags>
+<stem>&#191;Cuáles de los siguientes astronautas pisaron la Luna?</stem>
+<feedback>De los cuatro, Armstrong y Aldrin pisaron la Luna en la misión Apolo 11.
+Collins se quedó en el módulo de mando de la misma misión Apolo 11, orbitando la Luna. Lovell fue el comandante de la misión Apolo 13, que no llegó a alunizar.</feedback>
+<answer shuffle="yes">
+<option correct="yes">
+<text>Neil A. Armstrong</text>
+<feedback>Neil Alden Armstrong fue el primer ser humano en pisar la Luna el 21 de julio de 1969, en la misión Apolo 11.</feedback>
+</option>
+<option correct="yes">
+<text>Edwin E. Aldrin</text>
+<feedback>Buzz Aldrin fue la segunda persona en pisar la Luna en la misión Apolo 11.</feedback>
+</option>
+<option correct="no">
+<text>Michael Collins</text>
+<feedback>En julio de 1969, Collins, como miembro de la misión lunar Apolo 11, pilotó el módulo de mando &#34;Columbia&#34;, mientras Neil Armstrong y Edwin E. Aldrin realizaban el primer alunizaje.</feedback>
+</option>
+<option correct="no">
+<text>James A. Lovell</text>
+<feedback>James Arthur Lovell fue el comandante que trajo de vuelta a salvo a la averiada nave Apolo 13.</feedback>
+</option>
+</answer>
+</question>
+
+<question type="int">
+<tags>
+<tag>Cultura general sobre astronomía</tag>
+<tag>Viajes espaciales</tag>
+</tags>
+<stem>&#191;Cuántos hombres han pisado la Luna?</stem>
+<feedback>12 hombres han pisado la Luna, 2 en cada una de las 6 misiones Apolo de la NASA que alunizaron con éxito:
+Apolo 11: Neil Armstrong &#40;1&#186;&#41; y Edwin E. Aldrin &#40;2&#186;&#41;
+Apolo 12: Charles Conrad &#40;3&#186;&#41; y Alan L. Bean &#40;4&#186;&#41;
+Apolo 14: Alan B. Shephard &#40;4&#186;&#41; y Edgar Mitchell &#40;6&#186;&#41;
+Apolo 15: David Scott &#40;7&#186;&#41; y James B. Irwin &#40;8&#186;&#41;
+Apolo 16: John Young &#40;9&#186;&#41; y Charles Duke &#40;10&#186;&#41;
+Apolo 17: Eugene Cernan &#40;11&#186;&#41; y Harrison Schmitt &#40;12&#186;&#41;</feedback>
+<answer>12</answer>
+</question>
+
+<question type="float">
+<tags>
+<tag>Cultura general sobre astronomía</tag>
+</tags>
+<stem>&#191;Qué distancia aproximada, en km, hay entre la Tierra y la Luna?</stem>
+<feedback>La distancia entre la Tierra y la Luna varia desde 356400 km a 406700 km, aproximadamente.</feedback>
+<answer>
+<lower>356400</lower>
+<upper>406700</upper>
+</answer>
+</question>
+
+<question type="TF">
+<tags>
+<tag>Cultura general sobre astronomía</tag>
+<tag>Viajes espaciales</tag>
+</tags>
+<stem>El hombre llegó a la Luna por primera vez en el año 1969.</stem>
+<feedback>El enunciado es verdadero. El comandante Neil Armstrong, en la misión Apolo 11, fue el primer ser humano que pisó la superficie de la Luna el 21 de julio de 1969 a las 2:56 &#40;hora internacional UTC&#41; al sur del Mar de la Tranquilidad, seis horas y media después de haber alunizado.</feedback>
+<answer>true</answer>
+</question>
+
+</test>
+```
 
 # Configuring tests
 
