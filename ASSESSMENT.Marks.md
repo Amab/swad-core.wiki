@@ -11,7 +11,7 @@ Using a detailed spreadsheet offers several advantages:
 * The sum of the scores of each section is performed by the spreadsheet itself, avoiding errors, and even allowing automatic assignment of the final grade by formulas. Obviously, a complex design requires a lot of initial work, but the result is reusable in subsequent courses.
 * Finally, each student knows the result obtained in each section.
 
-# Marks files management
+# Management of marks files
 
 Teachers can send multiple files with the scores of all students (eg. a file for test scores, one for the regular exam, one for a special exam, etc.). Files can be organized into folders (eg. a folder for each group, for each teacher, etc.).
 
