@@ -2,7 +2,7 @@ The option **Activity** (public activity / timeline) allows you to see a "timeli
 
 In the **timeline**, you will see:
 
-* Public social messages
+* Public social posts
 * Public social comments
 
 and also links to:
@@ -13,6 +13,14 @@ and also links to:
 * Yellow notices.
 
 from the users you follow.
+
+It is possible to mention users in social posts and comments by writing their nicknames preceded by @.
+
+There are four types of notifications related to public activity (timeline):
+* New comments to my social posts	
+* New favourite to my social posts	
+* New sharings of my social posts	
+* New mentions
 
 To **follow** a particular user you have to access to his/her public profile by clicking on his/her photo or writing his/her @nickname in [SOCIAL > Profiles](SOCIAL.Profiles), provided that the user has given permission to you to see his/her profile, according to his/her privacy level chosen in [PROFILE > Preferences > Privacy > Public Profile](PROFILE.Preferences). There are four options of privacy:
 
