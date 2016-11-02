@@ -12,8 +12,8 @@ To **create** a new survey, you must click on the plus icon at the top left of t
     * _Degree_. Users from courses in current degree
     * _Course_. Users from current course
 * _Title_. A title for the survey.
-* _Start date_. Date and time when at which the survey will begin to be available.
-* _End date_. Date and time when at which the survey will be unavailable.
+* _Start date_. Date and time when the survey will begin to be available.
+* _End date_. Date and time when the survey will be unavailable.
 * _Description_. Optional brief description about the survey.
 * _Users_. What users will see the survey (not exclusive):
     * students
