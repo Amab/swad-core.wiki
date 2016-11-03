@@ -3,7 +3,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
 * First tab, one of the following 6:
     * **SYSTEM**: Global configuration and administration of countries
         * search institutions, centres, degrees, courses, users and documents
-        * listing and editing countries
+        * listing and editing [countries](SYSTEM.Countries)
         * list of pending institutions, centres, degrees and courses
         * removing old unused courses
         * listing and editing types of degrees
