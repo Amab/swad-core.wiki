@@ -28,4 +28,4 @@ The platform suggests 9 random users to follow, chosen from:
         * System (any logged user)
         * World (worldwide)
 
-You can update the list of users to follow by clicking the "Update" button in the upper left corner of the box. To follow a user you can click on the "Follow" icon (a user with a plus symbol) next to the user.
+You can update the list of users to follow by clicking the _Update_ icon in the upper left corner of the box. To follow a user you can click on the _Follow_ icon (a user with a plus symbol) next to the user.
