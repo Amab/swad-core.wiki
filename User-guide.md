@@ -18,7 +18,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * **INSTITUTION**: Management of centres of the selected institution
         * search institutions, centres, degrees, courses, users and documents
         * [information](INSTITUTION.Information) about the selected institution
-        * listing and editing centres of the selected institution
+        * listing and editing [centres](INSTITUTION.Centres) of the selected institution
         * listing and editing departments of the selected institution
         * listing and editing places (campuses) of the selected institution
         * listing and editing holidays in the campuses of the selected institution
