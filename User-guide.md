@@ -72,7 +72,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * lists of connected users
 * Fourth tab, **SOCIAL**: Social networks, forums, chat
     * [public activity](SOCIAL.Activity) (social network timeline)
-    * users' public profiles
+    * users' [public profiles](SOCIAL.Profiles)
     * [discussion forums](SOCIAL.Forums)
     * chat
 * Fifth tab, **MESSAGES**: Communication between users
