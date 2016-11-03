@@ -14,7 +14,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * **COUNTRY**: Management of institutions of the selected country
         * search institutions, centres, degrees, courses, users and documents
         * [information](COUNTRY.Information) about the selected country
-        * listing and editing institutions of the selected country
+        * listing and editing [institutions](COUNTRY.Institutions) of the selected country
     * **INSTITUTION**: Management of centres of the selected institution
         * search institutions, centres, degrees, courses, users and documents
         * [information](INSTITUTION.Information) about the selected institution
