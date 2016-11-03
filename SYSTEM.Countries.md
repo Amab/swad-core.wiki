@@ -18,11 +18,11 @@ At the end of the list an interactive map is displayed with the number of users 
 
 Only system administrators can edit countries by clicking on the _Edit_ icon in the upper left corner of the box.
 
-First SWAD shows a form to create a new country, with the following fields:
+First SWAD shows a form to **create a new country**, with the following fields:
 
 * [Numeric code ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_numeric).
 * [Alphabetic code ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).
 * Name (one entry per language): name of the country in each language.
 * WWW (one entry per language): links to the [Wikipedia](https://www.wikipedia.org/) pages of the country in each language.
 
-Below that box it is offered a list with all current countries where system administrators can edit the name and WWW fields and eliminate those countries that do not have any institution and any user.
+Below that box it is offered a **list with all current countries** where system administrators can edit the name and WWW fields and eliminate those countries that do not have any institution and any user.
