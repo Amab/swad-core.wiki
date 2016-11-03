@@ -18,7 +18,7 @@ The platform suggests 9 random users to follow, chosen from:
         * System (any logged user)
         * World (worldwide)
     * Users who share any course with me, not yet followed by me, and whose privacy is one of:
-        * Course (users with whom he/she share courses)
+        * Course (users with whom he/she shares courses)
         * System (any logged user)
         * World (worldwide)
     * Users who share any course with me with another role, not yet followed by me, and whose privacy is:
