@@ -23,6 +23,6 @@ First SWAD shows a form to **create a new centre**, with the following fields:
 * Full name of the centre.
 * WWW: full URL, including http:// or https://
 
-When a user creates a new centre, the centre goes to status _Pending_, which means "pending review", although it is fully usable. System administrators can visit [SYSTEM > Pending](SYSTEM.Pending) to check for countries with institutions that are pending review.
+When a user creates a new centre, the centre goes to status _Pending_, which means "pending review", although it is fully usable. System administrators can visit [SYSTEM > Pending](SYSTEM.Pending) to check for institutions with centres that are pending review.
 
 Below that box it is offered a **list with all current centres** in the selected institution where institution administrators and system administrators can edit places, names and WWW fields and eliminate those centres that do not have any degree and any user. An institution administrator or system administrator can also activate pending centres after fixing errors and checking them. If the creator of the centres is not an institution administrator or system administrator, he/she can still continue editing the centre while it is in the _pending_ status.
