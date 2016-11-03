@@ -10,7 +10,7 @@ Each of the rows of the list contains the following columns:
 * **Centres**: number of centres in the country (centres in the institutions of the country).
 * **Degrees**: number of degrees in the country (degrees in the centres of the country).
 * **Courses**: number of courses in the country (courses in the degrees of the country).
-* **Teachers** + students: number of users (teachers or students) in the courses.
+* **Teachers + students**: number of users (teachers or students) in the courses.
 
 At the end of the list an interactive map is displayed with the number of users in each country.
 
