@@ -33,7 +33,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * **DEGREE**: Management of courses of the selected degree
         * search institutions, centres, degrees, courses, users and documents
         * [information](DEGREE.Information) about the selected degree
-        * listing and editing courses of the selected degree
+        * listing and editing [courses](DEGREE.Courses) of the selected degree
         * [documents](DEGREE.Documents) uploaded by degree administrators
         * [shared files](DEGREE.Shared) between students, teachers and administrators
     * **COURSE**: Information and documentation of the selected course
