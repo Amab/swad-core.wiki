@@ -12,8 +12,8 @@ A form is shown with two drop-down menus:
     * Current degree
     * Current course
 2. **Statistic**
-    * [Users](#Users)
-    * Ranking
+    * [Users](#users)
+    * [Ranking](#ranking)
     * Hierarchy
     * Institutions
     * Webs / social networks
