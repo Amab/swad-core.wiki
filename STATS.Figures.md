@@ -12,7 +12,7 @@ A form is shown with two drop-down menus:
     * Current degree
     * Current course
 2. **Statistic**
-    * Users
+    * [Users](#Users)
     * Ranking
     * Hierarchy
     * Institutions
