@@ -78,7 +78,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
 * Fifth tab, **MESSAGES**: Communication between users
     * event notifications to users
     * global announcements
-    * notices
+    * [notices](MESSAGES.Notices)
     * internal web messaging between users of the platform
     * email sending to students
 * Sixth tab, **STATS**: Statistics and monitoring of visits
