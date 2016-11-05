@@ -298,6 +298,14 @@ The following information is shown in the five columns of the table:
 
 ## Surveys
 
+This statistic displays the following information about [surveys](STATS.Surveys):
+
+* Number of surveys
+* Number of courses with surveys
+* Average number of surveys per course
+* Average number of questions per survey
+* Number of notifications sent by email
+
 ## Privacy
 
 ## Language
