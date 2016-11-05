@@ -156,6 +156,13 @@ For each of these areas the information is distributed in the following columns:
 
 ## Assignments
 
+Assignments are tasks and homework assigned by teachers to students in [ASSESSMENT > Assignments](ASSESSMENT.Assignments). This statistic displays the following information about assignments:
+
+* Total number of assignments
+* Number of courses with assignments
+* Average number of assignments per course
+* Number of notifications sent via email
+
 ## Tests
 
 ## Public activity
