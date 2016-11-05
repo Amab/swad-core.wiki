@@ -14,8 +14,8 @@ A form is shown with two drop-down menus:
 2. **Statistic**
     * [Users](#users)
     * [Ranking](#ranking)
-    * Hierarchy
-    * Institutions
+    * [Hierarchy](#hierarchy)
+    * [Institutions](#institutions)
     * Webs / social networks
     * Folder and files
     * Open Educational Resources (OER)
@@ -67,9 +67,38 @@ This option displays a table with the top 100 users (one row per user) ranked by
 
 ## Hierarchy
 
+This option displays a table with the following rows:
+
+* Countries
+* Institutions
+* Centres
+* Degrees
+* Courses
+
+and the following columns:
+
+* Total: total number of countries, institutions, centres, degrees, courses, teachers or students
+* With institutions: number of countries having at least one institution
+* With centres: number of countries or institutions having at least one centre
+* With degrees: number of countries, institutions or centres having at least one degree
+* With courses: number of countries, institutions, centres or degrees having at least one course
+* With teachers: number of countries, institutions, centres, degrees or courses having at least one teacher
+* With students: number of countries, institutions, centres, degrees or courses having at least one student
+
 ## Institutions
 
-## Webs / social networks
+List of institutions according to several criteria:
+
+* Institutions ordered by number of centres
+* Institutions ordered by number of degrees
+* Institutions ordered by number of courses
+* Institutions ordered by number of users in courses
+* Institutions ordered by number of users who claim to belong to them
+
+You can choose the format of listings between:
+* Class photo shaped table, choosing the number of columns
+* List without icons
+* List with icons
 
 ## Folder and files
 
