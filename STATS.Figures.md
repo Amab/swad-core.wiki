@@ -283,6 +283,19 @@ The information for each event is distributed into the following columns:
 
 ## Messages
 
+This statistic displays a table with two rows:
+
+* the first row for [sent messages](MESSAGES.Sent)
+* the second row for [received messages](MESSAGES.Received)
+
+The following information is shown in the five columns of the table:
+
+* Messages (sent or received)
+* Number of current messages not deleted
+* Number of messages deleted
+* Total number of messages
+* Number of notifications sent by email
+
 ## Surveys
 
 ## Privacy
