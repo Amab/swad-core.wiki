@@ -328,6 +328,11 @@ For each [language](PROFILE.Preferences), this statistic displays information ab
 
 ## Calendar
 
+For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences), information is displayed about:
+
+* Number of users who have chosen that option
+* Percentage of users who have chosen that option
+
 ## Theme
 
 ## Icons
