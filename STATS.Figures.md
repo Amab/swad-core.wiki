@@ -330,13 +330,38 @@ For each [language](PROFILE.Preferences), this statistic displays information ab
 
 For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences), information is displayed about:
 
+* Calendar (First day of the week: Monday / Sunday)
 * Number of users who have chosen that option
 * Percentage of users who have chosen that option
 
 ## Theme
 
+For each [theme (colours)](PROFILE.Preferences), this statistic displays information about:
+
+* Theme
+* Number of users who have chosen that theme
+* Percentage of users who have chosen that theme
+
 ## Icons
+
+For each [icon set](PROFILE.Preferences), this statistic displays information about:
+
+* Icon set
+* Number of users who have chosen that icon set
+* Percentage of users who have chosen that icon set
 
 ## Menu
 
+For each [menu layout](PROFILE.Preferences), this statistic displays information about:
+
+* Menu layout (horizontal / vertical)
+* Number of users who have chosen that menu layout
+* Percentage of users who have chosen that menu layout
+
 ## Columns
+
+For each of the four [layouts of columns](PROFILE.Preferences), this statistic displays information about:
+
+* Layout of columns
+* Number of users who have chosen that layout of columns
+* Percentage of users who have chosen that layout of columns
