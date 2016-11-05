@@ -232,6 +232,33 @@ and three columns:
 
 ## Forums
 
+This statistic displays a table with information about [forums](SOCIAL.Forums), distributed into the following columns:
+
+* Forums
+* Number of forums
+* Number of threads
+* Number of posts
+* Number of notifications sent by email
+* Average number of threads per forum
+* Average number of posts per thread
+* Average number of posts per forum
+
+and a row for each type of forum:
+
+* General
+* General, teachers
+* SWAD
+* SWAD, teachers
+* Institutions
+* Institutions, teachers
+* Centres
+* Centres, teachers
+* Degrees
+* Degrees, teachers
+* Courses
+* Courses, teachers
+* Total (sum of the preceding rows)
+
 ## Notifications
 
 ## Notices
