@@ -273,6 +273,14 @@ The information for each event is distributed into the following columns:
 
 ## Notices
 
+[Notices](MESSAGES.Notices) are public yellow notes that teachers publish in their courses with information of interest for students or for anyone visiting the course. This statistic displays the following information about notices:
+
+* Number of active notices
+* Number of obsolete notices
+* Number of deleted notices
+* Total number of notices
+* Number of notifications sent by email
+
 ## Messages
 
 ## Surveys
