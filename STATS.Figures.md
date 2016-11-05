@@ -308,6 +308,16 @@ This statistic displays the following information about [surveys](STATS.Surveys)
 
 ## Privacy
 
+This statistic displays two tables with the privacy for:
+
+* [Users' photos](PROFILE.Photo)
+* [Public profile](SOCIAL.Profiles)
+
+For each of [privacy options](PROFILE.Preferences), each table displays information about:
+
+* Number of users who have chosen that privacy
+* Percentage of users who have chosen that privacy
+
 ## Language
 
 ## Calendar
