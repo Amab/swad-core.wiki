@@ -320,6 +320,12 @@ For each of [privacy options](PROFILE.Preferences), each table displays informat
 
 ## Language
 
+For each [language](PROFILE.Preferences), this statistic displays information about:
+
+* Language
+* Number of users who have chosen that language
+* Percentage of users who have chosen that language
+
 ## Calendar
 
 ## Theme
