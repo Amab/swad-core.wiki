@@ -87,18 +87,19 @@ and the following columns:
 
 ## Institutions
 
-List of institutions according to several criteria:
+List of institutions ordered according to several criteria:
 
-* Institutions ordered by number of centres
-* Institutions ordered by number of degrees
-* Institutions ordered by number of courses
-* Institutions ordered by number of users in courses
-* Institutions ordered by number of users who claim to belong to them
+* by number of centres
+* by number of degrees
+* by number of courses
+* by number of users in courses
+* by number of users who claim to belong to them
 
 You can choose the format of listings between:
 * Class photo shaped table, choosing the number of columns
-* List without icons
-* List with icons
+* List
+    * without icons
+    * with icons
 
 ## Folder and files
 
