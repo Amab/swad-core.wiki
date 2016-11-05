@@ -111,6 +111,41 @@ This statistic shows a table with a row for each web / social network and the fo
 
 ## Folders and files
 
+This option displays a table with information about folders and files for each type of file zone. The table contains one row for each of the file zones of the courses:
+
+* Documents (courses)
+* Documents (groups)
+* Private (courses)
+* Private (groups)
+* Shared (courses)
+* Shared (groups)
+* Marks (courses)
+* Marks (groups)
+* Assignments
+* Homework
+* Total size for courses
+
+and finally a row for the areas of private files:
+
+* Briefcases
+
+For each of these areas the information is distributed in the following columns:
+
+* Name of the file zone
+* Number of courses
+* Number of groups
+* Number of users
+* Maximum number of levels
+* Number of folders
+* Number of files
+* Total size
+* Average number of folders per course
+* Average number of files per course
+* Average size per course
+* Average number of folders per user
+* Average number of files per user
+* Average size per user
+
 ## Open Educational Resources (OER)
 
 ## Assignments
