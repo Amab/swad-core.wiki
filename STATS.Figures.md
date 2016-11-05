@@ -61,19 +61,19 @@ This option displays a table with the top 100 users (one row per user) ranked by
 * Clicks: total number of clicks
 * Clicks per day: average number of clicks per day
 * Downloads: total number of files downloaded
-* Forums: total number of posts in forums
-* Messages: total number of messages to users
-* Followers: number of users who follow that user
+* [Forums](SOCIAL.Forums): total number of posts in forums
+* [Messages](MESSAGES.Sent): total number of messages to users
+* [Followers](SOCIAL.Profiles): number of users who follow that user
 
 ## Hierarchy
 
 This option displays a table with the following rows:
 
-* Countries
-* Institutions
-* Centres
-* Degrees
-* Courses
+* [Countries](SYSTEM.Countries)
+* [Institutions](COUNTRY.Institutions)
+* [Centres](INSTITUTION.Centres)
+* [Degrees](CENTRE.Degrees)
+* [Courses](DEGREE.Courses)
 
 and the following columns:
 
@@ -87,7 +87,7 @@ and the following columns:
 
 ## Institutions
 
-Lists of institutions ordered according to several criteria:
+Lists of [institutions](COUNTRY.Institutions) ordered according to several criteria:
 
 * by number of centres
 * by number of degrees
@@ -165,7 +165,7 @@ Assignments are tasks and homework assigned by teachers to students in [ASSESSME
 
 ## Tests
 
-This option displays a table with information about [test questions](ASSESSMENTS.Tests) for each type of answers. The table contains one row for each type of answers:
+This option displays a table with information about [test questions](ASSESSMENT.Tests) for each type of answers. The table contains one row for each type of answers:
 
 * Integer number
 * Real number
@@ -189,6 +189,31 @@ For each type of answers the information is distributed in the following columns
 * Average score per question (from 0 to 1)
 
 ## Public activity
+
+This statistic displays a table with information about [public activity in the timeline of the social network](SOCIAL.Activity), distributed into the following columns:
+
+* Type of event
+* Number of social posts
+* Number of users (publishers)
+* Percentage of publishers over the total number of users
+* Average number of posts per publisher
+
+and a row for each type of event published in the social timeline:
+
+* Unknown event
+* Public document file
+* Public shared file
+* Public document file
+* Public shared file
+* Public document file
+* Public shared file
+* Public document file
+* Public shared file
+* Announcement of exam
+* Social post
+* Post in a forum
+* Notice
+* Total (sum of the preceding rows)
 
 ## Followed / Followers
 
