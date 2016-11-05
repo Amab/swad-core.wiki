@@ -1,6 +1,6 @@
 # Figures (system utilization)
 
-This option lets you see the figures of the current use of the platform.
+This option calculates and displays some figures about the current use of the platform.
 
 A form is shown with two drop-down menus:
 
