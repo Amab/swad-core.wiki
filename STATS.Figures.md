@@ -113,16 +113,16 @@ This statistic shows a table with a row for each web / social network and the fo
 
 This option displays a table with information about folders and files for each type of file zone. The table contains one row for each of the file zones of the courses:
 
-* Documents (courses)
-* Documents (groups)
-* Private (courses)
-* Private (groups)
-* Shared (courses)
-* Shared (groups)
-* Marks (courses)
-* Marks (groups)
-* Assignments
-* Homework
+* [Documents](COURSE.Documents) (courses)
+* [Documents](COURSE.Documents) (groups)
+* [Private](COURSE.Private) (courses)
+* [Private](COURSE.Private) (groups)
+* [Shared](COURSE.Shared) (courses)
+* [Shared](COURSE.Shared) (groups)
+* [Marks](ASSESSMENT.Marks) (courses)
+* [Marks](ASSESSMENT.Marks) (groups)
+* [Assignments](ASSESSMENT.Homework)
+* [Homework](ASSESSMENT.Homework)
 * Total size for courses
 
 and finally a row for the areas of private files:
@@ -161,7 +161,7 @@ Assignments are tasks and homework assigned by teachers to students in [ASSESSME
 * Total number of assignments
 * Number of courses with assignments
 * Average number of assignments per course
-* Number of notifications sent via email
+* Number of notifications sent by email
 
 ## Tests
 
@@ -260,6 +260,16 @@ and a row for each type of forum:
 * Total (sum of the preceding rows)
 
 ## Notifications
+
+This option displays a table with information about [notifications](MESSAGES.Notifications) sent by email. The table contains one row for each of the types of events that can cause notifications and a last row for the total of notifications.
+
+The information for each event is distributed into the following columns:
+
+* Type of event
+* Number of users [who want to receive notifications by email](PROFILE.Preferences)
+* Percentage of users who want to receive notifications by email
+* Number of events sent in email notifications
+* Number of e-mails sent
 
 ## Notices
 
