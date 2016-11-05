@@ -165,6 +165,29 @@ Assignments are tasks and homework assigned by teachers to students in [ASSESSME
 
 ## Tests
 
+This option displays a table with information about [test questions](ASSESSMENTS.Tests) for each type of answers. The table contains one row for each type of answers:
+
+* Integer number
+* Real number
+* T/F
+* Unique choice
+* Multiple choice
+* Text
+
+and a final row with the sum of the preceding rows.
+
+For each type of answers the information is distributed in the following columns:
+
+* Type of answers
+* Number of courses with test questions
+* Number of courses with exportable test questions
+* Number of test questions
+* Average number of test questions per course
+* Number of times that questions have been responded
+* Average number of times that questions have been responded per course
+* Average number of times that a question has been responded
+* Average score per question (from 0 to 1)
+
 ## Public activity
 
 ## Followed / Followers
