@@ -22,7 +22,7 @@ A form is shown with two drop-down menus:
     * [Assignments](#assignments)
     * [Tests](#tests)
     * [Public activity](#public-activity)
-    * [Followed / Followers](#followed-followers)
+    * [Followed / Followers](#followed--followers)
     * [Forums](#forums)
     * [Notifications](#notifications)
     * [Notices](#notices)
@@ -216,6 +216,19 @@ and a row for each type of event published in the social timeline:
 * Total (sum of the preceding rows)
 
 ## Followed / Followers
+
+This statistic displays a table with information about [users who follow other users](SOCIAL.Profiles), distributed on four rows:
+
+* Followed
+* Followers
+* Average followed per follower
+* Average followers per followed
+
+and three columns:
+
+* Users (followed / followers)
+* Number of users
+* Percentage of users over the total number of users
 
 ## Forums
 
