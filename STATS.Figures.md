@@ -16,7 +16,7 @@ A form is shown with two drop-down menus:
     * [Ranking](#ranking)
     * [Hierarchy](#hierarchy)
     * [Institutions](#institutions)
-    * [Webs / social networks](#webs-social-networks)
+    * [Webs / social networks](#webs--social-networks)
     * [Folders and files](#folders-and-files)
     * [Open Educational Resources (OER)](#open-educational-resources-oer)
     * [Assignments](#assignments)
@@ -101,7 +101,15 @@ You can choose the format of listings between:
     * without icons
     * with icons
 
-## Folder and files
+## Webs / social networks
+
+This statistic shows a table with a row for each web / social network and the following columns:
+
+* Web / social network
+* Number of users
+* Percentage of users
+
+## Folders and files
 
 ## Open Educational Resources (OER)
 
