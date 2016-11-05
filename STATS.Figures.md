@@ -16,25 +16,25 @@ A form is shown with two drop-down menus:
     * [Ranking](#ranking)
     * [Hierarchy](#hierarchy)
     * [Institutions](#institutions)
-    * Webs / social networks
-    * Folder and files
-    * Open Educational Resources (OER)
-    * Assignments
-    * Tests
-    * Public activity
-    * Followed / Followers
-    * Forums
-    * Notifications
-    * Notices
-    * Messages
-    * Surveys
-    * Privacy
-    * Language
-    * Calendar
-    * Theme
-    * Icons
-    * Menu
-    * Columns
+    * [Webs / social networks](#webs-social-networks)
+    * [Folders and files](#folders-and-files)
+    * [Open Educational Resources (OER)](#open-educational-resources-oer)
+    * [Assignments](#assignments)
+    * [Tests](#tests)
+    * [Public activity](#public-activity)
+    * [Followed / Followers](#followed-followers)
+    * [Forums](#forums)
+    * [Notifications](#notifications)
+    * [Notices](#notices)
+    * [Messages](#messages)
+    * [Surveys](#surveys)
+    * [Privacy](#privacy)
+    * [Language](#language)
+    * [Calendar](#calendar)
+    * [Theme](#theme)
+    * [Icons](#icons)
+    * [Menu](#menu)
+    * [Columns](#columns)
 
 After selecting the scope and the type of statistic, press the button _Show statistic_ to calculate and display the selected statistic.
 
