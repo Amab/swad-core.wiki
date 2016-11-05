@@ -58,7 +58,7 @@ In PROFILE > Preferences you can change your preferences on the following featur
         * New mentions
         * New followers
         * New posts in course forums
-        * New responses to my posts in forums
+        * New replies to my posts in forums
         * New notices
         * New messages
         * New surveys
@@ -78,7 +78,7 @@ In PROFILE > Preferences you can change your preferences on the following featur
         * New mentions
         * New followers
         * New posts in course forums
-        * New responses to my posts in forums
+        * New replies to my posts in forums
         * New notices
         * New messages
         * New surveys
