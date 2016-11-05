@@ -148,6 +148,12 @@ For each of these areas the information is distributed in the following columns:
 
 ## Open Educational Resources (OER)
 
+[Open Educational Resources (OER)](https://en.wikipedia.org/wiki/Open_educational_resources) are freely accessible, openly licensed documents. You can store OER files in documents zones and shared files zones. This option displays a table with statistics about OER files. The table contains one row for each license and the following columns:
+
+* License
+* Number of private files
+* Number of public files
+
 ## Assignments
 
 ## Tests
