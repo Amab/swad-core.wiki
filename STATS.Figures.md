@@ -87,7 +87,7 @@ and the following columns:
 
 ## Institutions
 
-List of institutions ordered according to several criteria:
+Lists of institutions ordered according to several criteria:
 
 * by number of centres
 * by number of degrees
