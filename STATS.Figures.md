@@ -16,7 +16,6 @@ A form is shown with two drop-down menus:
     * [Ranking](#ranking)
     * [Hierarchy](#hierarchy)
     * [Institutions](#institutions)
-    * [Webs / social networks](#webs--social-networks)
     * [Folders and files](#folders-and-files)
     * [Open Educational Resources (OER)](#open-educational-resources-oer)
     * [Assignments](#assignments)
@@ -28,13 +27,14 @@ A form is shown with two drop-down menus:
     * [Notices](#notices)
     * [Messages](#messages)
     * [Surveys](#surveys)
-    * [Privacy](#privacy)
+    * [Webs / social networks](#webs--social-networks)
     * [Language](#language)
     * [Calendar](#calendar)
-    * [Theme](#theme)
     * [Icons](#icons)
+    * [Theme](#theme)
     * [Menu](#menu)
     * [Columns](#columns)
+    * [Privacy](#privacy)
 
 After selecting the scope and the type of statistic, press the button _Show statistic_ to calculate and display the selected statistic.
 
@@ -100,14 +100,6 @@ You can choose the format of listings between:
 * List
     * without icons
     * with icons
-
-## Webs / social networks
-
-This statistic shows a table with a row for each web / social network and the following columns:
-
-* Web / social network
-* Number of users
-* Percentage of users
 
 ## Folders and files
 
@@ -306,17 +298,13 @@ This statistic displays the following information about [surveys](STATS.Surveys)
 * Average number of questions per survey
 * Number of notifications sent by email
 
-## Privacy
+## Webs / social networks
 
-This statistic displays two tables with the privacy for:
+This statistic shows a table with a row for each web / social network and the following columns:
 
-* [Users' photos](PROFILE.Photo)
-* [Public profile](SOCIAL.Profiles)
-
-For each of [privacy options](PROFILE.Preferences), each table displays information about:
-
-* Number of users who have chosen that privacy
-* Percentage of users who have chosen that privacy
+* Web / social network
+* Number of users
+* Percentage of users
 
 ## Language
 
@@ -334,14 +322,6 @@ For each of the two options on the [first day of the week (Monday or Sunday)](PR
 * Number of users who have chosen that option
 * Percentage of users who have chosen that option
 
-## Theme
-
-For each [theme (colours)](PROFILE.Preferences), this statistic displays information about:
-
-* Theme
-* Number of users who have chosen that theme
-* Percentage of users who have chosen that theme
-
 ## Icons
 
 For each [icon set](PROFILE.Preferences), this statistic displays information about:
@@ -349,6 +329,14 @@ For each [icon set](PROFILE.Preferences), this statistic displays information ab
 * Icon set
 * Number of users who have chosen that icon set
 * Percentage of users who have chosen that icon set
+
+## Theme
+
+For each [theme (colours)](PROFILE.Preferences), this statistic displays information about:
+
+* Theme
+* Number of users who have chosen that theme
+* Percentage of users who have chosen that theme
 
 ## Menu
 
@@ -365,3 +353,16 @@ For each of the four [layouts of columns](PROFILE.Preferences), this statistic d
 * Layout of columns
 * Number of users who have chosen that layout of columns
 * Percentage of users who have chosen that layout of columns
+
+## Privacy
+
+This statistic displays two tables with the privacy for:
+
+* [Users' photos](PROFILE.Photo)
+* [Public profile](SOCIAL.Profiles)
+
+For each of [privacy options](PROFILE.Preferences), each table displays information about:
+
+* Number of users who have chosen that privacy
+* Percentage of users who have chosen that privacy
+
