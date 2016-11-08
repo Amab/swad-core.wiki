@@ -97,7 +97,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * [log in](PROFILE.Login) and log out
     * changing role
     * list of courses
-    * time table
+    * [time table](PROFILE.Timetable)
     * account data (nickname, email, ID, password)
     * record card with personal data
     * photo
