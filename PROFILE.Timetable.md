@@ -1,7 +1,9 @@
-By means of this option, you can see in a single table the **schedule of all the courses in which you are registered**. The table allows up to three simultaneous courses at the same time on the same day. If there are more than three simultaneous courses, it is not possible to display them all. To **print** your timetable, click the _Print_ icon in the upper left corner.
+By means of this option, you can see in a single table the **schedule of all the courses in which you are registered**. The table allows up to three simultaneous courses at the same time on the same day. If there are more than three simultaneous courses, it is not possible to display them all.
 
 You can select whether you want to display **all groups** of your courses or **only the groups in which you are enrolled**.
 
 You can also choose the **first day of the week** (Monday or Sunday).
 
-If you are a teacher, the table also shows the **tutoring schedule**. To edit your tutoring schedule, you must click the _Edit_ icon in the upper left corner.
+To **print** your timetable, click the _Print_ icon in the upper left corner.
+
+If you are a teacher, the table also shows your **tutoring schedule**. To edit your tutoring schedule, you must click the _Edit_ icon in the upper left corner.
