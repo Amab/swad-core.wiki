@@ -1,4 +1,4 @@
-By means of this option, you can see in a single table the **schedule of all the courses in which you are registered**. The table allows up to three simultaneous courses at the same time on the same day. If there are more than three simultaneous subjects, it is not possible to display them all. To **print** your timetable, click the _Print_ icon in the upper left corner.
+By means of this option, you can see in a single table the **schedule of all the courses in which you are registered**. The table allows up to three simultaneous courses at the same time on the same day. If there are more than three simultaneous courses, it is not possible to display them all. To **print** your timetable, click the _Print_ icon in the upper left corner.
 
 You can select whether you want to display **all groups** of your courses or **only the groups in which you are enrolled**.
 
