@@ -92,6 +92,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * global access statistics
         * query by user, date, time, action, degree, course,...
         * clicks in real time
+    * [report of use](STATS.Report)
 * Seventh tab, **PROFILE**: Personal information of the user identified
     * sign up
     * [log in](PROFILE.Login) and log out
