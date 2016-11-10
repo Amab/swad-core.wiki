@@ -10,13 +10,13 @@ For a student to see his/her marks it is necessary that:
 * Any of the student IDs match any of the IDs in the first column of the table (several IDs are allowed in the same table cell, only need to match one).
 * The matching student **ID must be _confirmed_ (in green)**. Any teacher can confirm the unconfirmed IDs (in red) of any of their students by clicking on _Confirm ID_ next to the ID.
 
-Using a detailed spreadsheet offers several advantages:
-* The teacher has in a single document comprehensive information on the evaluation of each student.
-* The sum of the scores of each section is performed by the spreadsheet itself, avoiding errors, and even allowing automatic assignment of the final grade by formulas. Obviously, a complex design requires a lot of initial work, but the result is reusable in subsequent courses.
-* Finally, each student knows the result obtained in each section.
-
 # Management of marks files
 
 Teachers can send multiple files with the scores of all students (eg. a file for test scores, one for the regular exam, one for a special exam, etc.). Files can be organized into folders (eg. a folder for each group, for each teacher, etc.).
 
 The files must be HTML type and must contain a single table with the grades. Files can be generated, for example, from a spreadsheet. After sending a file, by default the numbers of header and footer rows detected automatically by SWAD are shown. The teacher can change these numbers at any time by clicking on them.
+
+Using a detailed spreadsheet offers several advantages:
+* The teacher has in a single document comprehensive information on the evaluation of each student.
+* The sum of the scores of each section is performed by the spreadsheet itself, avoiding errors, and even allowing automatic assignment of the final grade by formulas. Obviously, a complex design requires a lot of initial work, but the result is reusable in subsequent courses.
+* Finally, each student knows the result obtained in each section.
