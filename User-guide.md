@@ -108,8 +108,8 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * [timetable](PROFILE.Timetable)
     * account data (nickname, email, ID, password)
     * [record card](PROFILE.Record) with personal data
+    * [institution, centre and department](PROFILE.Institution)
+    * [webs and social networks](PROFILE.Webs)
     * [photo](PROFILE.Photo)
-    * selection of the institution, centre and department
-    * websites and social networking
     * personal [preferences](PROFILE.Preferences)
     * [briefcase](PROFILE.Briefcase) (personal virtual drive)
