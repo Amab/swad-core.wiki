@@ -7,8 +7,8 @@ For storage of grades, SWAD do not use a closed system with preset columns or fi
 The option ASSESSMENT > Marks presents on screen a list of files of marks. When a student clicks on one of these files, in a new window the heading rows, the row corresponding to the student and the footing rows of the table are shown. If the query is made by a teacher, the marks of a student of the course / group chosen randomly are presented. The teacher can give each student very comprehensive information, including scores on each of the criteria evaluated in each section of the course.
 
 For a student to see his/her marks it is necessary that:
-- Any of the student IDs match any of the IDs in the first column of the table (several IDs are allowed in the same table cell, only need to match one).
-- The matching student ID must be _confirmed_ (in green). Any teacher can confirm the unconfirmed IDs (in red) of any of their students by clicking on _Confirm ID_ next to the ID.
+* Any of the student IDs match any of the IDs in the first column of the table (several IDs are allowed in the same table cell, only need to match one).
+* The matching student **ID must be _confirmed_ (in green)**. Any teacher can confirm the unconfirmed IDs (in red) of any of their students by clicking on _Confirm ID_ next to the ID.
 
 Using a detailed spreadsheet offers several advantages:
 * The teacher has in a single document comprehensive information on the evaluation of each student.
