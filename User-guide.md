@@ -101,7 +101,7 @@ The SWAD platform aims to achieve its objectives by providing the features liste
     * [timetable](PROFILE.Timetable)
     * account data (nickname, email, ID, password)
     * record card with personal data
-    * photo
+    * [photo](PROFILE.Photo)
     * selection of the institution, centre and department
     * websites and social networking
     * personal [preferences](PROFILE.Preferences)
