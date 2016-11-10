@@ -1,4 +1,4 @@
-In PROFILE > Preferences you can change your preferences on the following features:
+In **PROFILE > Preferences** you can change your preferences on the following features:
 * **Language**
     * Català
     * Deutsch
