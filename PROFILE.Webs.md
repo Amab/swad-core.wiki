@@ -1,5 +1,7 @@
 # Editing your webs / social networks
 
+Your webs and social networks will be displayed under your photo to all users who can view your profile, depending on your [profile privacy preferences](PROFILE.Preferences).
+
 To edit your webs and social networks, click on [PROFILE > Record](PROFILE.Record) > _Edit my webs / networks_.
 
 In this option you can edit the [URL](https://en.wikipedia.org/wiki/Uniform_Resource_Locator) of your personal home page and the URL of your profile in the most common social networks.
