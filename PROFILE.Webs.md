@@ -1,6 +1,6 @@
 # Editing your webs / social networks
 
-Your webs and social networks will be displayed under your photo to all users who can view your profile, depending on your [profile privacy preferences](PROFILE.Preferences).
+Your webs and social networks will be displayed under your photo to all users who can view your [public profile](SOCIAL.Profiles), depending on your [privacy preferences](PROFILE.Preferences).
 
 To edit your webs and social networks, click on [PROFILE > Record](PROFILE.Record) > _Edit my webs / networks_.
 
