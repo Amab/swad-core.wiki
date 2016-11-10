@@ -1,6 +1,6 @@
 # Record card
 
-A user record card displays the main information about the user first (name, nickname, photo...), and then a series of editable fields such as country, date of birth or phone number.
+A user record card displays the main information about the user ([institution](PROFILE.Institution), name, nickname, [photo](PROFILE.Photo), [webs/social networks](PROFILE.Webs)...), and a series of editable fields such as country, date of birth or phone number.
 
 ## Editing your record card
 
@@ -22,19 +22,19 @@ After the main information, a user record card has the following fields:
 * **Family address**: `<Your main address in the place where your family lives>` (Optional)
 * **Phone**: `<Your family phone>` (Optional)
 * **Comments**: `<Any general comments that you wish to make>` (Optional)
-* **Institution**: `<The institution in which you study or work, or from which you come>` (Mandatory. Editable by clicking on _Edit my institution_)
-* **Centre**: `<The centre in which you study or work, or from which you come>` (Mandatory. Editable by clicking on _Edit my institution_)
-* **Department**: `<The department in which you work>` (Optional. Editable by clicking on _Edit my institution_)
-* **Office**: `<The office in which you work>` (Optional. Editable by clicking on _Edit my institution_)
-* **Phone**: `<The phone of your office>` (Optional. Editable by clicking on _Edit my institution_)
+* **Institution**: `<The institution in which you study or work, or from which you come>` (Mandatory. Editable by clicking on [_Edit my institution_](PROFILE.Institution))
+* **Centre**: `<The centre in which you study or work, or from which you come>` (Mandatory. Editable by clicking on [_Edit my institution_](PROFILE.Institution))
+* **Department**: `<The department in which you work>` (Optional. Editable by clicking on [_Edit my institution_](PROFILE.Institution))
+* **Office**: `<The office in which you work>` (Optional. Editable by clicking on [_Edit my institution_](PROFILE.Institution))
+* **Phone**: `<The phone of your office>` (Optional. Editable by clicking on [_Edit my institution_](PROFILE.Institution))
 
 ## Editing your institution
 
-To edit your institution, centre, department, office and office phone, click on _Edit my institution_.
+To edit your institution, centre, department, office and office phone, click on [_Edit my institution_](PROFILE.Institution).
 
 ## Editing your webs / social networks
 
-To edit your webs or social networks, click on _Edit my webs / networks_.
+To edit your webs or social networks, click on [_Edit my webs / networks_](PROFILE.Webs).
 
 ## How to upload / change your photo
 
