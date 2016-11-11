@@ -1,4 +1,4 @@
-# Individualized consultation of marks
+## Individualized consultation of marks
 
 The most usual way to inform students of their marks/grades is the publication of lists of marks. This action may violate the principle of privacy by making public personal data of students. SWAD solves this problem by allowing **exclusive access of each student to his/her grades**. Although the teacher sends a file to the server with the grades of all students in a course or group, a student can only see his/her grades.
 
@@ -10,7 +10,7 @@ For a student to see his/her marks it is necessary that:
 * Any of the student IDs match any of the IDs in the first column of the table (several IDs are allowed in the same table cell, only need to match one).
 * The matching student **ID must be _confirmed_ (in green)**. Any teacher can confirm the unconfirmed IDs (in red) of any of their students by clicking on _Confirm ID_ next to the ID.
 
-# Management of marks files
+## Management of marks files
 
 Teachers can send multiple files with the scores of all students (eg. a file for test scores, one for the regular exam, one for a special exam, etc.). Files can be organized into folders (eg. a folder for each group, for each teacher, etc.).
 
