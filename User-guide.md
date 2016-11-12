@@ -106,7 +106,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * changing role
     * list of courses
     * [timetable](PROFILE.Timetable)
-    * [account](PROFILE.Account) data (nickname, email, ID, password)
+    * [account](PROFILE.Account) data (nickname, email, ID, [password](PROFILE.Password))
     * [record card](PROFILE.Record) with personal data
     * [institution, centre and department](PROFILE.Institution)
     * [webs and social networks](PROFILE.Webs)
