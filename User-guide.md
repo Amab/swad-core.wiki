@@ -102,8 +102,8 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * [report of use](STATS.Report)
 * Seventh tab, **PROFILE**: Personal information of the user identified
     * [sign up](PROFILE.Sign up)
-    * [log in](PROFILE.Log in) and log out
-    * changing role
+    * [log in](PROFILE.Log in)
+    * [changing role and log out](PROFILE.Session)
     * [list of courses](PROFILE.Courses)
     * [timetable](PROFILE.Timetable)
     * [account](PROFILE.Account) data (nickname, email, ID, [password](PROFILE.Password))
