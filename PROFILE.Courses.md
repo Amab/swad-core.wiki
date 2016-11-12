@@ -1,6 +1,6 @@
 # My courses
 
-This option is one of the ways to move to your degrees and courses. It shows the [hierarchy](Hierarchy) of countries, institutions, centres and degrees that leads to each of your courses:
+This option is one of the ways to move to your degrees and courses. It shows the [hierarchy](Hierarchical organization) of countries, institutions, centres and degrees that leads to each of your courses:
 
 * System
     * `<country 1>`
