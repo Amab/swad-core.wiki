@@ -102,7 +102,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * [report of use](STATS.Report)
 * Seventh tab, **PROFILE**: Personal information of the user identified
     * sign up
-    * [log in](PROFILE.Login) and log out
+    * [log in](PROFILE.Log in) and log out
     * changing role
     * [list of courses](PROFILE.Courses)
     * [timetable](PROFILE.Timetable)
