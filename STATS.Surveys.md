@@ -28,6 +28,10 @@ To **create** a new survey, you must click on the plus icon at the top left of t
 
 When you fill in the fields, you must press the button "Create survey". The new survey will be listed.
 
+## Edit survey
+
+To **edit** an existing survey, click on the survey title to view the survey and then click on the _Edit_ icon. A form identical to the one for [creating a new survey](#new-survey) will appear. When the editing is finished, click the _Save_ button.
+
 ## Questions
 
 To **add questions** to the survey, you must click on the survey title to view the survey. Then you must click on the plus icon at the top left of the box "Questions" or the button "New question". A form appears with the following fields:
