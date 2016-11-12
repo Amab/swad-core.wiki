@@ -101,7 +101,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * [frequent actions](STATS.Frequent)
     * [report of use](STATS.Report)
 * Seventh tab, **PROFILE**: Personal information of the user identified
-    * sign up
+    * [sign up](PROFILE.Sign up)
     * [log in](PROFILE.Log in) and log out
     * changing role
     * [list of courses](PROFILE.Courses)
