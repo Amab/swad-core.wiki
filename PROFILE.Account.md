@@ -1,6 +1,8 @@
 # User account
 
-This option displays and allows you to edit the main credentials of your profile:
+If you are not logged in, this option allows you to [create a new account](PROFILE.Sign up).
+
+If you are logged in, this option displays and allows you to edit the main credentials of your profile:
 * Password
 * Nickname
 * E-mail
