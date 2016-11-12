@@ -104,7 +104,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * sign up
     * [log in](PROFILE.Login) and log out
     * changing role
-    * list of courses
+    * [list of courses](PROFILE.Courses)
     * [timetable](PROFILE.Timetable)
     * [account](PROFILE.Account) data (nickname, email, ID, [password](PROFILE.Password))
     * [record card](PROFILE.Record) with personal data
