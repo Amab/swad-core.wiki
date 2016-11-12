@@ -1,6 +1,10 @@
+# Surveys
+
 In STATS > Surveys teachers and administrators can create anonymous surveys for students or teachers.
 
 If you are inside a course, you can choose to list either the surveys for the groups to which you belong (_Only my groups_) or all the surveys for the course (_All groups_).
+
+## Create a new survey
 
 To **create** a new survey, you must click on the plus icon at the top left of the box or the button "New survey". A form appears with the following fields:
 
@@ -23,6 +27,8 @@ To **create** a new survey, you must click on the plus icon at the top left of t
     * Only selected groups
 
 When you fill in the fields, you must press the button "Create survey". The new survey will be listed.
+
+## Add questions
 
 To **add questions** to the survey, you must click on the survey title to view the survey. Then you must click on the plus icon at the top left of the box "Questions" or the button "New question". A form appears with the following fields:
 
