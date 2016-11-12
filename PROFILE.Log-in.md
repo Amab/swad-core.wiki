@@ -13,7 +13,7 @@ Access to platform SWAD can be performed:
 
     * https://openswad.org/es?crs=49
    
-    In this case you can directly enter a course within SWAD from a page containing a suitable link. If you are a teacher and want to get the link to your course, you have to select the course and copy the link in [SUBJECT > Information](SUBJECT Information) > Shortcut.
+    In this case you can directly enter a course within SWAD from a page containing a suitable link. If you are a teacher and want to get the link to your course, you have to select the course and copy the link in [COURSE > Information](COURSE.Information) > Shortcut.
 
 In both cases, SWAD will ask you:
 
@@ -21,7 +21,7 @@ In both cases, SWAD will ask you:
 2. [password](PROFILE.Password)
 
 If you've never used SWAD, try to log in with your ID and without password (maybe a teacher or administrator has enrolled you). If you are sure that there's no account for you, you can create a
-new one in [PROFILE > Account](PROFILE Account).
+new one in [PROFILE > Account](PROFILE.Account).
 
 Once logged in, you can select one of your courses by the drop-down menu at the top center of the page.
 
