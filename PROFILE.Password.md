@@ -34,7 +34,7 @@ After clicking on the link, a form will appear in which you must enter:
 
 ## What to do if you do not remember your password
 
-The first thing to try is to **receive a new password by email**. To do this, go to the [PROFILE > Log in](PROFILE.Login) option and click on the **_Forgotten password?_** link. In the form that appears you can write one of these three identifiers:
+The first thing to try is to **receive a new password by email**. To do this, go to the [PROFILE > Log in](PROFILE.Log in) option and click on the **_Forgotten password?_** link. In the form that appears you can write one of these three identifiers:
 
 * your nickname (preceded by @)
 * the email address you set in your account
