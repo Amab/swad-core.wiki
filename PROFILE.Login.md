@@ -18,7 +18,7 @@ Access to platform SWAD can be performed:
 In both cases, SWAD will ask you:
 
 1. @nickname or email or ID/passport
-2. password
+2. [password](PROFILE.Password)
 
 If you've never used SWAD, try to log in with your ID and without password (maybe a teacher or administrator has enrolled you). If you are sure that there's no account for you, you can create a
 new one in [PROFILE > Account](PROFILE Account).
