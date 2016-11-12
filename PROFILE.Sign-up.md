@@ -14,4 +14,4 @@ After clicking on the **_Create a new account_** button, two forms are displayed
     * E-mail: `Example: smith@examplemail.com`
     * [Password](PROFILE.Password): `8 or more characters`
 
-    and then click on the _Create Account_ button.
+    and then click on the _Create account_ button.
