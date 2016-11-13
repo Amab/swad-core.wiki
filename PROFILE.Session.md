@@ -7,6 +7,8 @@ This option allows you to:
 
 ## Role
 
+A user can be logged in with multiple [roles](Roles).
+
 If you are not an [administrator](USERS.Others) in the current place of the [hierarchy](Hierarchical organization), you will not be able to change your role, and you will simply be informed of your current role.
 
 If, on the other hand, you can choose between several roles (for example, _teacher_ or _administrator of degree_), a drop-down list will appear with each of the roles and you can choose any one of them.
