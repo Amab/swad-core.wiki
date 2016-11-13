@@ -5,7 +5,7 @@ This option allows you to:
 * Change your user role if this is possible
 * Close the current session (log out).
 
-## Changing your role
+## Role
 
 If you are not an [administrator](USERS.Others) in the current place of the [hierarchy](Hierarchical organization), you will not be able to change your role, and you will simply be informed of your current role.
 
