@@ -1,3 +1,5 @@
+# Public activity
+
 The option **Activity** (public activity / timeline) allows you to see a "timeline" in the style of other social networks, though much simpler. In the "Activity" option you will see the public activity of all users that you follow, and in the "Profiles" option the public activity of a selected user.
 
 In the **timeline**, you will see:
