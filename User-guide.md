@@ -55,9 +55,9 @@ To reach an option, you must click on the corresponding tab and then on the opti
         * FAQ (Frequently Asked Questions)
         * links
 * Second tab, **ASSESSMENT**: Evaluation of students in the selected subject
-    * information on the evaluation system
-    * management of [assignments](ASSESSMENT.Works)
-    * uploading assignments and other works
+    * information on the assessment system
+    * [assignments](ASSESSMENT.Assignments)
+    * [uploading assignments and other works](ASSESSMENT.Works)
     * review of assignments and other works submitted by students
     * [self-assessment tests](ASSESSMENT.Tests)
     * academic calendar
