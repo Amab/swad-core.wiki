@@ -98,8 +98,8 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * global access statistics
         * query by user, date, time, action, degree, course,...
         * clicks in real time
-    * [frequent actions](STATS.Frequent)
     * [report of use](STATS.Report)
+    * [frequent actions](STATS.Frequent)
 * Seventh tab, **PROFILE**: Personal information of the user identified
     * [sign up](PROFILE.Sign up)
     * [log in](PROFILE.Log in)
