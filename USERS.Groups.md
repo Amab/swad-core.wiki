@@ -2,7 +2,7 @@
 
 ## Join groups
 
-You can join groups by selecting them and clicking on "Change my groups". You can only register in (or delete from) open groups, marked with an open green padlock.
+You can join groups by selecting them and clicking on _Change my groups_. You can only register in (or delete from) open groups, marked with an open green padlock.
 
 ## Create groups
 
