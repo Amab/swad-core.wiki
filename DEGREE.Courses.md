@@ -43,4 +43,4 @@ Below the box to create a new course, a second box to **edit courses** is shown.
     * **edit** code, year and names while the course is in the _pending_ status
     * **eliminate** the courses if it do not have any user by clicking on the red cross
 
-    As a safety measure, in order to eliminate a course it is imperative that no users belong to that course, that is, the course does not have teachers or students. If you are logged in as a teacher or administrator, you can delete users of the course in [USERS > Students](Users.Students) and [USERS > Teachers](Users.Teachers).
+    As a safety measure, in order to eliminate a course it is imperative that no users belong to that course, that is, the course does not have teachers or students. If you are logged in as a teacher or administrator, you can remove users from the course in [USERS > Students](Users.Students) and [USERS > Teachers](Users.Teachers).
