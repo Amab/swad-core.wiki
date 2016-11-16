@@ -2,7 +2,7 @@
 
 ## List courses
 
-This option displays a list of all courses in the selected degree. A course is a subject or discipline. The list is sorted by year and course name.
+The **DEGREE > Courses** option displays a list of all courses in the selected degree. A course is a subject or discipline. The list is sorted by year and course name.
 
 Each of the rows of the list contains the following columns:
 
@@ -15,7 +15,7 @@ Each of the rows of the list contains the following columns:
 
 ## Edit courses
 
-By clicking on the _Edit_ icon in the upper left corner of the list of courses or the _Create another course_ button at the end of the list, you can create new courses and edit existing courses.
+By clicking on the _Edit_ icon in the upper left corner of the list of courses (**DEGREE > Courses**) or the _Create another course_ button at the end of the list, you can create new courses and edit existing courses.
 
 ### Create a new course
 
