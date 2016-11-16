@@ -5,7 +5,7 @@ If you are not logged in, this option allows you to [create a new account](PROFI
 If you are logged in, this option displays and allows you to edit the main credentials of your profile:
 * Password
 * Nickname
-* E-mail
+* Email
 * ID (identity number/DNI/cédula/passport...)
 
 ## Password
@@ -24,19 +24,19 @@ A list with the following rows is displayed:
 
 It is **mandatory** to indicate at least one nickname. The nickname is unique, there can be two users with the same nickname.
 
-## E-mail
+## Email
 
 A list with the following rows is displayed:
 
-* Current e-mail: `<your e-mail>`
-* Other e-mails: `<another e-mail 1>` `<another e-mail 2>` ...
-    * Next to each of the e-mail addresses there is a _Remove_ icon (red cross) to remove that e-mail address and either a _Confirm e-mail_ button to confirm your main e-mail address or a _Use this e-mail_ button to set that e-mail address as the main one.
-* New e-mail: form to add a new e-mail
-    * You can type a new e-mail address and click on the _Change e-mail_ button
+* Current email: `<your email address>`
+* Other emails: `<another email address 1>` `<another email address 2>` ...
+    * Next to each of the email addresses there is a _Remove_ icon (red cross) to remove that email address and either a _Confirm email_ button to confirm your main email address or a _Use this email_ button to set that email address as the main one.
+* New email: form to add a new email address
+    * You can type a new email address and click on the _Change email_ button
 
 It is **mandatory** to indicate at least one valid email address. The email address is unique, there can not be two users with the same email address.
 
-Whenever you click on _Confirm e-mail_, _Use this e-mail_  or _Change e-mail_ buttons, the platform tries to send an email to that address to confirm it. If the email address is correct, you should receive a new email message. You should then check your inbox and click on the link you received.
+Whenever you click on _Confirm email_, _Use this email_  or _Change email_ buttons, the platform tries to send an email to that address to confirm it. If the email address is correct, you should receive a new email message. You should then check your inbox and click on the link you received.
 
 ## ID
 
