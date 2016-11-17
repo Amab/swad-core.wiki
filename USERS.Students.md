@@ -45,7 +45,7 @@ In the upper left corner of each record card there are a series of icons for int
 
 ### Course record card
 
-The teachers of the course can create a personalized record card of the student with custom fields by clicking on the link **_Edit record fields_**.
+The teachers of the course can create a personalized record card for the course with custom fields by clicking on the link **_Edit record fields_**.
 
 If the teachers of the course have already created custom record fields, a first box will appear to edit those fields, with the following columns:
 
