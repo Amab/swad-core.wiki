@@ -29,24 +29,23 @@ If you click on the button **_Show records_**, the record cards of all the selec
 After clicking on _Show records_, a list with the selected students' record cards will be displayed. For each student it is shown:
 
 * the **common card** for all courses
-
-    In the upper left corner of each tab there are a series of icons for interacting with the student:
-
-    * View record for this course
-    * Admin user
-    * View homework
-    * View [exams](ASSESSMENT.Tests)
-    * View [attendance](USERS.Attendance)
-    * Write a message
-    * Follow
-
 * the **personalized record card for the current course**, in case the teachers of this course have created custom fields
 
-## Course record cards
+### Common record card
+
+In the upper left corner of each record card there are a series of icons for interacting with the student:
+
+* View record for this course
+* Admin user
+* View homework
+* View [exams](ASSESSMENT.Tests)
+* View [attendance](USERS.Attendance)
+* Write a message
+* Follow
+
+### Course record card
 
 The teachers of the course can create a record card of the student in the course with custom fields by clicking on the link **_Edit record fields_**.
-
-### Edit record fields
 
 If the teachers of the course have already created custom record fields, a first box will appear to edit those fields, with the following columns:
 
