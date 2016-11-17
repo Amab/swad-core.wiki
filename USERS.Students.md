@@ -11,9 +11,12 @@ If [**groups**](COURSE.Groups) have been created in the current course, a box is
 Below is the **list** of students of the selected groups (or the entire course, if there are no groups). You can choose the presentation format of the students between:
 * **class photo**, with students distributed in a two-dimensional matrix (default)
     * you can select the number of columns between 1 and 50, with 10 being the default
+    * in the upper left corner a _Print_ icon is displayed, which allows you to see a print view of the class photo
 * **list**, with one student in each row
-    * with photos (default)
-    * without photos
+    * with photos (default) or without photos
+    * in the upper left corner a _Show all data_ icon is displayed, which allows you to see a detailed view of the list
+        * with more columns, including the custom fields of the record card for the current course
+        * ready to be printed or copied-pasted in another program (eg to a spreadsheet)
 
 ## Select students
 
@@ -32,9 +35,30 @@ After clicking on _Show records_, a list with the selected students' record card
     * View record for this course
     * Admin user
     * View homework
-    * View exams
-    * View attendance
+    * View [exams](ASSESSMENT.Tests)
+    * View [attendance](USERS.Attendance)
     * Write a message
     * Follow
 
 * the **personalized record card for the current course**, in case the teachers of this course have created custom fields
+
+## Course record cards
+
+The teachers of the course can create a record card of the student in the course with custom fields by clicking on the link **_Edit record fields_**.
+
+### Edit record fields
+
+If the teachers of the course have already created custom record fields, a first box will appear to edit those fields, with the following columns:
+
+* **Field name**
+* **Number of lines** in the text area where the information for that field will be entered
+* **Visible by the student?**
+    * _Hidden_ to students (default)
+    * _Visible but not editable_ by students
+    * _Visible and editable_ by students
+
+Then another box with a form to enter a **new record field** will be displayed.
+
+## Print record cards
+
+At the top of the list of students' record cards is a link to display a **print view**, in which it is possible to select the number of record cards per page, between 1 (default) and 10.
