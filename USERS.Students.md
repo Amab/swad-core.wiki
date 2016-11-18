@@ -20,7 +20,7 @@ Below is the **list** of students of the selected groups (or the entire course, 
 
 ## Select students
 
-Next to each student there is a **checkbox** that you can click to select that student. If you want to select all students, click on the "Students" checkbox at the top of the list. If you want to deselect all students, click on the "Students" checkbox again.
+Next to each student there is a **checkbox** that you can click to select that student. If you want to select all students, click on the _Students:_ checkbox at the top of the list. If you want to deselect all students, click on the _Students:_ checkbox again.
 
 If you click on the button **_Show records_**, the record cards of all the selected students will be displayed.
 
@@ -35,6 +35,7 @@ After clicking on _Show records_, a list with the selected students' record card
 
 In the upper left corner of each record card there are a series of icons for interacting with the student:
 
+* Edit personal data (only if you are the student shown)
 * View record for this course
 * Admin user
 * View homework
