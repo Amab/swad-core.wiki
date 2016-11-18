@@ -70,7 +70,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * lists and record cards of [students](USERS.Students)
     * editing fields of custom record cards
     * [attendance control](USERS.Attendance)
-    * lists, record cards and scheduling of tutorials of [teachers](USERS.teachers)
+    * lists, record cards and scheduling of tutorials of [teachers](USERS.Teachers)
     * lists of [administrators](USERS.Others#administrators)
     * lists and record cards of [guests](USERS.Others#guests)
     * management of requests for registration
