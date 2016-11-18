@@ -28,10 +28,10 @@ If you click on the button **_Show records_**, the record cards of all the selec
 
 After clicking on _Show records_, a list with the selected students' record cards will be displayed. For each student it is shown:
 
-* the **common card** for all courses
+* the **shared record card** for all courses
 * the **personalized record card for the current course**, in case the teachers of this course have created custom fields
 
-### Common record card
+### Shared record card
 
 In the upper left corner of each record card there are a series of icons for interacting with the student:
 
