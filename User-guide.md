@@ -67,17 +67,17 @@ To reach an option, you must click on the corresponding tab and then on the opti
 * Third tab, **USERS**: Information and management of groups and users
     * enrolment in [groups](USERS.Groups)
     * management of [types of groups and groups](USERS.Groups)
-    * lists and record cards of [students](USERS.Students)
+    * list and record cards of [students](USERS.Students)
     * editing fields of custom record cards
-    * lists, record cards and scheduling of tutorials of [teachers](USERS.Teachers)
+    * list, record cards and scheduling of tutorials of [teachers](USERS.Teachers)
     * [others](USERS.Others): administrators and guests
-        * lists of [administrators](USERS.Administrators)
-        * lists and record cards of [guests](USERS.Guests)
-        * lists of [duplicates](USERS.Duplicates)
+        * list of [administrators](USERS.Administrators)
+        * list and record cards of [guests](USERS.Guests)
+        * list of [duplicates](USERS.Duplicates)
     * [attendance control](USERS.Attendance)
     * management of requests for registration
     * user administration
-    * lists of connected users
+    * list of connected users
 * Fourth tab, **SOCIAL**: Social networks, forums, chat
     * [public activity](SOCIAL.Activity) (social network timeline)
     * users' [public profiles](SOCIAL.Profiles)
