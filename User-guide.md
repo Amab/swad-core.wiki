@@ -73,6 +73,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * [others](USERS.Others): administrators and guests
         * lists of [administrators](USERS.Administrators)
         * lists and record cards of [guests](USERS.Guests)
+        * lists of [duplicates](USERS.Duplicates)
     * [attendance control](USERS.Attendance)
     * management of requests for registration
     * user administration
