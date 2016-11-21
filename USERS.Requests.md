@@ -1,8 +1,8 @@
 # Enrolment requests
 
-Teachers and administrators will receive [enrolment requests](USERS.Sign up) as [notifications](MESSAGES.Notifications).
+[Teachers](USERS.Teachers) and [administrators](USERS.Administrators) will receive [enrolment requests](USERS.Sign up) as [notifications](MESSAGES.Notifications).
 
-If your current role is a teacher or administrator you can administer such requests in **USERS > Requests**. You can filter the requests by choosing:
+If your [current role](PROFILE.Session#role) is a teacher or administrator you can administer such requests in **USERS > Requests**. You can filter the requests by choosing:
 * The current scope:
     * System
     * Country
@@ -11,8 +11,8 @@ If your current role is a teacher or administrator you can administer such reque
     * Degree
     * Course
 * The requested roles:
-    * students
-    * teachers
+    * [students](USERS.Students)
+    * [teachers](USERS.Teachers)
 
 You will see a **list** with all the requests, sorted from the most recent to the oldest. In each row of the list the following information is displayed:
 
