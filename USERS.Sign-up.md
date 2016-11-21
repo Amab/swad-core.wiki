@@ -1,0 +1,15 @@
+# Sign up in a course
+
+If you are logged in the platform but not enrolled in a given course (you [appear as a visitor](PROFILE.Session#role) when you are in that course), you can apply for enrolment in it. For that:
+
+1. Go to the [course](DEGREE.Courses) in which you want to enrol
+2. Go to **USERS > Sign up**
+3. On the record card that appears, choose the appropriate role:
+     * Student
+     * Teacher
+4. Click the _Sign up_ button
+
+If the course already had teachers, a notification of enrolment request will arrive to each of the teachers.
+If the course did not have teachers, a notification of enrolment request will arrive to administrators.
+
+Teachers or administrators will review your request and accept or deny it in [USERS > Requests](USERS.Requests). If after a few hours (or perhaps days) you do not receive any notification that you have been registered, try contacting your teachers or administrators.
