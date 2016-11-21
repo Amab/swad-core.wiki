@@ -77,7 +77,8 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * [attendance control](USERS.Attendance)
     * management of requests for registration
     * user administration
-    * list of connected users
+    * list of [connected users](USERS.Connected)
+        * [last clicks in real time](USERS.Connected#last-clicks)
 * Fourth tab, **SOCIAL**: Social networks, forums, chat
     * [public activity](SOCIAL.Activity) (social network timeline)
     * users' [public profiles](SOCIAL.Profiles)
