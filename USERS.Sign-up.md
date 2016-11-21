@@ -9,7 +9,7 @@ If you already have an [account](PROFILE.Sign up) in the platform, you are [logg
      * Teacher
 4. Click the _Sign up_ button
 
-If the course already had teachers, a [notification](MESSAGES.Notifications) of enrolment request will arrive to each of the teachers.
-If the course did not have teachers, a [notification](MESSAGES.Notifications) of enrolment request will arrive to administrators.
+If the course already had teachers, a [notification](MESSAGES.Notifications) of enrolment request will arrive to each of the [teachers](USERS.Teachers).
+If the course did not have teachers, a [notification](MESSAGES.Notifications) of enrolment request will arrive to [administrators](USERS.Administrators).
 
-Teachers or administrators will review your request and accept or deny it in [USERS > Requests](USERS.Requests). If after a few hours (or perhaps days) you do not receive any [notification](MESSAGES.Notifications) that you have been registered, try contacting your teachers or administrators.
+Teachers or administrators will review your request and accept or deny it in [USERS > Requests](USERS.Requests). If after a few hours (or perhaps days) you do not receive any [notification](MESSAGES.Notifications) that you have been registered, try contacting your [teachers](USERS.Teachers) or [administrators](USERS.Administrators).
