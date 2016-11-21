@@ -1,3 +1,5 @@
+# User guide
+
 ## Tabs and options inside tabs
 
 The functionalities of the SWAD platform are organized in several groups or **tabs**.
@@ -8,113 +10,175 @@ To reach an option, you must click on the corresponding tab and then on the opti
 
 * First tab, one of the following 6:
     * **SYSTEM**: Global configuration and administration of countries
-        * search institutions, centres, degrees, courses, users and documents
-        * listing and editing [countries](SYSTEM.Countries)
-        * list of [pending institutions, centres, degrees and courses](SYSTEM.Pending)
-        * removing old unused courses
-        * listing and editing types of degrees
-        * listing and editing allowed mail domains for notifications
-        * listing and editing banners
-        * listing and editing institutional links
-        * listing and editing [plugins](http://openswad.org/ws/)
     * **COUNTRY**: Management of institutions of the selected country
-        * search institutions, centres, degrees, courses, users and documents
-        * [information](COUNTRY.Information) about the selected country
-        * listing and editing [institutions](COUNTRY.Institutions) of the selected country
     * **INSTITUTION**: Management of centres of the selected institution
-        * search institutions, centres, degrees, courses, users and documents
-        * [information](INSTITUTION.Information) about the selected institution
-        * listing and editing [centres](INSTITUTION.Centres) of the selected institution
-        * listing and editing departments of the selected institution
-        * listing and editing places (campuses) of the selected institution
-        * listing and editing holidays in the campuses of the selected institution
-        * [documents](INSTITUTION.Documents) uploaded by institution administrators
-        * [shared files](INSTITUTION.Shared) between students, teachers and administrators
     * **CENTRE**: Management of degrees of the selected centre
-        * search institutions, centres, degrees, courses, users and documents
-        * [information](CENTRE.Information) about the selected centre
-        * listing and editing [degrees](CENTRE.Degrees) of the selected centre
-        * [documents](CENTRE.Documents) uploaded by centre administrators
-        * [shared files](CENTRE.Shared) between students, teachers and administrators
     * **DEGREE**: Management of courses of the selected degree
-        * search institutions, centres, degrees, courses, users and documents
-        * [information](DEGREE.Information) about the selected degree
-        * listing and editing [courses](DEGREE.Courses) of the selected degree
-        * [documents](DEGREE.Documents) uploaded by degree administrators
-        * [shared files](DEGREE.Shared) between students, teachers and administrators
     * **COURSE**: Information and documentation of the selected course
-        * search institutions, centres, degrees, courses, users and documents
-        * [information](COURSE.Information) about the selected course
-        * teaching guide of the course
-        * agenda / program of lectures and practicals
-        * [documents](COURSE.Documents) (notes, presentations, problems,...)
-        * [private files](COURSE.Private) (only for teachers)
-        * [shared files](COURSE.Shared) between students and teachers
-        * class schedule
-        * bibliography
-        * FAQ (Frequently Asked Questions)
-        * links
-* Second tab, **ASSESSMENT**: Evaluation of students in the selected subject
-    * information on the assessment system
-    * [assignments](ASSESSMENT.Assignments)
-    * [uploading assignments and other works](ASSESSMENT.Works)
-    * review of assignments and other works submitted by students
-    * [self-assessment tests](ASSESSMENT.Tests)
-    * academic calendar
-    * exam announcements
-    * individualized [marks](ASSESSMENT.Marks)
-    * student record card in the course
+* Second tab, **ASSESSMENT**: Evaluation of students in the selected course
 * Third tab, **USERS**: Information and management of groups and users
-    * enrolment in [groups](USERS.Groups)
-    * management of [types of groups and groups](USERS.Groups)
-    * list and record cards of [students](USERS.Students)
-        * editing fields of [custom record cards](USERS.Students#record-cards)
-    * list, record cards and scheduling of tutorials of [teachers](USERS.Teachers)
-    * [others](USERS.Others): administrators and guests
-        * list of [administrators](USERS.Administrators)
-        * list and record cards of [guests](USERS.Guests)
-        * list of [duplicates](USERS.Duplicates)
-    * [attendance control](USERS.Attendance)
-    * enrolment requests
-        * [sign up](USERS.Sign up)
-        * management of [enrolment requests](USERS.Requests)
-    * user administration
-    * list of [connected users](USERS.Connected)
-        * [last clicks in real time](USERS.Connected#last-clicks)
 * Fourth tab, **SOCIAL**: Social networks, forums, chat
-    * [public activity](SOCIAL.Activity) (social network timeline)
-    * users' [public profiles](SOCIAL.Profiles)
-    * [discussion forums](SOCIAL.Forums)
-    * chat
 * Fifth tab, **MESSAGES**: Communication between users
-    * event notifications to users
-    * global announcements
-    * [notices](MESSAGES.Notices)
-    * internal web messaging between users of the platform
-    * email sending to students
 * Sixth tab, **STATS**: Statistics and monitoring of visits
-    * [surveys](STATS.Surveys)
-    * big [figures](STATS.Figures) (system utilization)
-    * stats on degrees
-    * course indicators
-    * course access statistics
-        * query by user, date, time, action,...
-        * detailed list of access
-    * global access statistics
-        * query by user, date, time, action, degree, course,...
-        * clicks in real time
-    * [report of use](STATS.Report)
-    * [frequent actions](STATS.Frequent)
 * Seventh tab, **PROFILE**: Personal information of the user identified
-    * [sign up](PROFILE.Sign up)
-    * [log in](PROFILE.Log in)
-    * [changing role and log out](PROFILE.Session)
-    * [list of courses](PROFILE.Courses)
-    * [timetable](PROFILE.Timetable)
-    * [account](PROFILE.Account) data (nickname, email, ID, [password](PROFILE.Password))
-    * [record card](PROFILE.Record) with personal data
-    * [institution, centre and department](PROFILE.Institution)
-    * [webs and social networks](PROFILE.Webs)
-    * [photo](PROFILE.Photo)
-    * personal [preferences](PROFILE.Preferences)
-    * [briefcase](PROFILE.Briefcase) (personal virtual drive)
+
+Each of the options in each tab is detailed below.
+
+## SYSTEM
+
+Global configuration and administration of countries:
+
+* search institutions, centres, degrees, courses, users and documents
+* listing and editing [countries](SYSTEM.Countries)
+* list of [pending institutions, centres, degrees and courses](SYSTEM.Pending)
+* removing old unused courses
+* listing and editing types of degrees
+* listing and editing allowed mail domains for notifications
+* listing and editing banners
+* listing and editing institutional links
+* listing and editing [plugins](http://openswad.org/ws/)
+
+## COUNTRY
+
+Management of institutions of the selected country:
+
+* search institutions, centres, degrees, courses, users and documents
+* [information](COUNTRY.Information) about the selected country
+* listing and editing [institutions](COUNTRY.Institutions) of the selected country
+
+## INSTITUTION
+
+Management of centres of the selected institution:
+
+* search institutions, centres, degrees, courses, users and documents
+* [information](INSTITUTION.Information) about the selected institution
+* listing and editing [centres](INSTITUTION.Centres) of the selected institution
+* listing and editing departments of the selected institution
+* listing and editing places (campuses) of the selected institution
+* listing and editing holidays in the campuses of the selected institution
+* [documents](INSTITUTION.Documents) uploaded by institution administrators
+* [shared files](INSTITUTION.Shared) between students, teachers and administrators
+
+## CENTRE
+
+Management of degrees of the selected centre:
+
+* search institutions, centres, degrees, courses, users and documents
+* [information](CENTRE.Information) about the selected centre
+* listing and editing [degrees](CENTRE.Degrees) of the selected centre
+* [documents](CENTRE.Documents) uploaded by centre administrators
+* [shared files](CENTRE.Shared) between students, teachers and administrators
+
+## DEGREE
+
+Management of courses of the selected degree:
+
+* search institutions, centres, degrees, courses, users and documents
+* [information](DEGREE.Information) about the selected degree
+* listing and editing [courses](DEGREE.Courses) of the selected degree
+* [documents](DEGREE.Documents) uploaded by degree administrators
+* [shared files](DEGREE.Shared) between students, teachers and administrators
+
+## COURSE
+
+Information and documentation of the selected course:
+
+* search institutions, centres, degrees, courses, users and documents
+* [information](COURSE.Information) about the selected course
+* teaching guide of the course
+* agenda / program of lectures and practicals
+* [documents](COURSE.Documents) (notes, presentations, problems,...)
+* [private files](COURSE.Private) (only for teachers)
+* [shared files](COURSE.Shared) between students and teachers
+* class schedule
+* bibliography
+* FAQ (Frequently Asked Questions)
+* links
+
+## ASSESSMENT
+
+Evaluation of students in the selected course:
+
+* information on the assessment system
+* [assignments](ASSESSMENT.Assignments)
+* [uploading assignments and other works](ASSESSMENT.Works)
+* review of assignments and other works submitted by students
+* [self-assessment tests](ASSESSMENT.Tests)
+* academic calendar
+* exam announcements
+* individualized [marks](ASSESSMENT.Marks)
+* student record card in the course
+
+## USERS
+
+Information and management of groups and users:
+
+* enrolment in [groups](USERS.Groups)
+* management of [types of groups and groups](USERS.Groups)
+* list and record cards of [students](USERS.Students)
+    * editing fields of [custom record cards](USERS.Students#record-cards)
+* list, record cards and scheduling of tutorials of [teachers](USERS.Teachers)
+* [others](USERS.Others): administrators and guests
+    * list of [administrators](USERS.Administrators)
+    * list and record cards of [guests](USERS.Guests)
+    * list of [duplicates](USERS.Duplicates)
+* [attendance control](USERS.Attendance)
+* enrolment requests
+    * [sign up](USERS.Sign up)
+    * management of [enrolment requests](USERS.Requests)
+* user administration
+* list of [connected users](USERS.Connected)
+    * [last clicks in real time](USERS.Connected#last-clicks)
+
+## SOCIAL
+
+Social networks, forums, chat:
+
+* [public activity](SOCIAL.Activity) (social network timeline)
+* users' [public profiles](SOCIAL.Profiles)
+* [discussion forums](SOCIAL.Forums)
+* chat
+
+## MESSAGES
+
+Communication between users:
+
+* event notifications to users
+* global announcements
+* [notices](MESSAGES.Notices)
+* internal web messaging between users of the platform
+* email sending to students
+
+## STATS
+
+Statistics and monitoring of visits:
+
+* [surveys](STATS.Surveys)
+* big [figures](STATS.Figures) (system utilization)
+* stats on degrees
+* course indicators
+* course access statistics
+    * query by user, date, time, action,...
+    * detailed list of access
+* global access statistics
+    * query by user, date, time, action, degree, course,...
+    * clicks in real time
+* [report of use](STATS.Report)
+* [frequent actions](STATS.Frequent)
+
+## PROFILE
+
+Personal information of the user identified:
+
+* [sign up](PROFILE.Sign up)
+* [log in](PROFILE.Log in)
+* [changing role and log out](PROFILE.Session)
+* [list of courses](PROFILE.Courses)
+* [timetable](PROFILE.Timetable)
+* [account](PROFILE.Account) data (nickname, email, ID, [password](PROFILE.Password))
+* [record card](PROFILE.Record) with personal data
+* [institution, centre and department](PROFILE.Institution)
+* [webs and social networks](PROFILE.Webs)
+* [photo](PROFILE.Photo)
+* personal [preferences](PROFILE.Preferences)
+* [briefcase](PROFILE.Briefcase) (personal virtual drive)
