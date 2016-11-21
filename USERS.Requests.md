@@ -2,7 +2,7 @@
 
 [Teachers](USERS.Teachers) and [administrators](USERS.Administrators) will receive [enrolment requests](USERS.Sign up) as [notifications](MESSAGES.Notifications).
 
-If your [current role](PROFILE.Session#role) is a teacher or administrator you can administer such requests in **USERS > Requests**. You can filter the requests by choosing:
+If [your current role](PROFILE.Session#role) is a teacher or administrator you can administer such requests in **USERS > Requests**. You can filter the requests by choosing:
 * The current scope:
     * System
     * Country
