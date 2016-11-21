@@ -68,7 +68,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * enrolment in [groups](USERS.Groups)
     * management of [types of groups and groups](USERS.Groups)
     * list and record cards of [students](USERS.Students)
-    * editing fields of custom record cards
+        * editing fields of [custom record cards](USERS.Students#record-cards)
     * list, record cards and scheduling of tutorials of [teachers](USERS.Teachers)
     * [others](USERS.Others): administrators and guests
         * list of [administrators](USERS.Administrators)
