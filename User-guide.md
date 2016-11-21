@@ -143,7 +143,7 @@ Social networks, forums, chat:
 
 Communication between users:
 
-* event notifications to users
+* event [notifications](MESSAGES.Notifications) to users
 * global announcements
 * [notices](MESSAGES.Notices)
 * internal web messaging between users of the platform
