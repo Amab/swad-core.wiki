@@ -75,7 +75,9 @@ To reach an option, you must click on the corresponding tab and then on the opti
         * list and record cards of [guests](USERS.Guests)
         * list of [duplicates](USERS.Duplicates)
     * [attendance control](USERS.Attendance)
-    * management of requests for registration
+    * enrolment requests
+        * [sign up](USERS.Sign up)
+        * management of [enrolment requests](USERS.Requests)
     * user administration
     * list of [connected users](USERS.Connected)
         * [last clicks in real time](USERS.Connected#last-clicks)
