@@ -1,6 +1,6 @@
 # Sign up in a course
 
-If you are logged in the platform but not enrolled in a given course (you [appear as a visitor](PROFILE.Session#role) when you are in that course), you can apply for enrolment in it. For that:
+If you already have an [account](PROFILE.Sign up) in the platform, you are [logged in](PROFILE.Log in), but you are not enrolled in a given course (you [appear as a visitor](PROFILE.Session#role) in that course), you can apply for enrolment in it. For that:
 
 1. Go to the [course](DEGREE.Courses) in which you want to enrol
 2. Go to **USERS > Sign up**
