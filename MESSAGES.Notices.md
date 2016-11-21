@@ -1,8 +1,8 @@
 # Notices
 
-Notices are public yellow notes that teachers publish in their courses with information of interest for students or for anyone visiting the course.
+Notices are public yellow notes that [teachers](USERS.Teachers) publish in their courses with information of interest for students or for anyone visiting the course.
 
-The notices marked as active appear as yellow notes in the left of the page and will be visible worldwide (not just by users of the course). All notices (both active and obsolete) are shown in MESSAGES > Notices.
+The notices marked as active appear as yellow notes in the left of the page and will be visible worldwide (not just by users of the course). All notices (both active and obsolete) are shown in **MESSAGES > Notices**.
 
 # Editing notices
 
