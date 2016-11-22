@@ -1,6 +1,6 @@
 # Notifications
 
-The **MESSAGES > Notifications** displays a list of recent event notifications for you, sorted from the most recent to the oldest.
+The **MESSAGES > Notifications** option displays a list of recent event notifications for you, sorted from the most recent to the oldest.
 
 For each of the notifications the following information is displayed:
 * **Event**. Event type that caused the notification.
