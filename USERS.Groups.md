@@ -1,5 +1,9 @@
 # Groups
 
+## Select groups
+
+If the current course has groups, in all the options where students are listed ([ASSESSMENT > Homework](ASSESSMENT.Homework), [USERS > Students](USERS.Students), [USERS > Attendance](USERS.Attendance) and [MESSAGES > Write](MESSAGES.Write)) you can change the group selection and then click on **Update students** to update the list of students. By default the groups to which you belong are selected. You can join other groups in **USERS > Groups**. When selecting groups, you can click on **All groups** to activate all or deactivate all (if enabled).
+
 ## Join groups
 
 You can join groups by selecting them and clicking on _Change my groups_. You can only register in (or delete from) open groups, marked with an open green padlock.
