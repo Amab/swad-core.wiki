@@ -27,4 +27,4 @@ To create or edit groups in a course you must be logged as teacher in that cours
 
 ## Edit groups
 
-Group types and groups already created can be edited by teachers at any time by clicking the _Edit_ icon in the upper left corner.
+Group types and groups already created can be edited by teachers at any time by clicking the _Edit_ icon in the upper left corner of **USERS > Groups**.
