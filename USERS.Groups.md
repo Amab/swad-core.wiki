@@ -6,11 +6,11 @@ If the current course has groups, in all the options where students are listed (
 
 ## Join groups
 
-You can join groups by selecting them and clicking on _Change my groups_. You can only register in (or delete from) open groups, marked with an open green padlock.
+You can join groups by selecting them in **USERS > Groups** and clicking on _Change my groups_. If you are a student in the course, you can only register in (or delete from) open groups, marked with an open green padlock.
 
 ## Create groups
 
-To create or edit groups in a course you must be logged as teacher in that course. Click the _Edit_ icon in the upper left corner of the "Groups" box.
+To create or edit groups in a course you must be logged as teacher in that course. Go to **USERS > Groups** and click on the _Edit_ icon in the upper left corner of the "Groups" box.
 
 * First **create group types** (USERS > Groups > Edit). Examples: Lectures, Practicals, Lab, Tutorials.
     * For each type of group, you must indicate the type of enrolment:
