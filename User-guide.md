@@ -147,7 +147,7 @@ Communication between users:
 * global announcements
 * [notices](MESSAGES.Notices)
 * internal web messaging between users of the platform
-    * [write new message](MESSAGES.Write)
+    * [write message](MESSAGES.Write)
     * [messages received](MESSAGES.Received)
     * [messages sent](MESSAGES.Sent)
 * email sending to students
