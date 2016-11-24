@@ -15,12 +15,18 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * [**CENTRE**](#centre): Management of degrees of the selected centre
     * [**DEGREE**](#degree): Management of courses of the selected degree
     * [**COURSE**](#course): Information and documentation of the selected course
-* Second tab, [**ASSESSMENT**](#assessment): Evaluation of students in the selected course
-* Third tab, [**USERS**](#users): Information and management of groups and users
-* Fourth tab, [**SOCIAL**](#social): Social networks, forums, chat
-* Fifth tab, [**MESSAGES**](#messages): Communication between users
-* Sixth tab, [**STATS**](#stats): Statistics and monitoring of visits
-* Seventh tab, [**PROFILE**](#profile): Personal information of the user identified
+* Second tab:
+    * [**ASSESSMENT**](#assessment): Evaluation of students in the selected course
+* Third tab:
+    * [**USERS**](#users): Information and management of groups and users
+* Fourth tab:
+    * [**SOCIAL**](#social): Social networks, forums, chat
+* Fifth tab:
+    * [**MESSAGES**](#messages): Communication between users
+* Sixth tab:
+    * [**STATS**](#stats): Statistics and monitoring of visits
+* Seventh tab:
+    * [**PROFILE**](#profile): Personal information of the user identified
 
 Each of the options in each tab is detailed below.
 
