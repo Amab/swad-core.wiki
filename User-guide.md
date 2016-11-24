@@ -9,18 +9,18 @@ Each of the tabs contains several functionalities or **options**, described belo
 To reach an option, you must click on the corresponding tab and then on the option.
 
 * First tab, one of the following 6:
-    * **SYSTEM**: Global configuration and administration of countries
-    * **COUNTRY**: Management of institutions of the selected country
-    * **INSTITUTION**: Management of centres of the selected institution
-    * **CENTRE**: Management of degrees of the selected centre
-    * **DEGREE**: Management of courses of the selected degree
-    * **COURSE**: Information and documentation of the selected course
-* Second tab, **ASSESSMENT**: Evaluation of students in the selected course
-* Third tab, **USERS**: Information and management of groups and users
-* Fourth tab, **SOCIAL**: Social networks, forums, chat
-* Fifth tab, **MESSAGES**: Communication between users
-* Sixth tab, **STATS**: Statistics and monitoring of visits
-* Seventh tab, **PROFILE**: Personal information of the user identified
+    * [**SYSTEM**](#system): Global configuration and administration of countries
+    * [**COUNTRY**](#country): Management of institutions of the selected country
+    * [**INSTITUTION**](#institution): Management of centres of the selected institution
+    * [**CENTRE**](#centre): Management of degrees of the selected centre
+    * [**DEGREE**](#degree): Management of courses of the selected degree
+    * [**COURSE**](#course): Information and documentation of the selected course
+* Second tab, [**ASSESSMENT**](#assessment): Evaluation of students in the selected course
+* Third tab, [**USERS**](#users): Information and management of groups and users
+* Fourth tab, [**SOCIAL**](#social): Social networks, forums, chat
+* Fifth tab, [**MESSAGES**](#messages): Communication between users
+* Sixth tab, [**STATS**](#stats): Statistics and monitoring of visits
+* Seventh tab, [**PROFILE**](#profile): Personal information of the user identified
 
 Each of the options in each tab is detailed below.
 
