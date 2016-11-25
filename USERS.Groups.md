@@ -2,7 +2,17 @@
 
 ## Select groups
 
-If the current course has groups, in all the options where students are listed ([ASSESSMENT > Homework](ASSESSMENT.Homework), [USERS > Students](USERS.Students), [USERS > Attendance](USERS.Attendance), [MESSAGES > Write](MESSAGES.Write) and STATS > Logins > Visits to course) you can change the group selection and then click on **Update students** to update the list of students. By default the groups to which you belong are selected. You can join other groups in **USERS > Groups**. When selecting groups, you can click on **All groups** to activate all or deactivate all (if enabled).
+If the current course has groups, in all the options where students are listed you can change the group selection and then click on **Update students** to update the list of students. By default the groups to which you belong are selected. You can join other groups in **USERS > Groups**. When selecting groups, you can click on **All groups** to activate all or deactivate all (if enabled).
+
+The options where you can change the group selection are:
+* [ASSESSMENT > Homework](ASSESSMENT.Homework)
+* [ASSESSMENT > Tests](ASSESSMENT.Tests) > Test results
+* [USERS > Students](USERS.Students)
+* [USERS > Attendance](USERS.Attendance) > Show one event
+* [USERS > Attendance](USERS.Attendance) > List attendance
+* [MESSAGES > Write](MESSAGES.Write)
+* [MESSAGES > Email](MESSAGES.Email)
+* STATS > Logins > Visits to course
 
 ## Join groups
 
