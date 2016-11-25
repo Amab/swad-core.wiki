@@ -40,9 +40,9 @@ For the types of answers T / F, single choice and multiple choice, the rating ca
 
 ## Test results
 
-If you are a student, click on **Test results**, then choose a range of dates, and click on **View test results**. A list will appear with the exams you did in that range of dates and you can see the details of each of the exams.
+If you are a student, click on **Test results**, then choose a range of dates, and click on **View test results**. A list will appear with the exams you did in that range of dates. You can see the results and details of each of the exams by clicking on **View test** icon (at the right of the row).
 
-If you are a teacher, click on **Test results**, then select the students whose tests you want to see, choose a range of dates, and click on **View test results**. A list will appear with all exams made in that range of dates and you can examine the results and details of only those exams that the students have marked with "Allow teachers to consult this exam".
+If you are a teacher, click on **Test results**, then select the students whose tests you want to see, choose a range of dates, and click on **View test results**. A list will appear with all exams made in that range of dates. You can examine the results and details of those exams that the students have marked with _Allow teachers to consult this exam_ by clicking on **View test** icon (at the right of the row).
 
 # Editing test questions
 
