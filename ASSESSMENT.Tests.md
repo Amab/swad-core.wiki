@@ -38,9 +38,11 @@ For the types of answers T / F, single choice and multiple choice, the rating ca
 * If T = N (all answers are true, only possible in multiple choice answers)
     * _R_ = _H_/_N_ = _H_/_T_
 
-## Results of tests
+## Test results
 
-Teachers can see students exams by clicking on "**Results tests**". After selecting students, a list will appear with all exams and the teacher can examine the results and details of only those exams that the student has marked with "Allow teachers to consult this exam".
+If you are a student, click on **Test results**, then choose a range of dates, and click on **View test results**. A list will appear with the exams you did in that range of dates and you can see the details of each of the exams.
+
+If you are a teacher, click on **Test results**, then select the students whose tests you want to see, choose a range of dates, and click on **View test results**. A list will appear with all exams made in that range of dates and you can examine the results and details of only those exams that the students have marked with "Allow teachers to consult this exam".
 
 # Editing test questions
 
