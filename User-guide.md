@@ -96,7 +96,7 @@ Information and documentation of the selected course:
 * [documents](COURSE.Documents) (notes, presentations, problems,...)
 * [private files](COURSE.Private) (only for teachers)
 * [shared files](COURSE.Shared) between students and teachers
-* class schedule
+* [class timetable](COURSE.Timetable)
 * bibliography
 * FAQ (Frequently Asked Questions)
 * links
