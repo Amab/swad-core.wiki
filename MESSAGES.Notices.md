@@ -4,7 +4,7 @@ Notices are public yellow notes that [teachers](USERS.Teachers) publish in their
 
 The notices marked as active appear as yellow notes in the left of the page and will be visible worldwide (not just by users of the course). All notices (both active and obsolete) are shown in **MESSAGES > Notices**.
 
-# Editing notices
+## Editing notices
 
 Only teachers can edit course notices.
 
@@ -12,6 +12,6 @@ To **create** a new notice, you must click on the icon _New notice_ (plus sign) 
 
 Existing notices can be removed or hidden in MESSAGES > Notices.
 
-* To **remove** an existing notice, you must press the _Remove_ icon (red cross) in the upper left corner of the notice and then confirm the deletion by pressing the _Remove_ button.
-* To **mark as obsolete** an active notice, you must press the _Hide_ icon (eye) in the upper left corner of the notice. The notice will disappear from the left column of the screen, but is still listed to everybody on MESSAGES > Notices in a lighter colour.
-* To **mark as active** a obsolete notice, you must press the _Unhide_ icon (slashed eye) in the upper left corner of the notice. The notice will appear again on the left column of the screen.
+* To **remove** an existing notice, you must click on the _Remove_ icon (red cross) in the upper left corner of the notice and then confirm the deletion by clicking on the _Remove_ button.
+* To **mark as obsolete** an active notice, you must click on the _Hide_ icon (eye) in the upper left corner of the notice. The notice will disappear from the left column of the screen, but is still listed to everybody on MESSAGES > Notices in a lighter colour.
+* To **mark as active** a obsolete notice, you must click on the _Unhide_ icon (slashed eye) in the upper left corner of the notice. The notice will appear again on the left column of the screen.
