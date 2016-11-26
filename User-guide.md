@@ -150,8 +150,8 @@ Social networks, forums, chat:
 Communication between users:
 
 * event [notifications](MESSAGES.Notifications) to users
-* global announcements
-* [notices](MESSAGES.Notices)
+* [global announcements](MESSAGES.Announcements)
+* [course notices](MESSAGES.Notices)
 * internal web messaging between users of the platform
     * [write message](MESSAGES.Write)
     * [messages received](MESSAGES.Received)
