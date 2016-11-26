@@ -156,7 +156,7 @@ Communication between users:
     * [write message](MESSAGES.Write)
     * [messages received](MESSAGES.Received)
     * [messages sent](MESSAGES.Sent)
-* email sending to students
+* [email](MESSAGES.Email) to students
 
 ## STATS
 
