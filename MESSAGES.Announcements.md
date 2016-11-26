@@ -4,7 +4,7 @@ The **MESSAGES > Announcements** option allows system administrators to publish 
 * On MESSAGES > Announcements
 * After [logging in](PROFILE.Log in). When a user logs in, he/she can click on _Do not show again_ and the announcement will no longer be displayed after log in.
 
-# Editing notices
+## Editing notices
 
 Only system administrators can edit global announcements.
 
