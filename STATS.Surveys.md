@@ -30,7 +30,13 @@ When you fill in the fields, you must press the button _Create survey_. The new 
 
 ## Edit survey
 
-To **edit** an existing survey, click on the survey title to view the survey and then click on the _Edit_ icon. A form identical to the one for [creating a new survey](#new-survey) will appear. When the editing is finished, click the _Save_ button.
+To **remove** an existing survey, click on the _Remove_ icon (red cross). To effectively remove the survey you will have to confirm the deletion by clicking on the _Remove survey_ button.
+
+To **reset** the voting of an existing survey, click on the _Reset_ icon (recycle symbol). To effectively reset the survey you will have to confirm the reset by clicking on the _Reset survey_ button.
+
+To **hide** an existing survey, click on the _Hide_ icon (eye). To **unhide** a hidden survey, click the _Unhide_ icon (strikethrough eye).
+
+To **edit** an existing survey, click on the _Edit_ icon. A form identical to the one for [creating a new survey](#new-survey) will appear. When the editing is finished, click on the _Save_ button.
 
 ## Questions
 
