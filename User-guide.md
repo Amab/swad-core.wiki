@@ -34,7 +34,7 @@ Each of the options in each tab is detailed below.
 
 Global configuration and administration of countries:
 
-* search institutions, centres, degrees, courses, users and documents
+* [search](SYSTEM.Search) institutions, centres, degrees, courses, users and documents
 * listing and editing [countries](SYSTEM.Countries)
 * list of [pending institutions, centres, degrees and courses](SYSTEM.Pending)
 * removing old unused courses
@@ -48,7 +48,7 @@ Global configuration and administration of countries:
 
 Management of institutions of the selected country:
 
-* search institutions, centres, degrees, courses, users and documents
+* [search](COUNTRY.Search) institutions, centres, degrees, courses, users and documents
 * [information](COUNTRY.Information) about the selected country
 * listing and editing [institutions](COUNTRY.Institutions) of the selected country
 
@@ -56,7 +56,7 @@ Management of institutions of the selected country:
 
 Management of centres of the selected institution:
 
-* search institutions, centres, degrees, courses, users and documents
+* [search](INSTITUTION.Search) institutions, centres, degrees, courses, users and documents
 * [information](INSTITUTION.Information) about the selected institution
 * listing and editing [centres](INSTITUTION.Centres) of the selected institution
 * listing and editing departments of the selected institution
@@ -69,7 +69,7 @@ Management of centres of the selected institution:
 
 Management of degrees of the selected centre:
 
-* search institutions, centres, degrees, courses, users and documents
+* [search](CENTRE.Search) institutions, centres, degrees, courses, users and documents
 * [information](CENTRE.Information) about the selected centre
 * listing and editing [degrees](CENTRE.Degrees) of the selected centre
 * [documents](CENTRE.Documents) uploaded by centre administrators
@@ -79,7 +79,7 @@ Management of degrees of the selected centre:
 
 Management of courses of the selected degree:
 
-* search institutions, centres, degrees, courses, users and documents
+* [search](DEGREE.Search) institutions, centres, degrees, courses, users and documents
 * [information](DEGREE.Information) about the selected degree
 * listing and editing [courses](DEGREE.Courses) of the selected degree
 * [documents](DEGREE.Documents) uploaded by degree administrators
@@ -89,7 +89,7 @@ Management of courses of the selected degree:
 
 Information and documentation of the selected course:
 
-* search institutions, centres, degrees, courses, users and documents
+* [search](COURSE.Search) institutions, centres, degrees, courses, users and documents
 * [information](COURSE.Information) about the selected course
 * teaching guide of the course
 * agenda / program of lectures and practicals
