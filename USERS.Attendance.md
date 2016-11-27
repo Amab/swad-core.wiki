@@ -56,3 +56,12 @@ To **remove** an existing event, click on the _Remove_ icon (red cross). To effe
 To **hide** an existing event, click on the _Hide_ icon (eye). To **unhide** a hidden event, click the _Unhide_ icon (strikethrough eye).
 
 To **edit** an existing event, click on the _Edit_ icon. A form identical to the one for [creating a new event](#new-event) will appear. When the editing is finished, click on the _Save_ button.
+
+## Attendance list
+
+To check the attendance list for all the events, click on **USERS > Attendance > Attendance list**. You can select the [groups](USERS.Groups) and students for which you want to consult the attendance. After selecting students, click on the _Show list_ button.
+
+The following information will be displayed for the selected users:
+* **Events**. List with all attendance events. By default all events attended by at least one student of the selected ones are marked as selected. You can select or deselect any event and click on _Update attendance_.
+* **Attendance**. Attendance table with one row for each student and one column for each event. In each box appears an icon that represents if the student attended or not to that event. The final column shows the number of total events that each student attended. The last row summarizes the number of students attending each event. You can click on the _Print_ icon in the upper left corner to print the attendance table.
+* **Details**. Below the attendance table there is a _Show more details_ button. Clicking on it will show detailed information for each student, including comments from students and teachers. If these details are visible, clicking on the _Print_ icon in the previous attendance table will also show these details ready to be printed.
