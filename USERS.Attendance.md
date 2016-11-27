@@ -1,17 +1,22 @@
-**How to control users' attendance using SWAD?**
+# Attendance
+
+In **USERS > Attendance** teachers can control attendance of students to classes by creating attendance events (each event may correspond to a class or seminar on a specific date).
+
+If the course has [groups](USERS.Groups), you can choose to list either the attendance events for the groups to which you belong (_Only my groups_) or all the attendance events for the course (_All groups_).
+
+## How to control users' attendance using SWAD?
 
 1. Choose one of your courses.
 2. Go to USERS > Attendance.
-3. If the event (class, seminar, conference) does not exist, create it by clicking on "New event".
+3. If the event (class, seminar, conference) does not exist, create it by clicking on [New event](#new-event).
 4. Choose one of the events by clicking on the title.
-5. Select users present.
+5. Mark students attending the event. As a teacher, you can optionally comment on the student.
 6. Finally click "Save".
 
-
-**How to control users' attendance using SWADroid?**
+## How to control users' attendance using SWADroid?
 
 1. You need to have installed the [app SWADroid](https://play.google.com/store/apps/details?id=es.ugr.swad.swadroid) in your Android device (phone or tablet).
-2. Before the roll call you must create an event in SWAD (web) within USERS > Attendance.
+2. Before the roll call you must [create the event](#new-event) in SWAD (web) within USERS > Attendance.
 3. Open SWADroid on your phone or tablet.
 4. Choose one of your courses.
 5. Go to Users > Roll call.
@@ -26,3 +31,28 @@
     * When you have scanned all QR codes, finish by clicking on the "Back" button on your Android device.
     * The list of students with those students present marked with OK tip appears.
 11. Send the list by clicking on the top SWAD icon representing an arrow.
+
+## New event
+
+To **create** a new attendance event, you must click on the _New event_ icon (plus sign) at the top left of the box or the button _New assignment_. A form appears with the following fields:
+
+* **Title**. A title for the event.
+* **Start date**. Date and time when the event will start.
+* **End date**. Date and time when the event will end.
+* **Teachers' comment**. Teachers can add comments about each student, which can be:
+    * Hidden to the student (default)
+    * Visible by the student
+* **Description**. Optional description about the event.
+* **Groups**. Students involved in the event:
+    * Any student from the whole course
+    * Only students from selected groups
+
+When you fill in the fields, you must press the button _Create event_. The new event will be listed.
+
+## Edit event
+
+To **remove** an existing event, click on the _Remove_ icon (red cross). To effectively remove the event you will have to confirm the deletion by clicking on the _Remove event_ button.
+
+To **hide** an existing event, click on the _Hide_ icon (eye). To **unhide** a hidden event, click the _Unhide_ icon (strikethrough eye).
+
+To **edit** an existing event, click on the _Edit_ icon. A form identical to the one for [creating a new event](#new-event) will appear. When the editing is finished, click on the _Save_ button.
