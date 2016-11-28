@@ -14,4 +14,6 @@ When you click on _Edit_ two boxes appear:
     * **WWW**. URL to which the link will point.
 * **Banners**. The second box allows you to **edit the existing banners**. You can change any of the four previous columns.
 
+To **remove** a banner, click on the _Remove_ icon (red cross). No confirmation is required.
+
 You can also **hide** visible banners by clicking on the _Hide_ icon (eye), and **unhide** hidden banners by clicking on the _Unhide_ icon (strikethrough eye).
