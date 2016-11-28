@@ -39,7 +39,7 @@ Global configuration and administration of countries:
 * list of [pending institutions, centres, degrees and courses](SYSTEM.Pending)
 * removing [old unused courses](SYSTEM.Old)
 * listing and editing [types of degrees](SYSTEM.Studies)
-* listing and editing allowed mail domains for notifications
+* listing and editing [email domains allowed for notifications](SYSTEM.Domains)
 * listing and editing banners
 * listing and editing institutional links
 * listing and editing [plugins](http://openswad.org/ws/)
