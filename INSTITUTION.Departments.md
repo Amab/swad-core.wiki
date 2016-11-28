@@ -1,0 +1,17 @@
+# Departments
+
+The **SYSTEM > Departments** option lists the departments of the selected [institution](INSTITUTION.Information) and the number of teachers in each department. A department may be a division of the institution that comprises a group of [teachers](USERS.Teachers) (for example a university department).
+
+## Edit
+
+Institution administrators and system administrators can edit departments by clicking on the _Edit_ icon (pencil) in the upper left corner.
+
+When you click on _Edit_ two boxes appear:
+* **New department**. The first box allows you to **add a new department** by filling in the following columns and then clicking on the _Create department_ button:
+    * **Institution**. Selection of the institution among all of the current country. By default, the [current institution](INSTITUTION.Information) is selected.
+    * **Short name**. Short name (acronym) of the department.
+    * **Full name**. Full name of the department.
+    * **WWW**. Complete web address of the department. If it does not exist, indicate the web address of the institution.
+* **Departments**. The second box allows you to **edit the existing departments**. You can change any of the four previous columns.
+
+To **remove** a department, click on the _Remove_ icon (red cross). No confirmation is required. You can only remove a department if there are no teachers belonging to that department.
