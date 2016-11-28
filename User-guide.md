@@ -38,7 +38,7 @@ Global configuration and administration of countries:
 * listing and editing [countries](SYSTEM.Countries)
 * list of [pending institutions, centres, degrees and courses](SYSTEM.Pending)
 * removing [old unused courses](SYSTEM.Old)
-* listing and editing types of degrees
+* listing and editing [types of degrees](SYSTEM.Studies)
 * listing and editing allowed mail domains for notifications
 * listing and editing banners
 * listing and editing institutional links
