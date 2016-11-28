@@ -7,7 +7,7 @@ The **SYSTEM > Domains** list the email domains allowed to send [notifications](
 
 The list can be sorted by any of the three columns by clicking on the column heading. By default it is sorted by the third column (number of users).
 
-# Edit
+## Edit
 
 System administrators can edit email domains by clicking on the _Edit_ icon (pencil) in the upper left corner.
 
