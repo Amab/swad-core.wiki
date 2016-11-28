@@ -1,6 +1,6 @@
 # Places
 
-The **SYSTEM > Places** option lists the places of the selected [institution](INSTITUTION.Information) and the number of [centres](INSTITUTION.Centres) in each place. A place may be a location, a city, a campus or the headquarters of the institution and comprises a group of centres. Each centre will be associated with a place.
+The **INSTITUTION > Places** option lists the places of the selected [institution](INSTITUTION.Information) and the number of [centres](INSTITUTION.Centres) in each place. A place may be a location, a city, a campus or the headquarters of the institution and comprises a group of centres. Each centre will be associated with a place.
 
 You can sort the list of places alphabetically by the name of the place or numerically descending by the number of centres (default option). To change the sorting criteria, click on the header of one of the two columns.
 
