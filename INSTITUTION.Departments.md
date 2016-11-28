@@ -2,6 +2,8 @@
 
 The **SYSTEM > Departments** option lists the departments of the selected [institution](INSTITUTION.Information) and the number of teachers in each department. A department may be a division of the institution that comprises a group of [teachers](USERS.Teachers) (for example a university department).
 
+You can sort the list alphabetically by the name of the department (default option) or numerically descending by the number of teachers. To do this, click on the header of one of the two columns.
+
 ## Edit
 
 Institution administrators and system administrators can edit departments by clicking on the _Edit_ icon (pencil) in the upper left corner.
