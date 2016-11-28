@@ -59,9 +59,9 @@ Management of centres of the selected institution:
 * [search](Search) institutions, centres, degrees, courses, users and documents
 * [information](INSTITUTION.Information) about the selected institution
 * listing and editing [centres](INSTITUTION.Centres) of the selected institution
-* listing and editing departments of the selected institution
-* listing and editing places (campuses) of the selected institution
-* listing and editing holidays in the campuses of the selected institution
+* listing and editing [departments](INSTITUTION.Departments) of the selected institution
+* listing and editing [places](INSTITUTION.Places) (headquarters or campuses) of the selected institution
+* listing and editing [holidays](INSTITUTION.Holidays) in the places of the selected institution
 * [documents](INSTITUTION.Documents) uploaded by institution administrators
 * [shared files](INSTITUTION.Shared) between students, teachers and administrators
 
