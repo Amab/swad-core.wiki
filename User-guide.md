@@ -41,7 +41,7 @@ Global configuration and administration of countries:
 * listing and editing [types of degrees](SYSTEM.Studies)
 * listing and editing [email domains allowed for notifications](SYSTEM.Domains)
 * listing and editing [banners](SYSTEM.Banners)
-* listing and editing [institutional links](SYSTEM.Links)
+* listing and editing [system links](SYSTEM.Links)
 * listing and editing [plugins](http://openswad.org/ws/)
 
 ## COUNTRY
