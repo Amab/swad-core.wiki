@@ -2,14 +2,14 @@
 
 In **PROFILE > Preferences** you can change your preferences on the following features:
 
-* Language
-* Calendar
-* Icons
-* Theme (colors)
-* Menu
-* Columns
-* Privacy
-* Notifications
+* [Language](#language)
+* [Calendar](#calendar)
+* [Icons](#icons)
+* [Theme](#theme) (colors)
+* [Menu](#menu)
+* [Columns](#columns)
+* [Privacy](#privacy)
+* [Notifications](#notifications)
 
 ## Language
 
@@ -31,7 +31,7 @@ In **PROFILE > Preferences** you can change your preferences on the following fe
 ## Icons
 
 * [Awesome](http://fontawesome.io/icons/) (default)
-* [Nuvola](http//www.icon-king.com/projects/nuvola/)
+* [Nuvola](http://www.icon-king.com/projects/nuvola/)
 
 ## Theme
 
