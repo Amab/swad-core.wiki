@@ -1,6 +1,6 @@
 # Departments
 
-The **SYSTEM > Departments** option lists the departments of the selected [institution](INSTITUTION.Information) and the number of [teachers](USERS.Teachers) in each department. A department may be an academic division of the institution that comprises a group of teachers (for example a university department).
+The **INSTITUTION > Departments** option lists the departments of the selected [institution](INSTITUTION.Information) and the number of [teachers](USERS.Teachers) in each department. A department may be an academic division of the institution that comprises a group of teachers (for example a university department).
 
 You can sort the list alphabetically by the name of the department (default option) or numerically descending by the number of teachers. To change the sorting criteria, click on the header of one of the two columns.
 
