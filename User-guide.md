@@ -184,6 +184,7 @@ Personal information of the user identified:
 * [changing role and log out](PROFILE.Session)
 * [list of courses](PROFILE.Courses)
 * [timetable](PROFILE.Timetable)
+* [agenda](PROFILE.Agenda)
 * [account](PROFILE.Account) data (nickname, email, ID, [password](PROFILE.Password))
 * [record card](PROFILE.Record) with personal data
 * [institution, centre and department](PROFILE.Institution)
