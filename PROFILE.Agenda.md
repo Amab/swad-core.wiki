@@ -31,4 +31,4 @@ To **remove** an event click the _Remove_ icon located under the event dates.
 
 To **hide** a visible event click the _Hide_ icon located under the event dates. To **unhide** a hidden event click the _Unhide_ icon (strikethrough eye) located under the event dates.
 
-To **edit** an event click the _Edit_ icon (pencil) located under the event dates.
+To **edit** an event click the _Edit_ icon (pencil) located under the event dates, fill the form fields and press the _Save_ button.
