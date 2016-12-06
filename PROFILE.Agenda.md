@@ -2,6 +2,12 @@
 
 The **PROFILE > Agenda** option displays your agenda/calendar. The option displays a list of events sorted down (from the future to the past) by start date or end date (default option).
 
+Current date events are highlighted in the **Today** box at the top of the list.
+
+You can choose to show:
+* **All your events**. To select this option, click on the icon representing a closed red lock and an open green lock.
+* **Only your events that are public and visible**, that is, your events that can be seen by users who share some course with you. To select this option, click on the icon representing an open green lock.
+
 For each event the following information is displayed:
 * Start date
 * End date
@@ -32,3 +38,5 @@ To **remove** an event click the _Remove_ icon located under the event dates.
 To **hide** a visible event click the _Hide_ icon located under the event dates. To **unhide** a hidden event click the _Unhide_ icon (strikethrough eye) located under the event dates.
 
 To **edit** an event click the _Edit_ icon (pencil) located under the event dates, fill the form fields and press the _Save_ button.
+
+To **make an event public**, that is, visible by users who share some course with you, click the icon representing a closed red lock. To **make an event private**, that is, only visible by you, click the icon representing an open green lock.
