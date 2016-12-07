@@ -41,21 +41,6 @@ In the upper left corner of each record card there are a series of icons for int
 
 The teacher office hours timetable is displayed. Each teacher can edit his/her timetable in [PROFILE > Timetable](PROFILE.Timetable).
 
-### Agenda
-
-The **USERS > Teachers > Record card > View agenda** option displays the teacher's public agenda/calendar with a list of events sorted down (from the future to the past) by start date or end date (default option).
-
-Current date events are highlighted in the **Today** box at the top of the list.
-
-For each event the following information is displayed:
-* Start date
-* End date
-* Event
-* Location
-* Description (optional)
-
-Each teacher can edit his/her agenda/calendar in [PROFILE > Agenda](PROFILE.Agenda).
-
 ## Print record cards
 
 At the top of the list of teachers' record cards is a link to display a **print view**, in which it is possible to select the number of record cards per page, between 1 (default) and 10.
