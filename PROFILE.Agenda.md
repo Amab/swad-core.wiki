@@ -1,12 +1,10 @@
 # Agenda
 
+## My agenda
+
 The **PROFILE > Agenda** option displays your agenda/calendar. The option displays a list of events sorted down (from the future to the past) by start date or end date (default option).
 
 Current date events are highlighted in the **Today** box at the top of the list.
-
-You can choose to show:
-* **All your events**. To select this option, click on the icon representing a closed red lock and an open green lock.
-* **Only your events that are public and visible**, that is, your events that can be seen by users who share some course with you. To select this option, click on the icon representing an open green lock.
 
 For each event the following information is displayed:
 * Start date
@@ -15,9 +13,15 @@ For each event the following information is displayed:
 * Location
 * Description (optional)
 
+## Public agenda
+
+You can click the _View my public agenda_ (eye) in the upper left corner of **PROFILE > Agenda** to display only your present and future public visible events, those that can be seen by users who share some course with you.
+
+The _View agenda_ icon (calendar) in the upper left corner of a user's record card displays the user's public agenda/calendar with a list of present and future public visible events sorted down (from the future to the past) by start date or end date (default option). Current date events are highlighted in the **Today** box at the top of the list.
+
 ## QR code
 
-If you are a teacher, clicking on the **QR code** icon in the upper left corner of the box will display a QR code that contains a link to your public agenda. The image with the QR code can be printed and fixed on the door of your office. Students can scan the QR code with their smartphones to access the SWAD platform, log in and view the current and future events of your agenda that you have marked as public and visible events.
+Clicking on the **QR code** icon in the upper left corner of **PROFILE > Agenda** the box will display a QR code that contains a link to your public agenda. The image with the QR code can be printed and fixed on the door of your office. Students can scan the QR code with their smartphones to access the SWAD platform, log in and view the current and future events of your agenda that you have marked as public and visible events.
 
 ## New event
 
