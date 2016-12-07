@@ -2,7 +2,7 @@
 
 ## My agenda
 
-The **PROFILE > Agenda** option displays your agenda/calendar. The option displays a list of events sorted down (from the future to the past) by start date or end date (default option).
+The **PROFILE > Agenda** option displays your agenda/calendar. The option displays a list of events sorted by start date (default option) or end date.
 
 Current date events are highlighted in the **Today** box at the top of the list.
 
@@ -17,7 +17,7 @@ For each event the following information is displayed:
 
 You can click the _View my public agenda_ (eye) in the upper left corner of **PROFILE > Agenda** to display only your present and future public visible events, those that can be seen by users who share some course with you.
 
-The _View agenda_ icon (calendar) in the upper left corner of a user's record card displays the user's public agenda/calendar with a list of present and future public visible events sorted down (from the future to the past) by start date or end date (default option). Current date events are highlighted in the **Today** box at the top of the list.
+The _View agenda_ icon (calendar) in the upper left corner of a user's record card displays the user's public agenda/calendar with a list of present and future public visible events sorted by start date (default option) or end date. Current date events are highlighted in the **Today** box at the top of the list.
 
 ## QR code
 
