@@ -123,7 +123,7 @@ Information and management of groups and users:
 * management of [types of groups and groups](USERS.Groups)
 * list and record cards of [students](USERS.Students)
     * editing fields of [custom record cards](USERS.Students#record-cards)
-* list, record cards, scheduling of tutorials and public agendas of [teachers](USERS.Teachers)
+* list, record cards, and scheduling of tutorials of [teachers](USERS.Teachers)
 * [others](USERS.Others): administrators and guests
     * list of [administrators](USERS.Administrators)
     * list and record cards of [guests](USERS.Guests)
