@@ -110,7 +110,7 @@ Evaluation of students in the selected course:
 * [uploading assignments and other works](ASSESSMENT.Works)
 * review of assignments and other works submitted by students
 * [self-assessment tests](ASSESSMENT.Tests)
-* academic calendar
+* academic [calendar](ASSESSMENT.Calendar)
 * exam announcements
 * individualized [marks](ASSESSMENT.Marks)
 * student record card in the course
