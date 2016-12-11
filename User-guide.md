@@ -111,7 +111,7 @@ Evaluation of students in the selected course:
 * review of assignments and other works submitted by students
 * [self-assessment tests](ASSESSMENT.Tests)
 * academic [calendar](ASSESSMENT.Calendar)
-* exam announcements
+* [exam announcements](ASSESSMENT.Announcements)
 * individualized [marks](ASSESSMENT.Marks)
 * student record card in the course
 
