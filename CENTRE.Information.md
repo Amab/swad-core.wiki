@@ -1,4 +1,6 @@
-The CENTRE > Information option displays a table with basic information about the selected centre, automatically generated, with the following items:
+# Information about centre
+
+The **CENTRE > Information** option displays a table with basic information about the selected centre, automatically generated, with the following items:
 
 * _Logo_.
     Logo of the centre.
