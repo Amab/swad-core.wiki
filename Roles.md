@@ -1,3 +1,5 @@
+# Roles
+
 Each user has a role of student or teacher at each of the courses in which he/she is enrolled. In addition, some users may be administrators.
 
 These are all available roles:
