@@ -1,4 +1,6 @@
-The DEGREE > Information option displays a table with basic information about the selected degree, automatically generated, with the following items:
+# Information about degree
+
+The **DEGREE > Information** option displays a table with basic information about the selected degree, automatically generated, with the following items:
 
 * _Logo_.
     Logo of the degree.
