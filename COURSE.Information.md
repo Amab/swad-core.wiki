@@ -1,4 +1,6 @@
-The COURSE > Information option displays information about the selected course, in two boxes:
+# Information about course
+
+The **COURSE > Information** option displays information about the selected course, in two boxes:
 
 1. The **first box shows a table with basic information** about the course, automatically generated, with the following items:
 
