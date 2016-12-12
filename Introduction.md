@@ -1,3 +1,5 @@
+# Introduction
+
 [SWAD](https://openswad.org/) (Shared Workspace At a Distance) is a [free](http://openswad.org/source/) platform for [blended learning](https://en.wikipedia.org/wiki/Blended_learning) and teaching management. It has been developed and used at the [University of Granada (UGR)](http://www.ugr.es/) since 1999 and since 2012 it is used in other universities.
 
 SWAD integrates into a web tool various functions to support learning, teaching and management of data from students and teachers. These include access to information on the courses (teaching guide, timetables, bibliography,...), documents storage (notes, presentations, problems, practice outlines...), lists and record cards of students and teachers, social network, discussion forums, assignments, student's self-assessment through interactive tests, and individual consultation of marks. Some of its main features are also available as an [app for Android](https://openswad.org/swadroid/) and will be available in a future [app for iOS](https://twitter.com/iswad_ugr).
