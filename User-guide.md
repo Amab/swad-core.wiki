@@ -108,7 +108,7 @@ Evaluation of students in the selected course:
 * information on the assessment system
 * [assignments](ASSESSMENT.Assignments)
 * [uploading assignments and other works](ASSESSMENT.Works)
-* review of assignments and other works submitted by students
+* [review of assignments and other works](ASSESSMENT.Homework) submitted by students
 * [self-assessment tests](ASSESSMENT.Tests)
 * academic [calendar](ASSESSMENT.Calendar)
 * [exam announcements](ASSESSMENT.Announcements)
