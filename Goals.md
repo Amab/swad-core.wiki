@@ -1,3 +1,5 @@
+# Goals
+
 The objectives addressed in the development of the platform SWAD can be specified depending on its potential beneficiaries:
 
 * For teachers and other administrators of the platform, the objectives were carrying through internet the management tasks related to a course and its students, and improved mentoring and general communication with them.
