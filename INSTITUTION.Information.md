@@ -1,3 +1,5 @@
+# Information about institution
+
 The INSTITUTION > Information option displays a table with basic information about the selected institution, automatically generated, with the following items:
 
 * _Logo_.
