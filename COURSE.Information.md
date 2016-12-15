@@ -2,8 +2,8 @@
 
 The **COURSE > Information** option displays information about the selected course, in two boxes:
 
-1. **Basic information** about the course, automatically generated.
-2. **Textual information**, editable by teachers.
+1. **[Basic information](#basic-information)** about the course, automatically generated.
+2. **[Textual information](#textual-information)**, editable by teachers.
 
 ## Basic information
 
