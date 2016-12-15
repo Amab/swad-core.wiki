@@ -2,29 +2,37 @@
 
 The **COURSE > Information** option displays information about the selected course, in two boxes:
 
-1. The **first box shows a table with basic information** about the course, automatically generated, with the following items:
+1. **Basic information** about the course, automatically generated.
+2. **Textual information**, editable by teachers.
 
-    * _Degree_.
-        Editable by centre administrators, institution administrators and system administrators.
-    * _Course_.
-        Full name of the course
-    * _Short name_.
-        Short name of the course
-    * _Year or semester_.
-        Editable by teachers, degree administrators, centre administrators, institution administrators and system administrators.
-    * _Institutional code_.
-        Optional. Editable by teachers, degree administrators, centre administrators, institution administrators and system administrators.
-    * _Internal code_.
-        Automatically generated when the course was created.
-    * _Shortcut_.
-        Direct link to the course inside SWAD. You can copy this link and put it in an external web page to enter directly to the course.
-    * _Teachers_.
-        Current number of teachers registered in the course.
-    * _Students_.
-        Current number of teachers registered in the course.
-    * _Indicators_.
-        Number of quality indicators (0 to 5) fulfilled by the course.
+## Basic information
 
-   The _Print_ icon at the top left of the box shows a printable version of this table, including a QR code associated to the course.
+The **first box shows a table with basic information** about the course, automatically generated, with the following items:
 
-2. The **second box shows a wider textual information**, editable by teachers.
+* **Degree**.  Editable by centre administrators, institution administrators and system administrators.
+* **Course**. Full name of the course
+* **Short name**. Short name of the course
+* **Year or semester**. Editable by teachers, degree administrators, centre administrators, institution administrators and system administrators.
+* **Institutional code**. Optional. Editable by teachers, degree administrators, centre administrators, institution administrators and system administrators.
+* **Internal code**. Automatically generated when the course was created.
+* **Shortcut**. Direct link to the course inside SWAD. You can copy this link and put it in an external web page to enter directly to the course.
+* **Teachers**.  Current number of teachers registered in the course.
+* **Students**. Current number of teachers registered in the course.
+* **Indicators**. Number of quality indicators (0 to 5) fulfilled by the course.
+
+The _Print_ icon at the top left of the box shows a printable version of this table, including a QR code associated to the course.
+
+## Textual information
+
+The **second box shows a wider textual information**, editable by teachers. Teachers can force students to read this information by checking the _Force students to read this information_ checkbox.
+
+### Edit
+
+To edit the information about the course, you must click on the _Edit_ icon (pencil) at the top left of the box. A new box titled **Source of information** is displayed in which you can choose one of the following options:
+
+* **Do not give any information**.
+* **Internal editor**. A specific editor for syllabus (lectures and practicals).
+* **Plain text**. A [plain text](https://en.wikipedia.org/wiki/Plain_text) editor. You can write inline math formulas with `\(LaTeX\)` or centered equations with `$$LaTeX$$` or `\[LaTeX\]`.
+* **Rich text**. A rich text editor. In this case you can use [Pandoc's Markdown](http://pandoc.org/MANUAL.html#pandocs-markdown) to format the text. You can also write inline math formulas with `$LaTeX$` or centered equations with `$$LaTeX$$`.
+* **Web page hosted in SWAD**. A page uploaded to SWAD server. A form is shown to upload either a single HTML file if your page contains no images, or a ZIP file containing an `index.html` or `index.htm` HTML file and a folder with image files.
+* **Link to web page hosted on another server**. You have to write a URL, that is, a link to a page or external document hosted on another server.
