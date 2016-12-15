@@ -91,21 +91,21 @@ Information and documentation of the selected course:
 
 * [search](Search) institutions, centres, degrees, courses, users and documents
 * [information](COURSE.Information) about the selected course
-* teaching guide of the course
-* agenda / program of lectures and practicals
+* [teaching guide](COURSE.Guide) of the course
+* [syllabus](COURSE.Syllabus) of lectures and practicals
 * [documents](COURSE.Documents) (notes, presentations, problems,...)
 * [private files](COURSE.Private) (only for teachers)
 * [shared files](COURSE.Shared) between students and teachers
 * [class timetable](COURSE.Timetable)
-* bibliography
-* FAQ (Frequently Asked Questions)
-* links
+* [bibliography](COURSE.Bibliography)
+* [FAQ (Frequently Asked Questions)](COURSE.FAQ)
+* [links](COURSE.Links)
 
 ## ASSESSMENT
 
 Evaluation of students in the selected course:
 
-* information on the assessment system
+* information on the [assessment system](ASSESSMENT.System)
 * [assignments](ASSESSMENT.Assignments)
 * [uploading assignments and other works](ASSESSMENT.Homework#for-students)
 * [review of assignments and other works](ASSESSMENT.Homework#for-teachers) submitted by students
