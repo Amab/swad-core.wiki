@@ -30,9 +30,9 @@ A form is shown with two drop-down menus:
     * [Webs / social networks](#webs--social-networks)
     * [Language](#language)
     * [Icons](#icons)
-    * [Theme](#theme)
-    * [Calendar](#calendar)
     * [Menu](#menu)
+    * [Calendar](#calendar)
+    * [Theme](#theme)
     * [Columns](#columns)
     * [Privacy](#privacy)
 
@@ -322,13 +322,13 @@ For each [icon set](PROFILE.Preferences), this statistic displays information ab
 * Number of users who have chosen that icon set
 * Percentage of users who have chosen that icon set
 
-## Theme
+## Menu
 
-For each [theme (colours)](PROFILE.Preferences), this statistic displays information about:
+For each [menu layout](PROFILE.Preferences), this statistic displays information about:
 
-* Theme
-* Number of users who have chosen that theme
-* Percentage of users who have chosen that theme
+* Menu layout (horizontal / vertical)
+* Number of users who have chosen that menu layout
+* Percentage of users who have chosen that menu layout
 
 ## Calendar
 
@@ -338,13 +338,13 @@ For each of the two options on the [first day of the week (Monday or Sunday)](PR
 * Number of users who have chosen that option
 * Percentage of users who have chosen that option
 
-## Menu
+## Theme
 
-For each [menu layout](PROFILE.Preferences), this statistic displays information about:
+For each [theme (colours)](PROFILE.Preferences), this statistic displays information about:
 
-* Menu layout (horizontal / vertical)
-* Number of users who have chosen that menu layout
-* Percentage of users who have chosen that menu layout
+* Theme
+* Number of users who have chosen that theme
+* Percentage of users who have chosen that theme
 
 ## Columns
 
