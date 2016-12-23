@@ -29,9 +29,9 @@ A form is shown with two drop-down menus:
     * [Surveys](#surveys)
     * [Webs / social networks](#webs--social-networks)
     * [Language](#language)
-    * [Calendar](#calendar)
     * [Icons](#icons)
     * [Theme](#theme)
+    * [Calendar](#calendar)
     * [Menu](#menu)
     * [Columns](#columns)
     * [Privacy](#privacy)
@@ -314,14 +314,6 @@ For each [language](PROFILE.Preferences), this statistic displays information ab
 * Number of users who have chosen that language
 * Percentage of users who have chosen that language
 
-## Calendar
-
-For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences), information is displayed about:
-
-* Calendar (First day of the week: Monday / Sunday)
-* Number of users who have chosen that option
-* Percentage of users who have chosen that option
-
 ## Icons
 
 For each [icon set](PROFILE.Preferences), this statistic displays information about:
@@ -337,6 +329,14 @@ For each [theme (colours)](PROFILE.Preferences), this statistic displays informa
 * Theme
 * Number of users who have chosen that theme
 * Percentage of users who have chosen that theme
+
+## Calendar
+
+For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences), information is displayed about:
+
+* Calendar (First day of the week: Monday / Sunday)
+* Number of users who have chosen that option
+* Percentage of users who have chosen that option
 
 ## Menu
 
