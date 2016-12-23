@@ -4,9 +4,9 @@ In **PROFILE > Preferences** you can change your preferences on the following fe
 
 * [Language](#language)
 * [Icons](#icons)
-* [Theme](#theme) (colors)
-* [Calendar](#calendar)
 * [Menu](#menu)
+* [Calendar](#calendar)
+* [Theme](#theme) (colors)
 * [Columns](#columns)
 * [Privacy](#privacy)
 * [Notifications](#notifications)
@@ -28,22 +28,22 @@ In **PROFILE > Preferences** you can change your preferences on the following fe
 * [Awesome](http://fontawesome.io/icons/) (default)
 * [Nuvola](http://www.icon-king.com/projects/nuvola/)
 
-## Theme
+## Menu
 
-* White (default)
-* Grey
-* Blue
-* Yellow
+* Horizontal (default)
+* Vertical
 
 ## Calendar
 
 * First day of the week: Monday (default)
 * First day of the week: Sunday
 
-## Menu
+## Theme
 
-* Horizontal (default)
-* Vertical
+* White (default)
+* Grey
+* Blue
+* Yellow
 
 ## Columns
 
