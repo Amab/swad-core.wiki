@@ -128,11 +128,11 @@ Information and management of groups and users:
     * list of [administrators](USERS.Administrators)
     * list and record cards of [guests](USERS.Guests)
     * list of [duplicates](USERS.Duplicates)
+* [user administration](USERS.Administration)
 * [attendance control](USERS.Attendance)
 * enrolment requests
     * [sign up](USERS.Sign up)
     * management of [enrolment requests](USERS.Requests)
-* [user administration](USERS.Administration)
 * list of [connected users](USERS.Connected)
     * [last clicks in real time](USERS.Connected#last-clicks)
 
