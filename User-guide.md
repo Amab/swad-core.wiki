@@ -132,7 +132,7 @@ Information and management of groups and users:
 * enrolment requests
     * [sign up](USERS.Sign up)
     * management of [enrolment requests](USERS.Requests)
-* user administration
+* [user administration](USERS.Administration)
 * list of [connected users](USERS.Connected)
     * [last clicks in real time](USERS.Connected#last-clicks)
 
