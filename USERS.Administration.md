@@ -8,13 +8,13 @@ To manage a single user click on one of these links:
 * **USERS > Teachers > Administer one user**
 * **USERS > Others > Administer one user**
 
-and then enter one of these three identifiers:
+Then enter one of these three identifiers:
 
 * @nickname
 * email
 * ID number (DNI, cédula, passport...)
 
-and then click the **Continue** button.
+and click the **Continue** button.
 
 ## Administer multiple users
 
