@@ -164,7 +164,7 @@ Statistics and monitoring of visits:
 
 * [surveys](STATS.Surveys)
 * big [figures](STATS.Figures) (system utilization)
-* stats on degrees
+* [stats on degrees](STATS.Degrees)
 * course indicators
 * course access statistics
     * query by user, date, time, action,...
