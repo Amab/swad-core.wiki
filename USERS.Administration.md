@@ -18,12 +18,12 @@ and click the **Continue** button.
 
 ## Administer multiple users
 
-To manage several students/teachers in a course, click on one of these links:
+If you are a course teacher, you can manage (enroll, remove,...) several students simultaneously. To manage several students/teachers in a course, go to the course and click on one of these links:
 
 * **USERS > Students > Administer multiple students**
 * **USERS > Teachers > Administer multiple teachers**
 
-and then follow these steps:
+Then follow these steps:
 
 ### Step 1: Provide a list of users
 
@@ -55,3 +55,13 @@ Select the groups in/from which you want to register/remove users.You can only s
 ### Step 4: Confirm the enrollment / removing
 
 For security, you must check "_I understand that this action can not be undone._" and enter your password. Then click the **Confirm** button.
+
+## Remove all students
+
+If you are a teacher of a course, you can eliminate all the students enrolled in it. To remove all the students in a course, go to the course and click on **USERS > Students > Administer multiple students > Remove all students**.
+
+You will be asked for confirmation. To confirm deletion, you must check "_I understand that this action can not be undone._", enter your password, and click on the **Remove all students** button.
+
+Please confirm the removal only if you are sure of what you want to do. Note that eliminating students assumes that, although students' data will not be removed in other courses, they will no longer enrolled in the current course, and also all the works submitted by them in the course, their record cards for the course, and their enrollment in groups of the course will be removed.
+
+If you just want to update the student list, instead of deleting all students and then adding the updated list, it's probably a much better idea to go to [Administer multiple students](#administer_multiple_users) and select the **Update** action in step 2.
