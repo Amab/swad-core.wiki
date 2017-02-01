@@ -18,7 +18,7 @@ The **first box shows a table with basic information** about the course, automat
 * **Shortcut**. Direct link to the course inside SWAD. You can copy this link and put it in an external web page to enter directly to the course.
 * **Teachers**.  Current number of teachers registered in the course.
 * **Students**. Current number of teachers registered in the course.
-* **Indicators**. Number of quality indicators (0 to 5) fulfilled by the course.
+* **Indicators**. Number of quality indicators (0 to 5) fulfilled by the course, linking to [STATS > Indicators](STATS.Indicators).
 
 The _Print_ icon at the top left of the box shows a printable version of this table, including a QR code associated to the course.
 
