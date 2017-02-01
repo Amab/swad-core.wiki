@@ -166,10 +166,10 @@ Statistics and monitoring of visits:
 * big [figures](STATS.Figures) (system utilization)
 * [stats on degrees](STATS.Degrees)
 * course indicators
-* course access statistics
+* [course access statistics](STATS.Visits#visits-to-course)
     * query by user, date, time, action,...
     * detailed list of access
-* global access statistics
+* [global access statistics](STATS.Visits#global-visits)
     * query by user, date, time, action, degree, course,...
     * clicks in real time
 * [report of use](STATS.Report)
