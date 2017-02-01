@@ -1,4 +1,4 @@
-# User guide
+# SWAD user guide
 
 ## Tabs and options inside tabs
 
