@@ -1,3 +1,5 @@
+# SWAD
+
 * [Introduction](Introduction)
 * [History](History)
 * [Goals](Goals)
