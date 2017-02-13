@@ -18,14 +18,16 @@ To reach an option, you must click on the corresponding tab and then on the opti
 * Second tab:
     * [**ASSESSMENT**](#assessment): Evaluation of students in the selected course
 * Third tab:
-    * [**USERS**](#users): Information and management of groups and users
+    * [**FILES**](#files): Uploading/downloading and management of files
 * Fourth tab:
-    * [**SOCIAL**](#social): Social networks, forums, chat
+    * [**USERS**](#users): Information and management of groups and users
 * Fifth tab:
-    * [**MESSAGES**](#messages): Communication between users
+    * [**SOCIAL**](#social): Social networks, forums, chat
 * Sixth tab:
-    * [**STATS**](#stats): Statistics and monitoring of visits
+    * [**MESSAGES**](#messages): Communication between users
 * Seventh tab:
+    * [**STATS**](#stats): Statistics and monitoring of visits
+* Eighth tab:
     * [**PROFILE**](#profile): Personal information of the user identified
 
 Each of the options in each tab is detailed below.
@@ -93,9 +95,6 @@ Information and documentation of the selected course:
 * [information](COURSE.Information) about the selected course
 * [teaching guide](COURSE.Guide) of the course
 * [syllabus](COURSE.Syllabus) of lectures and practicals
-* [documents](COURSE.Documents) (notes, presentations, problems,...)
-* [private files](COURSE.Private) (only for teachers)
-* [shared files](COURSE.Shared) between students and teachers
 * [class timetable](COURSE.Timetable)
 * [bibliography](COURSE.Bibliography)
 * [FAQ (Frequently Asked Questions)](COURSE.FAQ)
@@ -107,13 +106,21 @@ Evaluation of students in the selected course:
 
 * information on the [assessment system](ASSESSMENT.System)
 * [assignments](ASSESSMENT.Assignments)
-* [uploading assignments and other works](ASSESSMENT.Homework#for-students)
-* [review of assignments and other works](ASSESSMENT.Homework#for-teachers) submitted by students
 * [self-assessment tests](ASSESSMENT.Tests)
 * academic [calendar](ASSESSMENT.Calendar)
 * [exam announcements](ASSESSMENT.Announcements)
-* individualized [marks](ASSESSMENT.Marks)
 * student record card in the course
+
+## FILES
+
+Uploading/downloading and management of files:
+
+* [documents](FILES.Documents) (notes, presentations, problems,...)
+* [private files](FILES.Private) (only for teachers)
+* [shared files](FILES.Shared) between students and teachers
+* [uploading assignments and other works](FILES.Homework#for-students)
+* [review of assignments and other works](FILES.Homework#for-teachers) submitted by students
+* individualized [marks](FILES.Marks)
 
 ## USERS
 
