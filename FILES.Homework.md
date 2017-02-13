@@ -2,13 +2,13 @@
 
 ## For students
 
-If you are a **student** in the course, the option **ASSIGNMENTS > Homework** will allow you to upload your works to these two areas:
+If you are a **student** in the course, the option **FILES > Homework** will allow you to upload your works to these two areas:
 * **Assignments area**. This first zone of files called _Assignments_ will allow you to upload files in the automatically created folders for each of the assignments that teachers have created in [ASSESSMENT > Assignments](ASSESSMENT.Assignments) with the upload option enabled, as long as the current date is within the range specified by the teacher for the assignment (the range of dates will be displayed in green).
 * **Homework area**. This second zone of files called _Homework_ will allow you to upload files at any time, regardless of deadlines.
 
 ## For teachers
 
-If you are a **teacher** in the course, the option **USERS > Homework** will allow you to view and download the works uploaded by the students in the current course, as well as upload files for those areas of a particular student.
+If you are a **teacher** in the course, the option **FILES > Homework** will allow you to view and download the works uploaded by the students in the current course, as well as upload files for those areas of a particular student.
 
 ### Select groups
 
