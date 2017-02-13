@@ -64,8 +64,6 @@ Management of centres of the selected institution:
 * listing and editing [departments](INSTITUTION.Departments) of the selected institution
 * listing and editing [places](INSTITUTION.Places) (headquarters or campuses) of the selected institution
 * listing and editing [holidays](INSTITUTION.Holidays) in the places of the selected institution
-* [documents](INSTITUTION.Documents) uploaded by institution administrators
-* [shared files](INSTITUTION.Shared) between students, teachers and administrators
 
 ## CENTRE
 
@@ -74,8 +72,6 @@ Management of degrees of the selected centre:
 * [search](Search) institutions, centres, degrees, courses, users and documents
 * [information](CENTRE.Information) about the selected centre
 * listing and editing [degrees](CENTRE.Degrees) of the selected centre
-* [documents](CENTRE.Documents) uploaded by centre administrators
-* [shared files](CENTRE.Shared) between students, teachers and administrators
 
 ## DEGREE
 
@@ -84,8 +80,6 @@ Management of courses of the selected degree:
 * [search](Search) institutions, centres, degrees, courses, users and documents
 * [information](DEGREE.Information) about the selected degree
 * listing and editing [courses](DEGREE.Courses) of the selected degree
-* [documents](DEGREE.Documents) uploaded by degree administrators
-* [shared files](DEGREE.Shared) between students, teachers and administrators
 
 ## COURSE
 
