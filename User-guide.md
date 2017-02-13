@@ -45,6 +45,7 @@ Global configuration and administration of countries:
 * listing and editing [banners](SYSTEM.Banners)
 * listing and editing [system links](SYSTEM.Links)
 * listing and editing [plugins](http://openswad.org/ws/)
+* academic [calendar](Calendar)
 
 ## COUNTRY
 
@@ -53,6 +54,7 @@ Management of institutions of the selected country:
 * [search](Search) institutions, centres, degrees, courses, users and documents
 * [information](COUNTRY.Information) about the selected country
 * listing and editing [institutions](COUNTRY.Institutions) of the selected country
+* academic [calendar](Calendar)
 
 ## INSTITUTION
 
@@ -64,6 +66,7 @@ Management of centres of the selected institution:
 * listing and editing [departments](INSTITUTION.Departments) of the selected institution
 * listing and editing [places](INSTITUTION.Places) (headquarters or campuses) of the selected institution
 * listing and editing [holidays](INSTITUTION.Holidays) in the places of the selected institution
+* academic [calendar](Calendar)
 
 ## CENTRE
 
@@ -72,6 +75,7 @@ Management of degrees of the selected centre:
 * [search](Search) institutions, centres, degrees, courses, users and documents
 * [information](CENTRE.Information) about the selected centre
 * listing and editing [degrees](CENTRE.Degrees) of the selected centre
+* academic [calendar](Calendar)
 
 ## DEGREE
 
@@ -80,6 +84,7 @@ Management of courses of the selected degree:
 * [search](Search) institutions, centres, degrees, courses, users and documents
 * [information](DEGREE.Information) about the selected degree
 * listing and editing [courses](DEGREE.Courses) of the selected degree
+* academic [calendar](Calendar)
 
 ## COURSE
 
@@ -89,10 +94,11 @@ Information and documentation of the selected course:
 * [information](COURSE.Information) about the selected course
 * [teaching guide](COURSE.Guide) of the course
 * [syllabus](COURSE.Syllabus) of lectures and practicals
-* [class timetable](COURSE.Timetable)
 * [bibliography](COURSE.Bibliography)
 * [FAQ (Frequently Asked Questions)](COURSE.FAQ)
 * [links](COURSE.Links)
+* [class timetable](COURSE.Timetable)
+* academic [calendar](Calendar)
 
 ## ASSESSMENT
 
@@ -101,7 +107,6 @@ Evaluation of students in the selected course:
 * information on the [assessment system](ASSESSMENT.System)
 * [assignments](ASSESSMENT.Assignments)
 * [self-assessment tests](ASSESSMENT.Tests)
-* academic [calendar](ASSESSMENT.Calendar)
 * [exam announcements](ASSESSMENT.Announcements)
 * student record card in the course
 
