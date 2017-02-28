@@ -1,8 +1,8 @@
-# Public activity
+# Timeline
 
-The **SOCIAL > Activity** and **SOCIAL > Profiles** options allow you to see a _timeline_ in the style of other social networks (Twitter, Facebook...).
-* In the **SOCIAL > Activity** option you will see the public activity (timeline) of all users that you follow.
-* In the **SOCIAL > Profiles** option you will see the public activity (timeline) of a selected user.
+The **SOCIAL > Timeline** and **SOCIAL > Profiles** options allow you to see a _timeline_ (public activity chronologically ordered from the most recent to the oldest) in the style of other social networks (Twitter, Facebook...).
+* In the **SOCIAL > Timeline** option you will see the timeline of all users that you follow.
+* In the **SOCIAL > Profiles** option you will see the timeline of a selected user.
 
 In the **timeline**, you will see:
 
