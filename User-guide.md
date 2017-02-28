@@ -146,7 +146,7 @@ Information and management of groups and users:
 
 Social networks, forums, chat:
 
-* [public activity](SOCIAL.Activity) (social network timeline)
+* [timeline](SOCIAL.Timeline) (social network timeline)
 * users' [public profiles](SOCIAL.Profiles)
 * [discussion forums](SOCIAL.Forums)
 * chat
