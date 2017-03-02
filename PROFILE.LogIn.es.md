@@ -28,4 +28,4 @@ Tras acceder, si su correo electrónico no está confirmado, verá un mensaje pi
 
 Una vez identificado/a, puede seleccionar una de sus asignaturas usando el menú desplegable situado en la parte superior central de la página.
 
-Delante de su nombre, en la parte superior derecha de la página, aparece su [role](Roles). En el caso de que sea posible que usted se identifique con distintos [roles](Roles), por ejemplo profesor o administrador de titulación, delante de su nombre aparecerá un selector que le permitirá cambiar el rol actual.
+Delante de su nombre, en la parte superior derecha de la página, aparece su [rol](Roles). En el caso de que sea posible que usted se identifique con distintos [roles](Roles), por ejemplo profesor o administrador de titulación, delante de su nombre aparecerá un selector que le permitirá cambiar el rol actual.
