@@ -137,7 +137,7 @@ Information and management of groups and users:
 * [user administration](USERS.Administration)
 * [attendance control](USERS.Attendance)
 * enrolment requests
-    * [sign up](USERS.Sign up)
+    * [sign up](USERS.SignUp)
     * management of [enrolment requests](USERS.Requests)
 * list of [connected users](USERS.Connected)
     * [last clicks in real time](USERS.Connected#last-clicks)
@@ -185,8 +185,8 @@ Statistics and monitoring of visits:
 
 Personal information of the user identified:
 
-* [sign up](PROFILE.Sign up)
-* [log in](PROFILE.Log in)
+* [sign up](PROFILE.SignUp)
+* [log in](PROFILE.LogIn)
 * [changing role and log out](PROFILE.Session)
 * [list of courses](PROFILE.Courses)
 * [timetable](PROFILE.Timetable)
