@@ -1,8 +1,8 @@
 # How to create a new account
 
-If you do not have a user account, you can create a new one by going to [PROFILE > Account](PROFILE.Account) and clicking on **_Create a new account_** button.
+If you do not have a user account, you can create a new one by going to [PROFILE > Account](PROFILE.Account) and clicking on the **_Create account_** green button.
 
-After clicking on the **_Create a new account_** button, two forms are displayed:
+After clicking on the **_Create account_** green button, two forms are displayed:
 
 * The first form asks you to **check if there is already an unused account** that a teacher or administrator might have **created for you**. For this you just have to enter your ID (identity number/DNI/cédula/passport...).
 
@@ -14,4 +14,4 @@ After clicking on the **_Create a new account_** button, two forms are displayed
     * E-mail: `Example: smith@examplemail.com`
     * [Password](PROFILE.Password): `8 or more characters`
 
-    and then click on the _Create account_ button.
+    and then click on the _Create account_ green button.
