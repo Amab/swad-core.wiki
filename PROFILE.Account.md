@@ -1,6 +1,6 @@
 # User account
 
-If you are not logged in, the **PROFILE > Account** option allows you to [create a new account](PROFILE.Sign up).
+If you are not logged in, the **PROFILE > Account** option allows you to [create a new account](PROFILE.SignUp).
 
 If you are logged in, the **PROFILE > Account** option displays and allows you to edit the basic information of your user's account:
 * Password
