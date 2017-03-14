@@ -40,7 +40,7 @@ The first thing to try is to **receive a new password by email**. To do this, go
 * the email address you set in [your account](PROFILE.Account)
 * your ID (identity number/DNI/cédula/passport...)
 
-and then click on _Get a new password_ button. If the identifier you entered (@nickname, email or ID) is correct, a new randomly generated password will be sent to you to the email address you entered in your account.
+and then click on _Get a new password_ button. If the identifier you entered (@nickname, email or ID) is correct, a new randomly generated password will be sent to you to the email address you entered in [your account](PROFILE.Account).
 
 If you do not receive any email, it may be due to several causes:
 
