@@ -1,6 +1,6 @@
 # User password
 
-Although there are many functions of SWAD that can be accessed without being logged, to access all of them you must enter with a user name and a password.
+Although there are many functions of SWAD that can be accessed without being logged, to access all of them you must [enter](PROFILE.LogIn) with a user name and a password.
 
 Your user name can be:
 
