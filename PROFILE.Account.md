@@ -56,7 +56,7 @@ The **PROFILE > Account** option displays a list with the following rows to edit
 
 Please fill in your IDs. It is an **optional** data, but it is recommended that you fill it because it facilitates:
 
-* [registration](USERS.Sign up) process of users in courses
+* [registration](USERS.SignUp) process of users in courses
     * Some teachers often enrol students in their courses using a list of IDs.
 * [consulting marks](ASSESSMENT.Marks)
     * A student will only be able to check his/her individualized marks in [ASSESSMENT > Marks](ASSESSMENT.Marks) if he/she have filled in his/her ID and a teacher has confirmed that ID.
