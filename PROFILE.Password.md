@@ -8,7 +8,7 @@ Your user name can be:
 * your email address
 * your ID (identity number/DNI/cédula/passport...).
 
-Your password is normally set by you when you [create your account](PROFILE.Sign up) or the first time you [log in](PROFILE.Log in), and you can change it as many times as you want.
+Your password is normally set by you when you [create your account](PROFILE.SignUp) or the first time you [log in](PROFILE.Log in), and you can change it as many times as you want.
 
 Here are the mandatory requirements of your password:
 
