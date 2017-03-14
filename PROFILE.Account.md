@@ -30,7 +30,7 @@ The **PROFILE > Account** option displays a list with the following rows to edit
 
 * Current email: `<your email address>`
 * Other emails: `<another email address 1>` `<another email address 2>` ...
-    * Next to each of the email addresses there is a _Remove_ icon (red cross) to remove that email address and either a _Confirm email_ button to confirm your main email address or a _Use this email_ button to set that email address as the main one.
+    * Next to each of the email addresses there is a _Remove_ icon (red cross) to remove that email address and either a _Confirm email_ button to confirm your main email address (if not yet confirmed) or a _Use this email_ button to set that email address as the main one.
 * New email: form to add a new email address
     * You can type a new email address and click on the _Change email_ button
 
