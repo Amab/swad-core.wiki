@@ -22,7 +22,7 @@ The **PROFILE > Account** option displays a list with the following rows to edit
 * New nickname: form to add a new nickname
     * You can type a new nickname and click on the _Change nickname_ button
 
-It is **mandatory** to indicate at least one nickname. The nickname is unique, there can be two users with the same nickname.
+It is **mandatory** to indicate at least one nickname. The nickname is unique, there can not be two users with the same nickname.
 
 ## Email
 
