@@ -10,13 +10,13 @@ Each of the rows of the list contains the following columns:
 * **Centres**: number of centres in the country (centres in the institutions of the country).
 * **Degrees**: number of degrees in the country (degrees in the centres of the country).
 * **Courses**: number of courses in the country (courses in the degrees of the country).
-* **Teachers + students**: number of users (teachers or students) in the courses.
+* **Teachers + students**: number of users (teachers or students) in the courses of the country.
 
 At the end of the list an interactive map is displayed with the number of users in each country.
 
 # Editing countries
 
-Only system administrators can edit countries by clicking on the _Edit_ icon in the upper left corner of the box.
+Only system administrators can edit countries, by clicking on the _Edit_ icon in the upper left corner of the box.
 
 First SWAD shows a form to **create a new country**, with the following fields:
 
@@ -25,4 +25,4 @@ First SWAD shows a form to **create a new country**, with the following fields:
 * Name (one entry per language): name of the country in each language.
 * WWW (one entry per language): links to the [Wikipedia](https://www.wikipedia.org/) pages of the country in each language.
 
-Below that box it is offered a **list with all current countries** where system administrators can edit the name and WWW fields and eliminate those countries that do not have any institution and any user.
+Below that first box it is offered a **list with all current countries** where system administrators can edit the name and WWW fields and eliminate those countries that do not have any institution and any user.
