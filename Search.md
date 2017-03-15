@@ -22,7 +22,7 @@ The search form contains three elements:
     * students
     * guests (only available for system administrators)
     * open documents
-    * documents in my courses (files uploaded by anyone in the user's courses)
-    * my documents (files uploaded by the user in any file area of the platform)
+    * documents in my courses (files uploaded by anyone in your courses)
+    * my documents (files uploaded by you in any file area of the platform)
 
 After specifying the three elements, click on the **Search** button and the results will be displayed.
