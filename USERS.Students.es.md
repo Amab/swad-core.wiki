@@ -35,17 +35,17 @@ Al pulsar en _Mostrar fichas_, se muestra un listado con las fichas de todos los
 
 En la esquina superior izquierda de cada ficha hay varios iconos para interactuar con el estudiante:
 
-* Editar datos personales (sólo si usted es el estudiante mostrado)
-* Ver perfil público
+* Editar [datos personales](PROFILE.Record) (sólo si usted es el estudiante mostrado)
+* Ver [perfil público](SOCIAL.Profiles#view-public-profile)
 * Ver ficha compartida y ficha personalizada para la asignatura
 * Ver [agenda pública](PROFILE.Agenda#public-agenda)
-* Administrar usuario (sólo si usted es profesor en la asignatura actual o administrador)
+* [Administrar usuario](USERS.Administration#administer-one-user) (sólo si usted es profesor en la asignatura actual o administrador)
 * Ver [actividades y otros trabajos](FILES.Homework#assignments-and-homework-area)
 * Ver [tests](ASSESSMENT.Tests)
 * Ver [asistencia](USERS.Attendance)
-* Ver código QR (sólo si usted es el estudiante mostrado, profesor de la asignatura o administrador)
-* Escribir un mensaje
-* Seguir o dejar de seguir (si usted no es el estudiante mostrado)
+* Ver [código QR](USERS.Attendance) (sólo si usted es el estudiante mostrado, profesor de la asignatura o administrador)
+* Escribir un [mensaje](MESSAGES.Write)
+* [Seguir o dejar de seguir](SOCIAL.Profiles) (si usted no es el estudiante mostrado)
 
 ### Ficha de la asignatura
 
