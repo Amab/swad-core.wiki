@@ -35,17 +35,17 @@ After clicking on _Show records_, a list with the selected students' record card
 
 In the upper left corner of each record card there are a series of icons for interacting with the student:
 
-* Edit personal data (only if you are the student shown)
-* View public profile
-* View record for this course
+* Edit [personal data](PROFILE.Record) (only if you are the student shown)
+* View [public profile](SOCIAL.Profiles#view-public-profile)
+* View shared record and custom record for this course
 * View [public agenda](PROFILE.Agenda#public-agenda)
-* Admin user (only if you are teacher in the current course or administrator)
+* [Admin user](USERS.Administration#administer-one-user) (only if you are teacher in the current course or administrator)
 * View [assigments and homework](FILES.Homework#assignments-and-homework-area)
 * View [tests](ASSESSMENT.Tests)
 * View [attendance](USERS.Attendance)
-* View QR code (only if you are the student shown, teacher in the current course or administrator)
-* Write a message
-* Follow or unfollow (only if you are not the student shown)
+* View [QR code](USERS.Attendance) (only if you are the student shown, teacher in the current course or administrator)
+* Write a [message](MESSAGES.Write)
+* [Follow or unfollow](SOCIAL.Profiles) (only if you are not the student shown)
 
 ### Course record card
 
