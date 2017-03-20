@@ -1,6 +1,6 @@
 # Profesores
 
-La opción **USUARIOS > Profesores** muestra un listado de los profesores de la asignatura actual (o de otro ámbito si usted está [identificado como administrador](PROFILE.Session#role)).
+La opción **USUARIOS > Profesores** muestra un listado de los profesores de la asignatura actual (o de otro ámbito si usted está [identificado/a como administrador/a](PROFILE.Session#role)).
 
 ## Listado de profesores
 
@@ -24,7 +24,7 @@ Si pulsa en el botón **_Mostrar fichas_**, se mostrarán las fichas de todos lo
 
 Al pulsar en _Mostrar fichas_, se muestra un listado con las fichas de todos los profesores seleccionados. Para cada profesor se muestra:
 
-* la **ficha común** para todas las asignaturas
+* la **ficha compartida** para todas las asignaturas
 * el **horario de tutorías**, si se ha seleccionado _Ver horario tutorías_
 
 ### Ficha compartida
