@@ -31,14 +31,14 @@ Al pulsar en _Mostrar fichas_, se muestra un listado con las fichas de todos los
 
 En la esquina superior izquierda de cada ficha hay varios iconos para interactuar con el profesor:
 
-* Editar datos personales (sólo si usted es el profesor mostrado)
-* Ver perfil público
-* Ver ficha y horario de tutorías
-* Ver agenda pública
-* Administrar usuario (sólo si usted es profesor en la asignatura actual o administrador)
-* Ver código QR (sólo si usted es el profesor mostrado o administrador)
-* Escribir un mensaje
-* Seguir o dejar de seguir (si usted no es el profesor mostrado)
+* Editar [datos personales](PROFILE.Record) (sólo si usted es el profesor mostrado)
+* Ver [perfil público](SOCIAL.Profiles#view-public-profile)
+* Ver ficha compartida y horario de tutorías
+* Ver [agenda pública](PROFILE.Agenda#public-agenda)
+* [Administrar usuario](USERS.Administration#administer-one-user) (sólo si usted es profesor en la asignatura actual o administrador)
+* Ver [código QR](USERS.Attendance) (sólo si usted es el profesor mostrado o administrador)
+* Escribir un [mensaje](MESSAGES.Write)
+* [Seguir o dejar de seguir](SOCIAL.Profiles) (si usted no es el profesor mostrado)
 
 ### Horario
 
