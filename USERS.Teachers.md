@@ -36,6 +36,7 @@ In the upper left corner of each record card there are a series of icons for int
 * View record and office hours
 * View public agenda
 * Admin user (only if you are teacher in the current course or administrator)
+* View QR code (only if you are the teacher shown or administrator)
 * Write a message
 * Follow or unfollow (only if you are not the teacher shown)
 
