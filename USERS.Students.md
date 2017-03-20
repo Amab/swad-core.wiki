@@ -36,13 +36,16 @@ After clicking on _Show records_, a list with the selected students' record card
 In the upper left corner of each record card there are a series of icons for interacting with the student:
 
 * Edit personal data (only if you are the student shown)
+* View public profile
 * View record for this course
-* Admin user
+* View public agenda
+* Admin user (only if you are teacher in the current course or administrator)
 * View homework
 * View [exams](ASSESSMENT.Tests)
 * View [attendance](USERS.Attendance)
+* View QR code (only if you are the student shown, teacher in the current course or administrator)
 * Write a message
-* Follow
+* Follow or unfollow (only if you are not the student shown)
 
 ### Course record card
 
@@ -61,4 +64,4 @@ Then another box with a form to enter a **new record field** will be displayed.
 
 ## Print record cards
 
-At the top of the list of students' record cards is a link to display a **print view**, in which it is possible to select the number of record cards per page, between 1 (default) and 10.
+At the top of the list of students' record cards is a _Print_ link to display a **print view**, in which it is possible to select the number of record cards per page, between 1 (default) and 10.
