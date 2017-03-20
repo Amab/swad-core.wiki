@@ -6,7 +6,7 @@ The user public profile consists of:
 * A summary of the **user record card** including his/her photograph
 * Some **figures** of use of the platform by the user
 * Number of users followed by the user (**following**) and number of users who follow him/her (**followers**). Clicking on _Following_ or _Followers_ you can see the users
-* User's **public activity**
+* User's **timeline**
 
 User profile will be shown depending on the privacy chosen by the user in [PROFILE > Preferences](PROFILE.Preferences).
 
