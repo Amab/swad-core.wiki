@@ -46,4 +46,4 @@ The teacher office hours timetable is displayed. Each teacher can edit his/her t
 
 ## Print record cards
 
-At the top of the list of teachers' record cards is a link to display a **print view**, in which it is possible to select the number of record cards per page, between 1 (default) and 10.
+At the top of the list of teachers' record cards is a _Print_ link to display a **print view**, in which it is possible to select the number of record cards per page, between 1 (default) and 10.
