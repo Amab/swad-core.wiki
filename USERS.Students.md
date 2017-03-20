@@ -8,7 +8,7 @@ If [**groups**](COURSE.Groups) have been created in the current course, a box is
 
 ## List of students
 
-Below is the **list** of students of the selected groups (or the entire course, if there are no groups). You can choose the presentation format of the students between:
+Under the group selection box, the **list** of students of the selected groups (or the entire course, if there are no groups) is displayed. You can choose the presentation format of the students between:
 * **class photo**, with students distributed in a two-dimensional matrix (default)
     * you can select the number of columns between 1 and 50, with 10 being the default
     * in the upper left corner a _Print_ icon is displayed, which allows you to see a print view of the class photo
@@ -38,10 +38,10 @@ In the upper left corner of each record card there are a series of icons for int
 * Edit personal data (only if you are the student shown)
 * View public profile
 * View record for this course
-* View public agenda
+* View [public agenda](PROFILE.Agenda#public-agenda)
 * Admin user (only if you are teacher in the current course or administrator)
-* View homework
-* View [exams](ASSESSMENT.Tests)
+* View [assigments and homework](FILES.Homework#assignments-and-homework-area)
+* View [tests](ASSESSMENT.Tests)
 * View [attendance](USERS.Attendance)
 * View QR code (only if you are the student shown, teacher in the current course or administrator)
 * Write a message
