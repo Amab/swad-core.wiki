@@ -31,14 +31,14 @@ After clicking on _Show records_, a list with the selected teachers' record card
 
 In the upper left corner of each record card there are a series of icons for interacting with the teacher:
 
-* Edit personal data (only if you are the teacher shown)
-* View public profile
-* View record and office hours
-* View public agenda
-* Admin user (only if you are teacher in the current course or administrator)
-* View QR code (only if you are the teacher shown or administrator)
-* Write a message
-* Follow or unfollow (only if you are not the teacher shown)
+* Edit [personal data](PROFILE.Record) (only if you are the teacher shown)
+* View [public profile](SOCIAL.Profiles#view-public-profile)
+* View shared record and office hours
+* View [public agenda](PROFILE.Agenda#public-agenda)
+* [Admin user](USERS.Administration#administer-one-user) (only if you are teacher in the current course or administrator)
+* View [QR code](USERS.Attendance) (only if you are the teacher shown or administrator)
+* Write a [message](MESSAGES.Write)
+* [Follow or unfollow](SOCIAL.Profiles) (only if you are not the teacher shown)
 
 ### Timetable
 
