@@ -13,7 +13,7 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
     * [**PAÍS**](#pa%C3%8Ds): Gestión de instituciones del país seleccionado
     * [**INSTITUCIÓN**](#instituci%C3%93n): Gestión de centros de la institución seleccionada
     * [**CENTRO**](#centro): Gestión de titulaciones del centro seleccionado
-    * [**TITULACIÓN**](#titulación): Gestión de asignaturas de la titulación seleccionada
+    * [**TITULACIÓN**](#titulaci%C3%93n): Gestión de asignaturas de la titulación seleccionada
     * [**ASIGNATURA**](#asignatura): Información y documentación de la asignatura seleccionada
 * Segunda pestaña:
     * [**EVALUACIÓN**](#evaluaci%C3%93n): Evaluación de estudiantes de la asignatura seleccionada
