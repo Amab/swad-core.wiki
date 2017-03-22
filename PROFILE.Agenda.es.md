@@ -7,7 +7,7 @@ La opción **PERFIL > Agenda** muestra su agenda, una lista de eventos ordenados
 Puede llegar a esta opción de 4 formas distintas:
 - pulsando en la pestaña PERFIL y seleccionando la opción _Agenda_
 - directamente pulsando sobre el día del mes en la fecha actual mostrada en la esquina superior izquierda de la página
-- pulsando en el icono _Agenda_ de su [perfil público](SOCIAL.Profiles#view-public-profile) o de su [ficha](USERS.Students.es#ficha-compartida)
+- pulsando en el icono _Agenda_ de su [perfil público](SOCIAL.Profiles#view-public-profile) o de su ficha
 - escaneando el código QR asociado a su agenda
 
 ### Selección de eventos a mostrar
