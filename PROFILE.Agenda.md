@@ -2,17 +2,15 @@
 
 ## My agenda
 
-The **PROFILE > Agenda** option displays your agenda/calendar.
+The **PROFILE > Agenda** option displays your agenda/calendar, a list of events sorted by start date (default option) or end date.
 
 You can reach this option in 4 different ways:
-- by clicking on the PROFILE tab and then selecting the Agenda option
-- directly by clicking on the day of the month on the current date shown in the upper left of the page
-- by clicking on the _Agenda_ icon of your profile or public profile
+- by clicking on the PROFILE tab and then selecting the _Agenda_ option
+- directly by clicking on the day of the month on the current date shown in the upper left corner of the page
+- by clicking on the _Agenda_ icon of your [public profile](SOCIAL.Profiles#view-public-profile) or your record card
 - by scanning the QR code associated with your agenda
 
-This option displays a list of events sorted by start date (default option) or end date.
-
-### Selection of events to list
+### Selection of events to show
 
 You can filter the events to display by selecting or deselecting the following 6 options grouped in 3 pairs:
 
@@ -26,7 +24,7 @@ You can filter the events to display by selecting or deselecting the following 6
     * **Private events** (selected by default)
         * events only visible to you
     * **Public events** (selected by default)
-        * events visible by you and any user who shares subjects with you
+        * events visible by you and any user who shares courses with you
 
 * Third pair:
     * **Hidden events**
@@ -51,7 +49,7 @@ For each event the following information is displayed:
 
 ## Public agenda
 
-Your public agenda is a subset of your agenda consisting of all present and future events marked by you as public and visible. As in your agenda, on a public agenda current date events are highlighted in the **Today** box at the top of the list.
+Your public agenda is a subset of your agenda consisting of all present and future events marked by you as public (open green lock icon) and visible (eye icon). As in your agenda, on a public agenda current date events are highlighted in the **Today** box at the top of the list.
 
 Any user who shares courses with you can see your public agenda, and can reach it in two ways:
 - by clicking on the _Agenda_ icon of your public profile or your record card
@@ -75,9 +73,9 @@ When you fill in the fields, you must press the button _Create event_. The new e
 
 ## Edit event
 
-To **remove** an event click the _Remove_ icon located under the event dates.
+To **remove** an event click the _Remove_ icon (red cross) located under the event dates.
 
-To **hide** a visible event click the _Hide_ icon located under the event dates. To **unhide** a hidden event click the _Unhide_ icon (strikethrough eye) located under the event dates.
+To **hide** a visible event click the _Hide_ icon (eye) located under the event dates. To **unhide** a hidden event click the _Unhide_ icon (strikethrough eye) located under the event dates.
 
 To **edit** an event click the _Edit_ icon (pencil) located under the event dates, fill the form fields and press the _Save_ button.
 
