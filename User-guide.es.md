@@ -36,7 +36,7 @@ Cada una de las opciones en cada pestaña se detalla a continuación.
 
 Configuración global y administración de países:
 
-* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * listado y edición de [países](SYSTEM.Countries)
 * listado de [instituciones, centros, titulaciones y asignaturas pendientes](SYSTEM.Pending)
 * eliminación de [asignaturas antiguas sin uso](SYSTEM.Old)
@@ -51,7 +51,7 @@ Configuración global y administración de países:
 
 Gestión de instituciones del país seleccionado:
 
-* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](COUNTRY.Information) sobre el país seleccionado
 * listado y edición de [instituciones](COUNTRY.Institutions) del país seleccionado
 * [calendario](Calendar) académico
@@ -60,7 +60,7 @@ Gestión de instituciones del país seleccionado:
 
 Gestión de centros de la institución seleccionada:
 
-* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](INSTITUTION.Information) sobre la institución seleccionada
 * listado y edición de [centros](INSTITUTION.Centres) de la institución seleccionada
 * listado y edición de [departamentos](INSTITUTION.Departments) de la institución seleccionada
@@ -72,7 +72,7 @@ Gestión de centros de la institución seleccionada:
 
 Gestión de titulaciones del centro seleccionado:
 
-* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](CENTRE.Information) sobre el centro seleccionado
 * listado y edición de [degrees](CENTRE.Degrees) del centro seleccionado
 * [calendario](Calendar) académico
@@ -81,7 +81,7 @@ Gestión de titulaciones del centro seleccionado:
 
 Gestión de asignaturas de la titulación seleccionada:
 
-* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](DEGREE.Information) sobre la titulación seleccionada
 * listado y edición de [courses](DEGREE.Courses) de la titulación seleccionada
 * [calendario](Calendar) académico
@@ -90,7 +90,7 @@ Gestión de asignaturas de la titulación seleccionada:
 
 Información y documentación de la asignatura seleccionada:
 
-* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](COURSE.Information) sobre la asignatura seleccionada
 * [guía académica](COURSE.Guide) de la asignatura
 * [programa](COURSE.Syllabus) de teoría y prácticas
