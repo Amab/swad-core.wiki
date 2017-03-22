@@ -1,6 +1,6 @@
 # Solicitudes de inscripción
 
-Los [profesores](USERS.Teachers) y [administradores](USERS.Administrators) recibirán las [solicitudes de inscripción](USERS.SignUp.es) como [notificaciones](MESSAGES.Notifications).
+Los [profesores](USERS.Teachers.es) y [administradores](USERS.Administrators) recibirán las [solicitudes de inscripción](USERS.SignUp.es) como [notificaciones](MESSAGES.Notifications).
 
 Si su [rol actual](PROFILE.Session#role) es profesor o administrador, puede administrar dichas peticiones en **USUARIOS > Solicitudes**. Puede filtrar las solicitudes escogiendo:
 * El ámbito:
@@ -11,8 +11,8 @@ Si su [rol actual](PROFILE.Session#role) es profesor o administrador, puede admi
     * Titulación
     * Asignatura
 * Los roles solicitados:
-    * [estudiantes](USERS.Students)
-    * [profesores](USERS.Teachers)
+    * [estudiantes](USERS.Students.es)
+    * [profesores](USERS.Teachers.es)
 
 Verá un **listado** con todas las solicitudes, ordenadas desde la más reciente hasta la más antigua. En cada fila del listado se muestra la siguiente información:
 
