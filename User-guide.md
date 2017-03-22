@@ -129,11 +129,11 @@ Information and management of groups and users:
 * management of [types of groups and groups](USERS.Groups)
 * list and record cards of [students](USERS.Students)
     * editing fields of [custom record cards](USERS.Students#record-cards)
-* list, record cards, and scheduling of tutorials of [teachers](USERS.Teachers)
+* list, record cards and scheduling of office hours of [teachers](USERS.Teachers)
 * [others](USERS.Others): administrators and guests
     * list of [administrators](USERS.Administrators)
     * list and record cards of [guests](USERS.Guests)
-    * list of [duplicates](USERS.Duplicates)
+    * list of [duplicate users](USERS.Duplicates)
 * [user administration](USERS.Administration)
 * [attendance control](USERS.Attendance)
 * enrolment requests
@@ -157,7 +157,7 @@ Communication between users:
 
 * event [notifications](MESSAGES.Notifications) to users
 * [global announcements](MESSAGES.Announcements)
-* [course notices](MESSAGES.Notices)
+* course [notices](MESSAGES.Notices)
 * internal web messaging between users of the platform
     * [write message](MESSAGES.Write)
     * [messages received](MESSAGES.Received)
@@ -177,7 +177,7 @@ Statistics and monitoring of visits:
     * detailed list of access
 * [global access statistics](STATS.Visits#global-visits)
     * query by user, date, time, action, degree, course,...
-    * clicks in real time
+    * [last clicks in real time](USERS.Connected#last-clicks)
 * [report of use](STATS.Report)
 * [frequent actions](STATS.Frequent)
 
@@ -188,7 +188,7 @@ Personal information of the user identified:
 * [sign up](PROFILE.SignUp)
 * [log in](PROFILE.LogIn)
 * [changing role and log out](PROFILE.Session)
-* [list of courses](PROFILE.Courses)
+* [list of courses](PROFILE.Courses) of the user
 * [timetable](PROFILE.Timetable)
 * [agenda](PROFILE.Agenda)
 * [account](PROFILE.Account) data (nickname, email, ID, [password](PROFILE.Password))
