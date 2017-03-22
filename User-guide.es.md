@@ -28,7 +28,7 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
 * Séptima pestaña:
     * [**ESTADÍSTICAS**](#estad%C3%8Dsticas): Estadísticas y monitorización de accesos
 * Octava pestaña:
-    * [**PERFIL**](#PERFIL): Información personal del usuario identificado
+    * [**PERFIL**](#perfil): Información personal del usuario identificado
 
 Cada una de las opciones en cada pestaña se detalla a continuación.
 
