@@ -1,6 +1,6 @@
 # Guests
 
-The **USERS > Others > Guests** option displays the list of guests (users enrolled in the platform, but not enrolled in any course) in the current scope. Only system administrators can list the guests.
+The **[USERS > Others](USERS.Others) > Guests** option displays the list of guests (users enrolled in the platform, but not enrolled in any course) in the current scope. Only system administrators can list the guests.
 
 ## List of guests
 
