@@ -2,9 +2,45 @@
 
 ## My agenda
 
-The **PROFILE > Agenda** option displays your agenda/calendar. The option displays a list of events sorted by start date (default option) or end date.
+The **PROFILE > Agenda** option displays your agenda/calendar.
 
-Current date events are highlighted in the **Today** box at the top of the list.
+You can reach this option in 4 different ways:
+- by clicking on the PROFILE tab and then selecting the Agenda option
+- directly by clicking on the day of the month on the current date shown in the upper left of the page
+- by clicking on the _Agenda_ icon of your profile or public profile
+- by scanning the QR code associated with your agenda
+
+This option displays a list of events sorted by start date (default option) or end date.
+
+### Selection of events to list
+
+You can filter the events to display by selecting or deselecting the following 6 options grouped in 3 pairs:
+
+* First pair:
+    * **Past and present events**
+        * events from the oldest until today, included
+    * **Current and future events** (selected by default)
+        * events from today, included, to the farthest in the future
+
+* Second pair:
+    * **Private events** (selected by default)
+        * events only visible to you
+    * **Public events** (selected by default)
+        * events visible by you and any user who shares subjects with you
+
+* Third pair:
+    * **Hidden events**
+        * events that you have marked as visible
+    * **Visible events** (selected by default)
+        * events that you have marked as hidden
+
+In each pair, you can select one of the two options, both options, or none. If in any of the three pairs you deselect both options, no event will be displayed in the list.
+
+### Today's events
+
+Today's events, if any, are highlighted in the **Today** box at the top of the list.
+
+### List of events
 
 For each event the following information is displayed:
 * Start date
@@ -15,13 +51,15 @@ For each event the following information is displayed:
 
 ## Public agenda
 
-You can click the _View my public agenda_ (eye) in the upper left corner of **PROFILE > Agenda** to display only your present and future public visible events, those that can be seen by users who share some course with you.
+Your public agenda is a subset of your agenda consisting of all present and future events marked by you as public and visible. As in your agenda, on a public agenda current date events are highlighted in the **Today** box at the top of the list.
 
-The _View agenda_ icon (calendar) in the upper left corner of a user's record card displays the user's public agenda/calendar with a list of present and future public visible events sorted by start date (default option) or end date. Current date events are highlighted in the **Today** box at the top of the list.
+Any user who shares courses with you can see your public agenda, and can reach it in two ways:
+- by clicking on the _Agenda_ icon of your public profile or your record card
+- by scanning the QR code associated with your agenda, if you print it and place it somewhere visible, such as the door of your office
 
 ## QR code
 
-Clicking on the **QR code** icon in the upper left corner of **PROFILE > Agenda** the box will display a QR code that contains a link to your public agenda. The image with the QR code can be printed and fixed on the door of your office. Students can scan the QR code with their smartphones to access the SWAD platform, log in and view the current and future events of your agenda that you have marked as public and visible events.
+If you click on the **QR code** icon in the upper left corner of **PROFILE > Agenda**, a QR code that contains a link to your public agenda is displayed. The image with the QR code can be printed and fixed on the door of your office. Students can scan the QR code with their smartphones to access the SWAD platform, log in and view the current and future events of your agenda that you have marked as public and visible events.
 
 ## New event
 
