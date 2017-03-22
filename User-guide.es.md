@@ -10,13 +10,13 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
 
 * Primera pestaña, una de las 6 siguientes:
     * [**PLATAFORMA**](#plataforma): Configuración global y administración de países
-    * [**PAÍS**](#país): Gestión de instituciones del país seleccionado
-    * [**INSTITUCIÓN**](#institución): Gestión de centros de la institución seleccionada
+    * [**PAÍS**](#pa%C3%8Ds): Gestión de instituciones del país seleccionado
+    * [**INSTITUCIÓN**](#instituci%C3%93n): Gestión de centros de la institución seleccionada
     * [**CENTRO**](#centro): Gestión de titulaciones del centro seleccionado
     * [**TITULACIÓN**](#titulación): Gestión de asignaturas de la titulación seleccionada
     * [**ASIGNATURA**](#asignatura): Información y documentación de la asignatura seleccionada
 * Segunda pestaña:
-    * [**EVALUACIÓN**](#evaluación): Evaluación de estudiantes de la asignatura seleccionada
+    * [**EVALUACIÓN**](#evaluaci%C3%93n): Evaluación de estudiantes de la asignatura seleccionada
 * Tercera pestaña:
     * [**ARCHIVOS**](#archivos): Subida/descarga y gestión de archivos
 * Cuarta pestaña:
@@ -26,7 +26,7 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
 * Sexta pestaña:
     * [**MENSAJES**](#mensajes): Comunicación entre usuarios
 * Séptima pestaña:
-    * [**ESTADÍSTICAS**](#estadísticas): Estadísticas y monitorización de accesos
+    * [**ESTADÍSTICAS**](#estad%C3%8Dsticas): Estadísticas y monitorización de accesos
 * Octava pestaña:
     * [**PERFIL**](#PERFIL): Información personal del usuario identificado
 
@@ -36,165 +36,165 @@ Cada una de las opciones en cada pestaña se detalla a continuación.
 
 Configuración global y administración de países:
 
-* [búsqueda](Search) instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* listing and editing [countries](SYSTEM.Countries)
-* list of [pending institutions, centres, degrees and courses](SYSTEM.Pending)
-* removing [old unused courses](SYSTEM.Old)
-* listing and editing [types of degrees](SYSTEM.Studies)
-* listing and editing [email domains allowed for notifications](SYSTEM.Domains)
-* listing and editing [banners](SYSTEM.Banners)
-* listing and editing [system links](SYSTEM.Links)
-* listing and editing [plugins](http://openswad.org/ws/)
-* academic [calendar](Calendar)
+* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* listado y edición de [países](SYSTEM.Countries)
+* listado de [instituciones, centros, titulaciones y asignaturas pendientes](SYSTEM.Pending)
+* eliminación de [asignaturas antiguas sin uso](SYSTEM.Old)
+* listado y edición de [tipos de titulación](SYSTEM.Studies)
+* listado y edición de [dominios de correo permitidos para notificaciones](SYSTEM.Domains)
+* listado y edición de [banners](SYSTEM.Banners)
+* listado y edición de [enlaces del sistema](SYSTEM.Links)
+* listado y edición de [plugins](http://openswad.org/ws/)
+* [calendario](Calendar) académico
 
 ## PAÍS
 
 Gestión de instituciones del país seleccionado:
 
-* [búsqueda](Search) instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* [information](COUNTRY.Information) about the selected country
-* listing and editing [institutions](COUNTRY.Institutions) of the selected country
-* academic [calendar](Calendar)
+* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [información](COUNTRY.Information) sobre el país seleccionado
+* listado y edición de [instituciones](COUNTRY.Institutions) del país seleccionado
+* [calendario](Calendar) académico
 
 ## INSTITUCIÓN
 
 Gestión de centros de la institución seleccionada:
 
-* [búsqueda](Search) instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* [information](INSTITUTION.Information) about the selected institution
-* listing and editing [centres](INSTITUTION.Centres) of the selected institution
-* listing and editing [departments](INSTITUTION.Departments) of the selected institution
-* listing and editing [places](INSTITUTION.Places) (headquarters or campuses) of the selected institution
-* listing and editing [holidays](INSTITUTION.Holidays) in the places of the selected institution
-* academic [calendar](Calendar)
+* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [información](INSTITUTION.Information) sobre la institución seleccionada
+* listado y edición de [centros](INSTITUTION.Centres) de la institución seleccionada
+* listado y edición de [departamentos](INSTITUTION.Departments) de la institución seleccionada
+* listado y edición de [lugares](INSTITUTION.Places) (sedes o campus) de la institución seleccionada
+* listado y edición de [días festivos](INSTITUTION.Holidays) in the places de la institución seleccionada
+* [calendario](Calendar) académico
 
 ## CENTRO
 
 Gestión de titulaciones del centro seleccionado:
 
-* [búsqueda](Search) instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* [information](CENTRE.Information) about the selected centre
-* listing and editing [degrees](CENTRE.Degrees) of the selected centre
-* academic [calendar](Calendar)
+* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [información](CENTRE.Information) sobre el centro seleccionado
+* listado y edición de [degrees](CENTRE.Degrees) del centro seleccionado
+* [calendario](Calendar) académico
 
 ## TITULACIÓN
 
 Gestión de asignaturas de la titulación seleccionada:
 
-* [búsqueda](Search) instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* [information](DEGREE.Information) about the selected degree
-* listing and editing [courses](DEGREE.Courses) of the selected degree
-* academic [calendar](Calendar)
+* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [información](DEGREE.Information) sobre la titulación seleccionada
+* listado y edición de [courses](DEGREE.Courses) de la titulación seleccionada
+* [calendario](Calendar) académico
 
 ## ASIGNATURA
 
 Información y documentación de la asignatura seleccionada:
 
-* [búsqueda](Search) instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* [information](COURSE.Information) about the selected course
-* [teaching guide](COURSE.Guide) of the course
-* [syllabus](COURSE.Syllabus) of lectures and practicals
-* [bibliography](COURSE.Bibliography)
+* [búsqueda](Search) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [información](COURSE.Information) sobre la asignatura seleccionada
+* [guía académica](COURSE.Guide) de la asignatura
+* [programa](COURSE.Syllabus) de teoría y prácticas
+* [bibliografía](COURSE.Bibliography)
 * [FAQ (Frequently Asked Questions)](COURSE.FAQ)
-* [links](COURSE.Links)
-* [class timetable](COURSE.Timetable)
-* academic [calendar](Calendar)
+* [enlaces](COURSE.Links)
+* [horario de clases](COURSE.Timetable)
+* [calendario](Calendar) académico
 
 ## EVALUACIÓN
 
 Evaluación de estudiantes de la asignatura seleccionada:
 
-* information on the [assessment system](ASSESSMENT.System)
-* [assignments](ASSESSMENT.Assignments)
-* [self-assessment tests](ASSESSMENT.Tests)
-* [exam announcements](ASSESSMENT.Announcements)
-* student record card in the course
+* información del [sistema de evaluación](ASSESSMENT.System)
+* [actividades](ASSESSMENT.Assignments)
+* [tests de autoevaluación](ASSESSMENT.Tests)
+* [convocatorias de examen](ASSESSMENT.Announcements)
+* [ficha del estudiante en la asignatura](USERS.Students.es#ficha-de-la-asignatura)
 
 ## ARCHIVOS
 
 Subida/descarga y gestión de archivos:
 
-* [documents](FILES.Documents) (notes, presentations, problems,...)
-* [private files](FILES.Private) (only for teachers)
-* [shared files](FILES.Shared) between students and teachers
-* [uploading assignments and other works](FILES.Homework#for-students)
-* [review of assignments and other works](FILES.Homework#for-teachers) submitted by students
-* individualized [marks](FILES.Marks)
+* [documentos](FILES.Documents) (apuntes, presentaciones, problemas,...)
+* [archivos privados](FILES.Private) (sólo para profesores)
+* [archivos compartidos](FILES.Shared) entre estudiantes y profesores
+* [subida de actividades y otros trabajos](FILES.Homework#for-students)
+* [revisión de actividades y otros trabajos](FILES.Homework#for-teachers) enviados por estudiantes
+* [calificaciones](FILES.Marks) individualizadas
 
 ## USUARIOS
 
 Información y gestión de grupos y usuarios:
 
-* enrolment in [groups](USERS.Groups)
-* management of [types of groups and groups](USERS.Groups)
-* list and record cards of [students](USERS.Students)
-    * editing fields of [custom record cards](USERS.Students#record-cards)
-* list, record cards, and scheduling of tutorials of [teachers](USERS.Teachers)
-* [others](USERS.Others): administrators and guests
-    * list of [administrators](USERS.Administrators)
-    * list and record cards of [guests](USERS.Guests)
-    * list of [duplicates](USERS.Duplicates)
-* [user administration](USERS.Administration)
-* [attendance control](USERS.Attendance)
-* enrolment requests
-    * [sign up](USERS.SignUp)
-    * management of [enrolment requests](USERS.Requests)
-* list of [connected users](USERS.Connected)
-    * [last clicks in real time](USERS.Connected#last-clicks)
+* inscripción en [grupos](USERS.Groups)
+* gestión de [tipos de grupos y grupos](USERS.Groups)
+* listado y fichas de [estudiantes](USERS.Students.es)
+    * edición de campos de [fichas a medida](USERS.Students.es#ficha-de-la-asignatura)
+* listado, fichas y horarios de tutorías de [profesores](USERS.Teachers.es)
+* [otros](USERS.Others): administradores e invitados
+    * listado de [administradores](USERS.Administrators)
+    * listadp y fichas de [invitados](USERS.Guests)
+    * listado de [usuarios duplicados](USERS.Duplicates)
+* [administración de usuarios](USERS.Administration)
+* [control de asistencia](USERS.Attendance)
+* solicitudes de inscripción
+    * [inscribirme](USERS.SignUp.es)
+    * gestión de [solicitudes de inscripción](USERS.Requests.es)
+* listado de [usuarios conectados](USERS.Connected)
+    * [últimos clics en tiempo real](USERS.Connected#last-clicks)
 
 ## SOCIAL
 
 Red social, foros, chat:
 
-* [timeline](SOCIAL.Timeline) (social network timeline)
-* users' [public profiles](SOCIAL.Profiles)
-* [discussion forums](SOCIAL.Forums)
+* [timeline](SOCIAL.Timeline) (timeline de la red social)
+* [perfiles públicos](SOCIAL.Profiles) de usuarios
+* [foros de discusión](SOCIAL.Forums)
 * chat
 
 ## MENSAJES
 
 Comunicación entre usuarios:
 
-* event [notifications](MESSAGES.Notifications) to users
-* [global announcements](MESSAGES.Announcements)
-* [course notices](MESSAGES.Notices)
-* internal web messaging between users of the platform
-    * [write message](MESSAGES.Write)
-    * [messages received](MESSAGES.Received)
-    * [messages sent](MESSAGES.Sent)
-* [email](MESSAGES.Email) to students
+* eventos [notificaciones](MESSAGES.Notifications) a usuarios
+* [anuncios globales](MESSAGES.Announcements)
+* [avisos](MESSAGES.Notices) de la asignatura
+* mensajería web interna entre usuarios de la plataforma
+    * [redactar mensaje](MESSAGES.Write)
+    * [mensajes recibidos](MESSAGES.Received)
+    * [mensajes enviados](MESSAGES.Sent)
+* [correo electrónico](MESSAGES.Email) a estudiantes
 
 ## ESTADÍSTICAS
 
 Estadísticas y monitorización de accesos:
 
-* [surveys](STATS.Surveys)
-* big [figures](STATS.Figures) (system utilization)
-* [stats on degrees](STATS.Degrees)
-* [course indicators](STATS.Indicators)
-* [course access statistics](STATS.Visits#visits-to-course)
-    * query by user, date, time, action,...
-    * detailed list of access
-* [global access statistics](STATS.Visits#global-visits)
-    * query by user, date, time, action, degree, course,...
-    * clicks in real time
-* [report of use](STATS.Report)
-* [frequent actions](STATS.Frequent)
+* [encuestas](STATS.Surveys)
+* grandes [cifras](STATS.Figures) (utilización del sistema)
+* [estadísticas de titulaciones](STATS.Degrees)
+* [indicadores de asignaturas](STATS.Indicators)
+* [estadísticas de acceso a la asignatura](STATS.Visits#visits-to-course)
+    * por usuario, fecha, hora, acción,...
+    * listado detallado de accesos
+* [estadísticas de acceso globales](STATS.Visits#global-visits)
+    * por usuario, fecha, hora, acción, titulación, asignatura,...
+    * [últimos clics en tiempo real](USERS.Connected#last-clicks)
+* [informe de uso](STATS.Report)
+* [acciones frecuentes](STATS.Frequent)
 
 ## PERFIL
 
 Información personal del usuario identificado:
 
-* [sign up](PROFILE.SignUp)
-* [log in](PROFILE.LogIn)
-* [changing role and log out](PROFILE.Session)
-* [list of courses](PROFILE.Courses)
-* [timetable](PROFILE.Timetable)
-* [agenda](PROFILE.Agenda)
-* [account](PROFILE.Account) data (nickname, email, ID, [password](PROFILE.Password))
-* [record card](PROFILE.Record) with personal data
-* [institution, centre and department](PROFILE.Institution)
-* [webs and social networks](PROFILE.Webs)
-* [photo](PROFILE.Photo)
-* personal [preferences](PROFILE.Preferences)
-* [briefcase](PROFILE.Briefcase) (personal virtual drive)
+* [creación de cuenta](PROFILE.SignUp.es)
+* [acceso](PROFILE.LogIn.es)
+* [cambio de rol y cierre de sesión](PROFILE.Session)
+* [listado de asignaturas](PROFILE.Courses) del usuario
+* [horario](PROFILE.Timetable)
+* [agenda](PROFILE.Agenda.es)
+* datos de la [cuenta](PROFILE.Account.es) (apodo, correo, ID, [contraseña](PROFILE.Password.es))
+* [ficha](PROFILE.Record) con datos personales
+* [institución, centro y departamento](PROFILE.Institution)
+* [webs y redes sociales](PROFILE.Webs)
+* [foto](PROFILE.Photo)
+* [preferencias](PROFILE.Preferences) personales
+* [maletín](PROFILE.Briefcase) (disco virtual personal)
