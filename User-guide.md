@@ -108,7 +108,7 @@ Evaluation of students in the selected course:
 * [assignments](ASSESSMENT.Assignments)
 * [self-assessment tests](ASSESSMENT.Tests)
 * [exam announcements](ASSESSMENT.Announcements)
-* student record card in the course
+* [student record card in the course](USERS.Students#course-record-card)
 
 ## FILES
 
