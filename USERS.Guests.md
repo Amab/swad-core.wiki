@@ -22,7 +22,7 @@ If you click on the button **_Show records_**, the record cards of all the selec
 
 ## Record cards
 
-After clicking on _Show records_, a list with the selected guests' record cards will be displayed. For each guest it is shown the **shared record card** for all courses.
+After clicking on _Show records_, a list with the selected guests' record cards will be displayed. For each guest it is shown the **shared record card**.
 
 In the upper left corner of each record card there are a series of icons for interacting with the guests:
 
