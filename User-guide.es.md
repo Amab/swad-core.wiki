@@ -125,22 +125,22 @@ Subida/descarga y gestión de archivos:
 
 Información y gestión de grupos y usuarios:
 
-* inscripción en [grupos](USERS.Groups)
-* gestión de [tipos de grupos y grupos](USERS.Groups)
+* inscripción en [grupos](USERS.Groups.es)
+* gestión de [tipos de grupos y grupos](USERS.Groups.es)
 * listado y fichas de [estudiantes](USERS.Students.es)
     * edición de campos de [fichas a medida](USERS.Students.es#ficha-de-la-asignatura)
 * listado, fichas y horarios de tutorías de [profesores](USERS.Teachers.es)
-* [otros](USERS.Others): administradores e invitados
+* [otros](USERS.Others.es): administradores e invitados
     * listado de [administradores](USERS.Administrators)
-    * listadp y fichas de [invitados](USERS.Guests)
-    * listado de [usuarios duplicados](USERS.Duplicates)
+    * listado y fichas de [invitados](USERS.Guests.es)
+    * listado de [usuarios duplicados](USERS.Duplicates.es)
 * [administración de usuarios](USERS.Administration)
-* [control de asistencia](USERS.Attendance)
+* [control de asistencia](USERS.Attendance.es)
 * solicitudes de inscripción
     * [inscribirme](USERS.SignUp.es)
     * gestión de [solicitudes de inscripción](USERS.Requests.es)
-* listado de [usuarios conectados](USERS.Connected)
-    * [últimos clics en tiempo real](USERS.Connected#last-clicks)
+* listado de [usuarios conectados](USERS.Connected.es)
+    * [últimos clics en tiempo real](USERS.Connected.es#%C3%9Altimos-clics)
 
 ## SOCIAL
 
