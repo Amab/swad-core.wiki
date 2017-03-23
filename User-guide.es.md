@@ -126,7 +126,7 @@ Subida/descarga y gestión de archivos:
 Información y gestión de grupos y usuarios:
 
 * inscripción en [grupos](USERS.Groups.es)
-* gestión de [tipos de grupos y grupos](USERS.Groups.es)
+* gestión de [tipos de grupos y grupos](USERS.Groups.es#crear-grupos)
 * listado y fichas de [estudiantes](USERS.Students.es)
     * edición de campos de [fichas a medida](USERS.Students.es#ficha-de-la-asignatura)
 * listado, fichas y horarios de tutorías de [profesores](USERS.Teachers.es)
