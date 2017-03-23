@@ -1,6 +1,6 @@
 # Connected users
 
-The option **Users > Connected** displays information about open sessions and connected users.
+The option **USERS > Connected** displays information about open sessions and currently connected users.
 
 A first box shows the following information:
 * Number of sessions
@@ -17,8 +17,8 @@ To update the list of connected users you can click the _Update_ icon in the upp
 
 ## Last clicks
 
-Clicking on the **Last clicks** link above the _Connected users_ box will show a list with the last clicks (one click per row) and the following columns:
-* Click
+Clicking on the **Last clicks** link above the _Connected users_ box will show a list with the last clicks or pageviews (with one click per row) and the following columns:
+* Click number
 * Ago (minutes and seconds elapsed since the click was made)
 * Role
 * Country
