@@ -126,7 +126,7 @@ Uploading/downloading and management of files:
 Information and management of groups and users:
 
 * enrolment in [groups](USERS.Groups)
-* management of [types of groups and groups](USERS.Groups)
+* management of [types of groups and groups](USERS.Groups#create-groups)
 * list and record cards of [students](USERS.Students)
     * editing fields of [custom record cards](USERS.Students#record-cards)
 * list, record cards and scheduling of office hours of [teachers](USERS.Teachers)
