@@ -5,11 +5,11 @@
 Si la asignatura actual tiene grupos, en todas las opciones en las que se listan los estudiantes usted puede cambiar la selección de grupos y pulsar después en **Actualizar estudiantes** para actualizar la lista de estudiantes. Por omisión aparecen seleccionados los grupos a los que usted pertenece. Usted puede unirse a otros grupos en **USUARIOS > Grupos**. Cuando está seleccionando grupos, puede pulsar en **Todos los grupos** para seleccionar todos o no seleccionar ninguno (si hay alguno seleccionado).
 
 Las opciones en las que puede cambiar la selección de grupos son:
-* [EVALUACIÓN > Homework](ASSESSMENT.Homework)
+* [EVALUACIÓN > Trabajos](ASSESSMENT.Homework)
 * [EVALUACIÓN > Tests > Resultados de tests](ASSESSMENT.Tests#test-results)
-* [USUARIOS > Students](USERS.Students.es)
-* [USUARIOS > Attendance](USERS.Attendance) > Mostrar un evento
-* [USUARIOS > Attendance > Lista de asistencia](USERS.Attendance#attendance-list)
+* [USUARIOS > Estudiantes](USERS.Students.es)
+* [USUARIOS > Asistencia](USERS.Attendance) > Mostrar un evento
+* [USUARIOS > Asistencia > Lista de asistencia](USERS.Attendance#attendance-list)
 * [MENSAJES > Redactar](MESSAGES.Write)
 * [MENSAJES > Correo](MESSAGES.Email)
 * [ESTADÍSTICAS > Accesos > Accesos asignatura](STATS.Visits#visits-to-course)
