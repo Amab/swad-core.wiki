@@ -7,7 +7,7 @@ Si la asignatura actual tiene grupos, en todas las opciones en las que se listan
 Las opciones en las que puede cambiar la selección de grupos son:
 * [EVALUACIÓN > Homework](ASSESSMENT.Homework)
 * [EVALUACIÓN > Tests > Resultados de tests](ASSESSMENT.Tests#test-results)
-* [USUARIOS > Students](USERS.Students)
+* [USUARIOS > Students](USERS.Students.es)
 * [USUARIOS > Attendance](USERS.Attendance) > Mostrar un evento
 * [USUARIOS > Attendance > Lista de asistencia](USERS.Attendance#attendance-list)
 * [MENSAJES > Redactar](MESSAGES.Write)
