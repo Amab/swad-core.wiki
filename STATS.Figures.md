@@ -16,6 +16,7 @@ A form is shown with two drop-down menus:
     * [Ranking](#ranking)
     * [Hierarchy](#hierarchy)
     * [Institutions](#institutions)
+    * [Types of degree](#types-of-degree)
     * [Folders and files](#folders-and-files)
     * [Open Educational Resources (OER)](#open-educational-resources-oer)
     * [Assignments](#assignments)
@@ -100,6 +101,13 @@ You can choose the format of listings between:
 * List
     * without icons
     * with icons
+
+## Types of degree
+
+List of [types of degree](SYSTEM.Studies) and number of degrees for each type, ordered according to two criteria:
+
+* by type of degree
+* by number of degrees
 
 ## Folders and files
 
