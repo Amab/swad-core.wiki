@@ -41,7 +41,6 @@ Global configuration and administration of countries:
 * list of [pending institutions, centres, degrees and courses](SYSTEM.Pending)
 * removing [old unused courses](SYSTEM.Old)
 * listing and editing [types of degrees](SYSTEM.Studies)
-* listing and editing [email domains allowed for notifications](SYSTEM.Domains)
 * listing and editing [banners](SYSTEM.Banners)
 * listing and editing [system links](SYSTEM.Links)
 * listing and editing [plugins](http://openswad.org/ws/)
@@ -156,6 +155,7 @@ Social network, forums, chat:
 Communication between users:
 
 * event [notifications](MESSAGES.Notifications) to users
+* listing and editing [email domains allowed for notifications](MESSAGES.Domains)
 * [global announcements](MESSAGES.Announcements)
 * course [notices](MESSAGES.Notices)
 * internal web messaging between users of the platform
