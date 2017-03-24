@@ -1,6 +1,6 @@
 # Types of degree
 
-The **SYSTEM > Studies** option lists the types of degrees and the number of degrees for each type.
+System administrators can list the types of degree and the number of degrees for each type in **SYSTEM > Studies**.
 
 ## Edit
 
