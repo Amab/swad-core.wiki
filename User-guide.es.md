@@ -41,7 +41,6 @@ Configuración global y administración de países:
 * listado de [instituciones, centros, titulaciones y asignaturas pendientes](SYSTEM.Pending)
 * eliminación de [asignaturas antiguas sin uso](SYSTEM.Old)
 * listado y edición de [tipos de titulación](SYSTEM.Studies)
-* listado y edición de [dominios de correo permitidos para notificaciones](SYSTEM.Domains)
 * listado y edición de [banners](SYSTEM.Banners)
 * listado y edición de [enlaces del sistema](SYSTEM.Links)
 * listado y edición de [plugins](http://openswad.org/ws/)
@@ -156,6 +155,7 @@ Red social, foros, chat:
 Comunicación entre usuarios:
 
 * eventos [notificaciones](MESSAGES.Notifications) a usuarios
+* listado y edición de [dominios de correo permitidos para notificaciones](MESSAGES.Domains)
 * [anuncios globales](MESSAGES.Announcements)
 * [avisos](MESSAGES.Notices) de la asignatura
 * mensajería web interna entre usuarios de la plataforma
