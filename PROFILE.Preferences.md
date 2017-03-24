@@ -110,4 +110,4 @@ In **PROFILE > Preferences** you can change your preferences on the following fe
     * New messages
     * New surveys
 
-You can only receive email notifications if your email address is confirmed ([PROFILE > Account](PROFILE.Account)) and ends in one of the allowed domains ([SYSTEM > Domains](SYSTEM.Domains)).
+You can only receive email notifications if your email address is confirmed ([PROFILE > Account](PROFILE.Account)) and ends in one of the allowed domains ([MESSAGES > Notifications > Domains](MESSAGES.Domains)).
