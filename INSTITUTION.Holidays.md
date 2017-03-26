@@ -1,6 +1,6 @@
 # Holidays
 
-The **INSTITUTION > Holidays** option lists the holidays of the selected [institution](INSTITUTION.Information). A holiday may be:
+The **INSTITUTION > Calendar > Holidays** option lists the holidays of the selected [institution](INSTITUTION.Information). A holiday may be:
 * **Holiday**: A single day. Written in red on the [calendar](ASSESSMENT.Calendar).
 * **Non school period**: A vacation period of one or more days. Written in purple on the [calendar](ASSESSMENT.Calendar).
 
