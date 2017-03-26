@@ -17,7 +17,7 @@ First SWAD shows a form to **create a new degree**, with the following fields:
 
 * Short name of the degree.
 * Full name of the degree.
-* Type: a selector with all types available. System administrators can edit the types of degree in [SYSTEM > Studies](SYSTEM.Studies).
+* Type: a selector with all types available. System administrators can edit the types of degree by clicking on the [Degree types](CENTRE.DegreeTypes) icon in the upper left corner of the box.
 * WWW: full URL, including http:// or https://
 
 When a user creates a new degree, the degree goes to status _Pending_, which means "pending review", although it is fully usable. System administrators can visit [SYSTEM > Pending](SYSTEM.Pending) to check for centres with degrees that are pending review.
