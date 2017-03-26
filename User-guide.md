@@ -40,7 +40,6 @@ Global configuration and administration of countries:
 * listing and editing [countries](SYSTEM.Countries)
 * list of [pending institutions, centres, degrees and courses](SYSTEM.Pending)
 * removing [old unused courses](SYSTEM.Old)
-* listing and editing [types of degrees](SYSTEM.Studies)
 * listing and editing [banners](SYSTEM.Banners)
 * listing and editing [system links](SYSTEM.Links)
 * listing and editing [plugins](http://openswad.org/ws/)
@@ -73,6 +72,7 @@ Management of degrees of the selected centre:
 
 * [search](Search) institutions, centres, degrees, courses, users and documents
 * [information](CENTRE.Information) about the selected centre
+* listing and editing [types of degrees](CENTRE.TypesOfDegree)
 * listing and editing [degrees](CENTRE.Degrees) of the selected centre
 * academic [calendar](Calendar)
 
