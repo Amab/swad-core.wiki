@@ -72,7 +72,7 @@ Management of degrees of the selected centre:
 
 * [search](Search) institutions, centres, degrees, courses, users and documents
 * [information](CENTRE.Information) about the selected centre
-* listing and editing [types of degrees](CENTRE.TypesOfDegree)
+* listing and editing [types of degrees](CENTRE.DegreeTypes)
 * listing and editing [degrees](CENTRE.Degrees) of the selected centre
 * academic [calendar](Calendar)
 
