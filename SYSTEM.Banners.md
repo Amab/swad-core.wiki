@@ -1,6 +1,6 @@
 # Banners
 
-The **SYSTEM > Banners** option lists the advertising banners that are displayed in the right column of the page changing randomly every five minutes.
+The **SYSTEM > Links > Banners** option lists the advertising banners that are displayed in the right column of the page changing randomly every five minutes.
 
 ## Edit
 
