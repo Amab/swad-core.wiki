@@ -5,7 +5,7 @@ This option displays a list of all degrees in the selected centre. A degree is a
 Each of the rows of the list contains the following columns:
 
 * **Degree**: logo and name of the degree.
-* **Type**: type of degree, eg undergraduate, graduate, master. System administrators can edit the types of degree in [SYSTEM > Studies](SYSTEM.Studies).
+* **Type**: type of degree, eg undergraduate, graduate, master. System administrators can edit the types of degree by clicking on the [Degree types](CENTRE.DegreeTypes) icon in the upper left corner of the box.
 * **Courses**: number of courses in the degree.
 * **Status**: _Pending_ or _Active_.
 
