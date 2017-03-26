@@ -40,7 +40,6 @@ Configuración global y administración de países:
 * listado y edición de [países](SYSTEM.Countries)
 * listado de [instituciones, centros, titulaciones y asignaturas pendientes](SYSTEM.Pending)
 * eliminación de [asignaturas antiguas sin uso](SYSTEM.Old)
-* listado y edición de [tipos de titulación](SYSTEM.Studies)
 * listado y edición de [banners](SYSTEM.Banners)
 * listado y edición de [enlaces del sistema](SYSTEM.Links)
 * listado y edición de [plugins](http://openswad.org/ws/)
@@ -73,6 +72,7 @@ Gestión de titulaciones del centro seleccionado:
 
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](CENTRE.Information) sobre el centro seleccionado
+* listado y edición de [tipos de titulación](CENTRE.TypesOfDegree)
 * listado y edición de [degrees](CENTRE.Degrees) del centro seleccionado
 * [calendario](Calendar) académico
 
