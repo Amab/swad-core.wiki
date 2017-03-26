@@ -5,7 +5,7 @@ This option displays a list of all degrees in the selected centre. A degree is a
 Each of the rows of the list contains the following columns:
 
 * **Degree**: logo and name of the degree.
-* **Type**: type of degree, eg undergraduate, graduate, master. System administrators can edit the types of degree by clicking on the [Degree types](CENTRE.DegreeTypes) icon in the upper left corner of the box.
+* **Type**: type of degree, eg undergraduate, graduate, master. System administrators can edit the types of degree by clicking on the [Types of degree](CENTRE.DegreeTypes) icon in the upper left corner of the box.
 * **Courses**: number of courses in the degree.
 * **Status**: _Pending_ or _Active_.
 
@@ -17,7 +17,7 @@ First SWAD shows a form to **create a new degree**, with the following fields:
 
 * Short name of the degree.
 * Full name of the degree.
-* Type: a selector with all types available. System administrators can edit the types of degree by clicking on the [Degree types](CENTRE.DegreeTypes) icon in the upper left corner of the box.
+* Type: a selector with all types available. System administrators can edit the types of degree by clicking on the [Types of degree](CENTRE.DegreeTypes) icon in the upper left corner of the box.
 * WWW: full URL, including http:// or https://
 
 When a user creates a new degree, the degree goes to status _Pending_, which means "pending review", although it is fully usable. System administrators can visit [SYSTEM > Pending](SYSTEM.Pending) to check for centres with degrees that are pending review.
