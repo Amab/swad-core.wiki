@@ -1,6 +1,6 @@
 # Visits
 
-The **STATS > Visits** option allows you to display statistics of global visits or current course visits.
+The **STATS > Visits** option allows you to display statistics of [global visits](#global-visits) or [current course visits](#visits-to-course).
 
 ## Global visits
 
@@ -57,7 +57,7 @@ To see global access statistics, click on **STATS > Visits**. You can select mos
     * degree
     * course
 
-and the click on **Show hits** button.
+and then click on **Show hits** button.
 
 ## Visits to course
 
@@ -92,7 +92,7 @@ To see course access statistics, click on **STATS > Visits > Visits to course**.
     * option 2:
         * detailed clicks (the number of results per page is selectable)
 
-and the click on **Show hits** button.
+and then click on **Show hits** button.
 
 ## Last clicks
 
