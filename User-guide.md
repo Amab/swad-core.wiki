@@ -38,8 +38,8 @@ Global configuration and administration of countries:
 
 * [search](Search) institutions, centres, degrees, courses, users and documents
 * listing and editing [countries](SYSTEM.Countries)
-* list of [pending institutions, centres, degrees and courses](SYSTEM.Pending)
-* removing [old unused courses](SYSTEM.Old)
+* list of [pending institutions, centres, degrees and courses](SYSTEM.Hierarchy#pending)
+* removing [old unused courses](SYSTEM.Hierarchy#eliminate-old-courses)
 * listing and editing [banners](SYSTEM.Banners)
 * listing and editing [system links](SYSTEM.Links)
 * listing and editing [plugins](http://openswad.org/ws/)
