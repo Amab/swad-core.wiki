@@ -130,10 +130,10 @@ Información y gestión de grupos y usuarios:
     * edición de campos de [fichas a medida](USERS.Students.es#ficha-de-la-asignatura)
 * listado, fichas y horarios de tutorías de [profesores](USERS.Teachers.es)
 * [otros](USERS.Others.es): administradores e invitados
-    * listado de [administradores](USERS.Administrators)
+    * listado de [administradores](USERS.Administrators.es)
     * listado y fichas de [invitados](USERS.Guests.es)
     * listado de [usuarios duplicados](USERS.Duplicates.es)
-* [administración de usuarios](USERS.Administration)
+* [administración de usuarios](USERS.Administration.es)
 * [control de asistencia](USERS.Attendance.es)
 * solicitudes de inscripción
     * [inscribirme](USERS.SignUp.es)
@@ -168,17 +168,17 @@ Comunicación entre usuarios:
 
 Estadísticas y monitorización de accesos:
 
-* [encuestas](STATS.Surveys)
+* [encuestas](STATS.Surveys.es)
 * grandes [cifras](STATS.Figures) (utilización del sistema)
 * [estadísticas de titulaciones](STATS.Degrees)
 * [indicadores de asignaturas](STATS.Indicators)
-* [estadísticas de acceso a la asignatura](STATS.Visits#visits-to-course)
+* [estadísticas de acceso a la asignatura](STATS.Visits.es#accesos-a-la-asignatura)
     * por usuario, fecha, hora, acción,...
     * listado detallado de accesos
-* [estadísticas de acceso globales](STATS.Visits#global-visits)
+* [estadísticas de acceso globales](STATS.Visits.es#accesos-globales)
     * por usuario, fecha, hora, acción, titulación, asignatura,...
     * [últimos clics en tiempo real](USERS.Connected#last-clicks)
-* [informe de uso](STATS.Report)
+* [informe de uso](STATS.Report.es)
 * [acciones frecuentes](STATS.Frequent)
 
 ## PERFIL
