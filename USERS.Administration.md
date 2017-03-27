@@ -2,7 +2,7 @@
 
 ## Administer one user
 
-To manage a single user click on one of these links:
+To manage a single user click on one of these links referring to the user you want to manage:
 
 * **USERS > Students > Administer one user**
 * **USERS > Teachers > Administer one user**
@@ -18,7 +18,9 @@ and click the **Continue** button.
 
 ## Administer multiple users
 
-If you are a course teacher, you can manage (enroll, remove,...) several students simultaneously. To manage several students/teachers in a course, go to the course and click on one of these links:
+If you are a teacher in the selected course, you can manage (enroll, remove,...) several students simultaneously. If you are an administrator, you can also manage several teachers.
+
+To manage several students/teachers in a course, go to the course and click on one of these links:
 
 * **USERS > Students > Administer multiple students**
 * **USERS > Teachers > Administer multiple teachers**
@@ -47,7 +49,7 @@ You must choose one of the following actions:
 
 ### Step 3: Optionally, select groups
 
-Select the groups in/from which you want to register/remove users.You can only select those groups to which you belong.
+Select the groups in/from which you want to register/remove users.You can only select those [groups to which you belong](USERS.Groups).
 
 * If you select any groups, users will be enrolled in the course and the selected groups, or removed from the selected groups but not from the course.
 * If you do not select any groups, users will be enrolled in the course but not in specific groups, or removed from the course and from all groups.
