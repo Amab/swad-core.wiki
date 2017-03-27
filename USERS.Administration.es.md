@@ -56,14 +56,14 @@ Seleccione los grupos en/de los cuales desea inscribir/eliminar usuarios. Sólo 
 
 ### Paso 4: Confirme la inscripción / eliminación
 
-For security, you must check "_I understand that this action can not be undone._" and enter your password. Then click the **Confirm** button.
+Por seguridad, debe marcar "_Entiendo que esta acción no se puede deshacer._" e introducir su contraseña. Después pulse en el botón **Confirmar**.
 
 ## Eliminar todos los estudiantes
 
-If you are a teacher of a course, you can eliminate all the students enrolled in it. To remove all the students in a course, go to the course and click on **USERS > Students > Administer multiple students > Remove all students**.
+Si usted es profesor de una asignatura puede eliminar todos los estudiantes inscritos en ella. Para eliminar todos los estudiantes de una asignatura, vaya a esa asignatura y pulse en **USUARIOS > Estudiantes > Administrar varios estudiantes > Eliminar todos los estudiantes**.
 
-You will be asked for confirmation. To confirm deletion, you must check "_I understand that this action can not be undone._", enter your password, and click on the **Remove all students** button.
+Se le pedirá confirmación. Para confirmar la eliminación debe marcar "_Entiendo que esta acción no se puede deshacer._", introducir su contraseña y pulsar en el botón **Eliminar todos los estudiantes**.
 
-Please confirm the removal only if you are sure of what you want to do. Note that eliminating students assumes that, although students' data will not be removed in other courses, they will no longer enrolled in the current course, and also all the works submitted by them in the course, their record cards for the course, and their enrollment in groups of the course will be removed.
+Por favor, confirme la eliminación sólo si está seguro/a de que quiere hacerlo. Observe que eliminar los estudiantes supone que, aunque los datos de los estudiantes no se eliminarán en otras asignaturas, ya no estarán inscritos en la asignatura actual, y además se eliminarán todos los [trabajos](FILES.Homework) enviados por ellos a la asignatura, sus [fichas personalizadas para la asignatura](USERS.Students.es#ficha-de-la-asignatura), su [asistencia a clase](USERS.Attendance.es#lista-de-asistencia), y su [inscripción en grupos](USERS.Groups.es).
 
-If you just want to update the student list, instead of deleting all students and then adding the updated list, it's probably a much better idea to go to [Administer multiple students](#administer_multiple_users) and select the **Update** action in step 2.
+Si únicamente quiere actualizar la lista de estudiantes, en lugar de eliminar todos los estudiantes y después añadir la lista actualizada, es probablemente una idea mejor ir a [Administrar varios estudiantes](#administrar-varios-usuarios) y seleccionar la acción **Actualizar** en el paso 2.
