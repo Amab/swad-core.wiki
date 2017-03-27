@@ -37,11 +37,11 @@ Cada una de las opciones en cada pestaña se detalla a continuación.
 Configuración global y administración de países:
 
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* listado y edición de [países](SYSTEM.Countries)
+* listado y edición de [países](SYSTEM.Countries.es)
 * listado de [instituciones, centros, titulaciones y asignaturas pendientes](SYSTEM.Hierarchy.es#pendientes)
 * eliminación de [asignaturas antiguas sin uso](SYSTEM.Hierarchy.es#eliminar-asignaturas-antiguas)
-* listado y edición de [banners](SYSTEM.Banners)
-* listado y edición de [enlaces del sistema](SYSTEM.Links)
+* listado y edición de [banners](SYSTEM.Banners.es)
+* listado y edición de [enlaces del sistema](SYSTEM.Links.es)
 * listado y edición de [plugins](http://openswad.org/ws/)
 * [calendario](Calendar) académico
 
