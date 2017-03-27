@@ -64,6 +64,6 @@ If you are a teacher of a course, you can eliminate all the students enrolled in
 
 You will be asked for confirmation. To confirm deletion, you must check "_I understand that this action can not be undone._", enter your password, and click on the **Remove all students** button.
 
-Please confirm the removal only if you are sure of what you want to do. Note that eliminating students assumes that, although students' data will not be removed in other courses, they will no longer enrolled in the current course, and also all the works submitted by them in the course, their record cards for the course, and their enrollment in groups of the course will be removed.
+Please confirm the removal only if you are sure of what you want to do. Note that eliminating students assumes that, although students' data will not be removed in other courses, they will no longer enrolled in the current course, and also all the [homework](FILES.Homework) submitted by them in the course, their [record cards for the course](USERS.Students#course-record-card), their [attendance to classes](USERS.Attendance#attendance-list), and their [enrollment in groups](USERS.Groups) of the course will be removed.
 
-If you just want to update the student list, instead of deleting all students and then adding the updated list, it's probably a much better idea to go to [Administer multiple students](#administer_multiple_users) and select the **Update** action in step 2.
+If you just want to update the student list, instead of deleting all students and then adding the updated list, it's probably a much better idea to go to [Administer multiple students](#administer-multiple-users) and select the **Update** action in step 2.
