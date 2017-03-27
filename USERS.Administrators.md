@@ -1,6 +1,6 @@
 # Administrators
 
-A list of administrators is displayed, including:
+In the option **USERS > Others > Administrators** a list of administrators is displayed, including:
 * System administrators
 * Institution administrators
 * Centre administrators
