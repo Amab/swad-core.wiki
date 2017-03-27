@@ -1,6 +1,6 @@
 # Pending institutions, centres, degrees and courses
 
-System administrators can visit SYSTEM > Pending to check for:
+System administrators can visit **SYSTEM > Hierarchy** to check for:
 * countries with **institutions** that are pending review
     * Clicking on an pending institution, the administrator will go to [COUNTRY > Institutions](COUNTRY.Institutions).
 * institutions with **centres** that are pending review
