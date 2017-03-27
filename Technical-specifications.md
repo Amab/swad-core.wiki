@@ -6,4 +6,4 @@ SWAD core is a [CGI](http://en.wikipedia.org/wiki/Common_Gateway_Interface) prog
     
 ## Clients
 
-Being a web application, the client can be any modern web browser. To use the chat you must have [Java runtime environment](https://www.java.com/download/). Besides the web client, there is an M-learning application for Android devices called [SWADroid](https://openswad.org/swadroid/), which implements some of the most used features in the web version.
+Being a web application, the client can be any modern web browser. To use the chat you must have [Java Runtime Environment](https://www.java.com/download/). Besides the web client, there is an M-learning application for Android devices called [SWADroid](https://openswad.org/swadroid/), which implements some of the most used features in the web version.
