@@ -192,88 +192,88 @@ Para cada tipo de respuestas la información se distribuye en las siguientes col
 
 Esta estadística muestra una tabla con información sobre el [_timeline_ de la red social](SOCIAL.Timeline), distribuida en las siguientes columnas:
 
-* Type of event
-* Number of social posts
-* Number of users (publishers)
-* Percentage of publishers over the total number of users
-* Average number of posts per publisher
+* Tipo de evento
+* Número de publicaciones sociales
+* Número de usuarios (publicadores)
+* Porcentaje de publicadores respecto al número total de usuarios
+* Número medio de publicaciones por publicador
 
-and a row for each type of event published in the social timeline:
+y una fila para cada tipo de evento publicado en el timeline social:
 
-* Unknown event
-* Public document file
-* Public shared file
-* Public document file
-* Public shared file
-* Public document file
-* Public shared file
-* Public document file
-* Public shared file
-* Announcement of exam
-* Social post
-* Post in a forum
-* Notice
-* Total (sum of the preceding rows)
+* Evento desconocido
+* Documento público (institución)
+* Archivo compartido público (institución)
+* Documento público (centro)
+* Archivo compartido público (centro)
+* Documento público (titulación)
+* Archivo compartido público (titulación)
+* Documento público (asignatura)
+* Archivo compartido público (asignatura)
+* Convocatoria de examen
+* Mensaje (post) social
+* Mensaje (post) en un foro
+* Aviso
+* Total (suma de las filas precedentes)
 
 ## Seguidos / Seguidores
 
-This statistic displays a table with information about [users who follow other users](SOCIAL.Profiles), distributed on four rows:
+Esta estadística muestra una tabla con información sobre [usuarios que siguen a otros usuarios](SOCIAL.Profiles), distribuida en cuatro filas:
 
-* Followed
-* Followers
-* Average followed per follower
-* Average followers per followed
+* Seguidos
+* Seguidores
+* Número medio de seguidos por cada seguidor
+* Número medio de seguidores por cada seguido
 
-and three columns:
+y tres columnas:
 
-* Users (followed / followers)
-* Number of users
-* Percentage of users over the total number of users
+* Usuarios (seguidos / seguidores)
+* Número de usuarios
+* Porcentaje de usuario respecto al número total de usuarios
 
 ## Foros
 
-This statistic displays a table with information about [forums](SOCIAL.Forums), distributed into the following columns:
+Esta estadística muestra una tabla con información sobre [foros](SOCIAL.Forums), distribuida en las siguientes columnas:
 
-* Forums
-* Number of forums
-* Number of threads
-* Number of posts
-* Number of notifications sent by email
-* Average number of threads per forum
-* Average number of posts per thread
-* Average number of posts per forum
+* Foros
+* Número de foros
+* Número de discusiones
+* Número de mensajes (posts)
+* Número de notificaciones enviadas por correo
+* Número medio de discusiones por foro
+* Número medio de mensajes (posts) por discusión
+* Número medio de mensajes (posts) por foro
 
-and a row for each type of forum:
+y una fila por cada tipo de foro:
 
 * General
-* General, teachers
+* General, profesores
 * SWAD
-* SWAD, teachers
-* Institutions
-* Institutions, teachers
-* Centres
-* Centres, teachers
-* Degrees
-* Degrees, teachers
-* Courses
-* Courses, teachers
-* Total (sum of the preceding rows)
+* SWAD, profesores
+* Instituciones
+* Instituciones, profesores
+* Centros
+* Centros, profesores
+* Titulaciones
+* Titulaciones, profesores
+* Asignaturas
+* Asignaturas, profesores
+* Total (suma de las filas precedentes)
 
 ## Notificaciones
 
-This option displays a table with information about [notifications](MESSAGES.Notifications) sent by email. The table contains one row for each of the types of events that can cause notifications and a last row for the total of notifications.
+Esta opción muestra una tabla con información sobre [notificaciones](MESSAGES.Notifications) enviadas por correo. La tabla contiene una fila por cada uno de los tipos de eventos que provocan notificaciones y una última fila para el total de notificaciones.
 
-The information for each event is distributed into the following columns:
+La información de cada evento se distribuye en las siguientes columnas:
 
-* Type of event
-* Number of users [who want to receive notifications by email](PROFILE.Preferences)
-* Percentage of users who want to receive notifications by email
-* Number of events sent in email notifications
-* Number of e-mails sent
+* Tipo de evento
+* Número de usuarios [que quieren recibir notificaciones por correo](PROFILE.Preferences)
+* Porcentaje de usuarios que quieren recibir notificaciones por correo
+* Número de eventos enviados en notificaciones por correo
+* Número de correos enviados
 
 ## Avisos
 
-[Notices](MESSAGES.Notices) are public yellow notes that teachers publish in their courses with information of interest for students or for anyone visiting the course. This statistic displays the following information about notices:
+Los [avisos](MESSAGES.Notices) are public yellow notes that teachers publish in their courses with information of interest for students or for anyone visiting the course. This statistic displays the following information about notices:
 
 * Number of active notices
 * Number of obsolete notices
