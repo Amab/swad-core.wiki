@@ -21,7 +21,7 @@ A form is shown with two drop-down menus:
     * [Open Educational Resources (OER)](#open-educational-resources-oer)
     * [Assignments](#assignments)
     * [Tests](#tests)
-    * [Public activity](#public-activity)
+    * [Timeline](#timeline)
     * [Followed / Followers](#followed--followers)
     * [Forums](#forums)
     * [Notifications](#notifications)
@@ -61,7 +61,7 @@ This option displays a table with the top 100 users (one row per user) ranked by
 
 * Clicks: total number of clicks
 * Clicks per day: average number of clicks per day
-* Downloads: total number of files downloaded
+* Downloads: total number of file downloads
 * [Forums](SOCIAL.Forums): total number of posts in forums
 * [Messages](MESSAGES.Sent): total number of messages to users
 * [Followers](SOCIAL.Profiles): number of users who follow that user
@@ -188,9 +188,9 @@ For each type of answers the information is distributed in the following columns
 * Average number of times that a question has been responded
 * Average score per question (from 0 to 1)
 
-## Public activity
+## Timeline
 
-This statistic displays a table with information about [public activity in the timeline of the social network](SOCIAL.Activity), distributed into the following columns:
+This statistic displays a table with information about [public activity in the timeline of the social network](SOCIAL.Timeline), distributed into the following columns:
 
 * Type of event
 * Number of social posts
