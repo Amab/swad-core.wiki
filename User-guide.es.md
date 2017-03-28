@@ -169,9 +169,9 @@ Comunicación entre usuarios:
 Estadísticas y monitorización de accesos:
 
 * [encuestas](STATS.Surveys.es)
-* grandes [cifras](STATS.Figures) (utilización del sistema)
-* [estadísticas de titulaciones](STATS.Degrees)
-* [indicadores de asignaturas](STATS.Indicators)
+* grandes [cifras](STATS.Figures.es) (utilización del sistema)
+* [estadísticas de titulaciones](STATS.Degrees.es)
+* [indicadores de asignaturas](STATS.Indicators.es)
 * [estadísticas de acceso a la asignatura](STATS.Visits.es#accesos-a-la-asignatura)
     * por usuario, fecha, hora, acción,...
     * listado detallado de accesos
@@ -179,7 +179,7 @@ Estadísticas y monitorización de accesos:
     * por usuario, fecha, hora, acción, titulación, asignatura,...
     * [últimos clics en tiempo real](USERS.Connected#last-clicks)
 * [informe de uso](STATS.Report.es)
-* [acciones frecuentes](STATS.Frequent)
+* [acciones frecuentes](STATS.Frequent.es)
 
 ## PERFIL
 
