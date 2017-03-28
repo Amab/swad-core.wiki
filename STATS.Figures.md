@@ -104,14 +104,14 @@ You can choose the format of listings between:
 
 ## Types of degree
 
-List of [types of degree](SYSTEM.Studies) and number of degrees for each type, ordered according to two criteria:
+List of [types of degree](CENTRE.DegreeTypes) and number of degrees for each type, ordered according to two criteria:
 
 * by type of degree
 * by number of degrees
 
 ## Folders and files
 
-This option displays a table with information about folders and files for each type of file zone. The table contains one row for each of the file zones of the courses:
+This option displays a table with information about folders and files for each type of file zone. The table contains one row for each of the file zones:
 
 * [Documents](COURSE.Documents) (courses)
 * [Documents](COURSE.Documents) (groups)
@@ -201,14 +201,14 @@ This statistic displays a table with information about [public activity in the t
 and a row for each type of event published in the social timeline:
 
 * Unknown event
-* Public document file
-* Public shared file
-* Public document file
-* Public shared file
-* Public document file
-* Public shared file
-* Public document file
-* Public shared file
+* Public document file (intitution)
+* Public shared file (intitution)
+* Public document file (centre)
+* Public shared file (centre)
+* Public document file (degree)
+* Public shared file (degree)
+* Public document file (course)
+* Public shared file (course)
 * Announcement of exam
 * Social post
 * Post in a forum
