@@ -96,101 +96,101 @@ Listas de [instituciones](COUNTRY.Institutions.es) ordenadas de acuerdo a varios
 * por número de usuarios en asignaturas
 * por número de usuarios que dicen pertenecer a ellas
 
-You can choose the format of listings between:
-* Class photo shaped table, choosing the number of columns
-* List
-    * without icons
-    * with icons
+Puede elegir el formato de los listados entre:
+* Tabla similar a una orla, en la que puede elegir el número de columnas
+* Lista
+    * con iconos
+    * sin iconos
 
 ## Tipos de titulación
 
-List of [types of degree](SYSTEM.Studies) and number of degrees for each type, ordered according to two criteria:
+Lista de tipos de titulación](CENTRE.DegreeTypes) y número de titulaciones de cada tipo, ordenadas de acuerdo a dos criterios:
 
-* by type of degree
-* by number of degrees
+* por tipo de titulación
+* por número de titulaciones
 
 ## Carpetas y archivos
 
-This option displays a table with information about folders and files for each type of file zone. The table contains one row for each of the file zones of the courses:
+Esta opción muestra una tabla con información sobre carpetas y archivos para cada tipo de zona de archivos. La tabla contiene una fila por cada zona de archivos:
 
-* [Documents](COURSE.Documents) (courses)
-* [Documents](COURSE.Documents) (groups)
-* [Private](COURSE.Private) (courses)
-* [Private](COURSE.Private) (groups)
-* [Shared](COURSE.Shared) (courses)
-* [Shared](COURSE.Shared) (groups)
-* [Marks](ASSESSMENT.Marks) (courses)
-* [Marks](ASSESSMENT.Marks) (groups)
-* [Assignments](ASSESSMENT.Homework)
-* [Homework](ASSESSMENT.Homework)
-* Total size for courses
+* [Documentos](COURSE.Documents) (asignaturas)
+* [Documentos](COURSE.Documents) (grupos)
+* [Privados](COURSE.Private) (asignaturas)
+* [Privados](COURSE.Private) (grupos)
+* [Compartidos](COURSE.Shared) (asignaturas)
+* [Compartidos](COURSE.Shared) (grupos)
+* [Calificaciones](ASSESSMENT.Marks) (asignaturas)
+* [Calificaciones](ASSESSMENT.Marks) (groups)
+* [Actividades](ASSESSMENT.Homework)
+* [Trabajos](ASSESSMENT.Homework)
+* Tamaño total para asignaturas
 
-and finally a row for the areas of private files:
+y finalmente una fila para las zona de archivos privadas:
 
 * Maletines
 
-For each of these areas the information is distributed in the following columns:
+Para cada una de estas zonas la información se distribuye en las siguientes columnas:
 
-* Name of the file zone
-* Number of courses
-* Number of groups
-* Number of users
-* Maximum number of levels
-* Number of folders
-* Number of files
-* Total size
-* Average number of folders per course
-* Average number of files per course
-* Average size per course
-* Average number of folders per user
-* Average number of files per user
-* Average size per user
+* Nombre de la zona de archivos
+* Número de asignaturas
+* Número de grupos
+* Número de usuarios
+* Número máximo de niveles
+* Número de carpetas
+* Número de archivos
+* Tamaño total
+* Número medio de carpetas por asignatura
+* Número medio de archivos por asignatura
+* Tamaño medio por asignatura
+* Número medio de carpetas por usuario
+* Número medio de archivos por usuario
+* Tamaño medio por usuario
 
 ## Recursos Educativos Abiertos (OER)
 
-[Open Educational Resources (OER)](https://en.wikipedia.org/wiki/Open_educational_resources) are freely accessible, openly licensed documents. You can store OER files in documents zones and shared files zones. This option displays a table with statistics about OER files. The table contains one row for each license and the following columns:
+Los [Recursos Educativos Abiertos (OER)](https://es.wikipedia.org/wiki/Recursos_educativos_abiertos) son documentos accesibles gratuitamente bajo licencias abiertas, que en SWAD pueden almacenarse en las zonas de documentos y en las zonas de archivos compartidos. Esta opción muestra una tabla con estadísticas sobre archivos abiertos. La tabla contiene una fila por cada licencia y las siguientes columnas:
 
-* License
-* Number of private files
-* Number of public files
+* Licencia
+* Número de archivos privados
+* Número de archivos públicos
 
 ## Actividades
 
-Assignments are tasks and homework assigned by teachers to students in [ASSESSMENT > Assignments](ASSESSMENT.Assignments). This statistic displays the following information about assignments:
+Las actividades son tareas y trabajos asignados por los profesores a estudiantes en [EVALUACIÓN > Actividades](ASSESSMENT.Assignments). Esta estadística muestra la siguiente información sobre actividades:
 
-* Total number of assignments
-* Number of courses with assignments
-* Average number of assignments per course
-* Number of notifications sent by email
+* Número total de actividades
+* Número de asignaturas con actividades
+* Número medio de actividades por asignatura
+* Número de notificaciones enviadas por correo electrónico
 
 ## Tests
 
-This option displays a table with information about [test questions](ASSESSMENT.Tests) for each type of answers. The table contains one row for each type of answers:
+Esta opción muestra una tabla con información sobre [preguntas de test](ASSESSMENT.Tests) para cada tipo de respuestas. La tabla contiene una fila por cada tipo de respuestas:
 
-* Integer number
-* Real number
-* T/F
-* Unique choice
-* Multiple choice
-* Text
+* Número entero
+* Número real
+* V/F
+* Elección única
+* Elección múltiple
+* Texto
 
-and a final row with the sum of the preceding rows.
+y una fila final con la suma de las filas precedentes.
 
-For each type of answers the information is distributed in the following columns:
+Para cada tipo de respuestas la información se distribuye en las siguientes columnas:
 
-* Type of answers
-* Number of courses with test questions
-* Number of courses with exportable test questions
-* Number of test questions
-* Average number of test questions per course
-* Number of times that questions have been responded
-* Average number of times that questions have been responded per course
-* Average number of times that a question has been responded
-* Average score per question (from 0 to 1)
+* Tipo de respuestas
+* Número de asignaturas con preguntas de test
+* Número de asignaturas con preguntas de test exportables
+* Número de preguntas de test
+* Número medio de preguntas de test por asignatura
+* Número de veces que se han respondido las preguntas
+* Número medio de veces que se han respondido las preguntas por asignatura
+* Número medio de veces que se ha respondido una pregunta
+* Puntuación media por pregunta (de 0 a 1)
 
 ## Timeline
 
-This statistic displays a table with information about [public activity in the timeline of the social network](SOCIAL.Timeline), distributed into the following columns:
+Esta estadística muestra una tabla con información sobre el [_timeline_ de la red social](SOCIAL.Timeline), distribuida en las siguientes columnas:
 
 * Type of event
 * Number of social posts
