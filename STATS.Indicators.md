@@ -12,7 +12,7 @@ In this option it is possible to select the courses whose indicators are to be d
 * Degree
 * Course
 
-If the chosen scope is _System_, you can choose the **type of degrees**.
+If the chosen scope is _System_, you can choose the **type of degree**.
 
 You can also filter the courses by those that are taught by teachers of a certain **department**.
 
@@ -24,8 +24,8 @@ This option displays a row for each course and the following columns:
 
 * Degree
 * Course
-* Institution code
-* Web page of the course (a direct link to the course inside the platform)
+* Institutional code
+* Web page of the course (a [direct link to the course](COURSE.Information) inside the platform)
 * Indicators
     * (A) Syllabus of the course
         * YES
@@ -49,8 +49,8 @@ If you click on the **Show more details** button, a new window opens with a deta
 
 * Degree
 * Course
-* Institution code
-* Web page of the course (a direct link to the course inside the platform)
+* Institutional code
+* Web page of the course (a [direct link to the course](COURSE.Information) inside the platform)
 * Number of teachers
 * Number of students
 * Number of indicators met
@@ -58,28 +58,28 @@ If you click on the **Show more details** button, a new window opens with a deta
     * (A) Syllabus of the course
         * YES
         * NO
-        * Syllabus (lectures)
-        * Syllabus (practicals)
-        * Teaching guide
+        * [Syllabus](COURSE.Syllabus) (lectures)
+        * [Syllabus](COURSE.Syllabus) (practicals)
+        * [Teaching guide](COURSE.Guide)
     * (B) Guided academic assignments
         * YES
         * NO
-        * Number of assignments
-        * Number of assignments files uploaded by students
-        * Number of homework files uploaded by students
+        * Number of [assignments](ASSESSMENT.Assignments)
+        * Number of [assignments files](FILES.Homework) uploaded by students
+        * Number of [homework files](FILES.Homework) uploaded by students
     * (C) Online tutoring
         * YES
         * NO
-        * Number of forum threads
-        * Number of forum posts
-        * Number of messages sent by teachers
+        * Number of [forum](SOCIAL.Forums) threads
+        * Number of [forum](SOCIAL.Forums) posts
+        * Number of [messages sent](MESSAGES.Sent) by teachers
     * (D) Materials
         * YES
         * NO
-        * Number of files in documents area
-        * Number of shared files
+        * Number of [files in documents area](FILES.Documents)
+        * Number of [shared files](FILES.Shared)
     * (E) Assessment criteria
         * YES
         * NO
-        * Assessment system
-        * Teaching guide
+        * [Assessment system](ASSESSMENT.System)
+        * [Teaching guide](COURSE.Guide)
