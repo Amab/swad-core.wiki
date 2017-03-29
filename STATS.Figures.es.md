@@ -29,9 +29,9 @@ Se muestra un formulario con dos menús desplegables:
     * [Mensajes](#mensajes)
     * [Encuestas](#encuestas)
     * [Webs / redes sociales](#webs--redes-sociales)
-    * [Lenguaje](#lenguaje)
+    * [Idioma](#lenguaje)
     * [Iconos](#iconos)
-    * [Menu](#menu)
+    * [Menu](#men%C3%BA)
     * [Calendario](#calendario)
     * [Tema](#tema)
     * [Columnas](#columnas)
@@ -273,103 +273,103 @@ La información de cada evento se distribuye en las siguientes columnas:
 
 ## Avisos
 
-Los [avisos](MESSAGES.Notices) are public yellow notes that teachers publish in their courses with information of interest for students or for anyone visiting the course. This statistic displays the following information about notices:
+Los [avisos](MESSAGES.Notices) son notas públicas que los profesores publican en sus asignaturas con información de interés para estudiantes o para cualquiera que visite la asignatura. Esta estadística muestra la siguiente información sobre los avisos:
 
-* Number of active notices
-* Number of obsolete notices
-* Number of deleted notices
-* Total number of notices
-* Number of notifications sent by email
+* Número de avisos activos
+* Número de avisos obsoletos
+* Número de avisos eliminados
+* Número total de avisos
+* Número de notificaciones enviadas por correo
 
 ## Mensajes
 
-This statistic displays a table with two rows:
+Esta estadística muestra una tabla con dos filas:
 
-* the first row for [sent messages](MESSAGES.Sent)
-* the second row for [received messages](MESSAGES.Received)
+* la primera fila para los [mensajes enviados](MESSAGES.Sent)
+* la segunda fila para los [mensajes recibidos](MESSAGES.Received)
 
-The following information is shown in the five columns of the table:
+Se muestra la siguiente información en las cinco columnas de la tabla:
 
-* Messages (sent or received)
-* Number of current messages not deleted
-* Number of messages deleted
-* Total number of messages
-* Number of notifications sent by email
+* Mensajes (enviados o recibidos)
+* Número de mensajes actuales no eliminados
+* Número de mensajes eliminados
+* Número total de mensajes
+* Número de notificaciones enviadas por correo
 
 ## Encuestas
 
-This statistic displays the following information about [surveys](STATS.Surveys):
+Esta estadística muestra la siguiente información sobre [encuestas](STATS.Surveys.es):
 
-* Number of surveys
-* Number of courses with surveys
-* Average number of surveys per course
-* Average number of questions per survey
-* Number of notifications sent by email
+* Número de encuestas
+* Número de asignaturas con encuestas
+* Número medio de encuestas por asignatura
+* Número medio de preguntas por encuesta
+* Número de notificaciones enviadas por correo
 
 ## Webs / redes sociales
 
-This statistic shows a table with a row for each web / social network and the following columns:
+Esta estadística muestra una tabla con una fila por cada web / red social y las siguientes columnas:
 
-* Web / social network
-* Number of users
-* Percentage of users
+* Web / red social
+* Número de usuarios
+* Porcentaje de usuarios
 
-## Lenguaje
+## Idioma
 
-For each [language](PROFILE.Preferences), this statistic displays information about:
+Para cada [idioma](PROFILE.Preferences#language), esta estadística muestra información sobre:
 
-* Language
-* Number of users who have chosen that language
-* Percentage of users who have chosen that language
+* Idioma
+* Número de usuarios que han elegido ese idioma
+* Porcentaje de usuarios que han elegido ese idioma
 
 ## Iconos
 
-For each [icon set](PROFILE.Preferences), this statistic displays information about:
+Para cada [conjunto de iconos](PROFILE.Preferences#icons), esta estadística muestra información sobre:
 
-* Icon set
-* Number of users who have chosen that icon set
-* Percentage of users who have chosen that icon set
+* Conjunto de iconos
+* Número de usuarios que han elegido ese conjunto de iconos
+* Porcentaje de usuarios que han elegido ese conjunto de iconos
 
-## Menu
+## Menú
 
-For each [menu layout](PROFILE.Preferences), this statistic displays information about:
+Para cada [diseño de menú](PROFILE.Preferences#menu), esta estadística muestra información sobre:
 
-* Menu layout (horizontal / vertical)
-* Number of users who have chosen that menu layout
-* Percentage of users who have chosen that menu layout
+* Diseño de menú (horizontal / vertical)
+* Número de usuarios que han elegido ese diseño de menú
+* Porcentaje de usuarios que han elegido ese diseño de menú
 
 ## Calendario
 
-For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences), information is displayed about:
+Para cada una de las dos opciones del [primer día de la semana (lunes o domingo)](PROFILE.Preferences#calendar), se muestra información sobre:
 
-* Calendar (First day of the week: Monday / Sunday)
-* Number of users who have chosen that option
-* Percentage of users who have chosen that option
+* Calendario (primer día de la semana: lunes / martes)
+* Número de usuarios que han elegido esa opción
+* Porcentaje de usuarios que han elegido esa opción
 
 ## Tema
 
-For each [theme (colours)](PROFILE.Preferences), this statistic displays information about:
+Para cada [tema (colores)](PROFILE.Preferences#theme), esta estadística muestra información sobre:
 
-* Theme
-* Number of users who have chosen that theme
-* Percentage of users who have chosen that theme
+* Tema
+* Número de usuarios que han elegido ese tema
+* Porcentaje de usuarios que han elegido ese tema
 
 ## Columnas
 
-For each of the four [layouts of columns](PROFILE.Preferences), this statistic displays information about:
+Para uno de los cuatro [diseños de columnas](PROFILE.Preferences#columns), esta estadística muestra información sobre:
 
-* Layout of columns
-* Number of users who have chosen that layout of columns
-* Percentage of users who have chosen that layout of columns
+* Diseño de columnas
+* Número de usuarios que han elegido ese diseño de columnas
+* Porcentaje de usuarios que han elegido ese diseño de columnas
 
 ## Privacidad
 
-This statistic displays two tables with the privacy for:
+Esta estadística muestra dos tablas con la privacidad de:
 
-* [Users' photos](PROFILE.Photo)
-* [Public profile](SOCIAL.Profiles)
+* [Foto del usuario](PROFILE.Photo)
+* [Perfil público](SOCIAL.Profiles)
 
-For each of [privacy options](PROFILE.Preferences), each table displays information about:
+Para cada una de las [opciones de privacidad](PROFILE.Preferences#privacy), cada tabla muestra información sobre:
 
-* Number of users who have chosen that privacy
-* Percentage of users who have chosen that privacy
+* Número de usuarios que han elegido esa opción de privacidad
+* Porcentaje de usuarios que han elegido esa opción de privacidad
