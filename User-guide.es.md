@@ -1,5 +1,21 @@
 # Guía del usuario de SWAD
 
+## Roles
+
+Cada usuario tiene un rol de estudiante o profesor en cada una de las asignatura en las que está inscrito. Además, algunos usuario puede ser administradores.
+
+Estos son todos los roles disponibles:
+
+0. _Desconocido_: Usuario no identificado (que no ha iniciado sesión)
+1. _Invitado_: Usuario que no pertenece a ninguna asignatura
+2. _Visitante_: Estudiante o profesor en otras asignaturas pero que no pertenece a la asignatura actual
+3. _Estudiante_: Estudiante en la asignatura actual
+4. _Profesor_: Profesor de la asignatura actual
+5. _Administrador de titulación_: Administrador de la titulación actual
+6. _Administrador de centro_: Administrador del centro actual
+7. _Administrador de institución_: Administrador de la institución actual
+8. _Administrador del sistema_: Administrador del sistema (también conocido como superusuario)
+
 ## Pestañas y opciones dentro de las pestañas
 
 Las funcionalidades de la plataforma SWAD están organizadas en varios grupos o **pestañas**.
