@@ -1,4 +1,4 @@
-# Roles
+# Roles (this section has been moved to [User guide](User-guide))
 
 Each user has a role of student or teacher at each of the courses in which he/she is enrolled. In addition, some users may be administrators.
 
