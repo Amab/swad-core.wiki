@@ -1,5 +1,20 @@
 # Guía del usuario de SWAD
 
+## Organización jerárquica
+
+SWAD puede incluir en una sola plataforma una, varias o incluso miles de instituciones educativas. Para ello utiliza la siguiente estructura jerárquica:
+
+* Plataforma
+* Países
+* Instituciones (universidades, academias, organizaciones, empresas,...)
+* Centres (facultades, escuelas, edificios,...)
+* Titulaciones (grados, másteres,...)
+* Asignaturas (materias)
+* Tipos de grupo (teoría, prácticas, seminarios,...)
+* Grupos (A, B, mañana, tarde,...)
+
+El elemento centro de esta jerarquía es la asignatura, en la que se pueden inscribir varios profesores y estudiantes.
+
 ## Roles
 
 Cada usuario tiene un rol de estudiante o profesor en cada una de las asignatura en las que está inscrito. Además, algunos usuario puede ser administradores.
