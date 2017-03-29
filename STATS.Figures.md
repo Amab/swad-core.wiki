@@ -316,7 +316,7 @@ This statistic shows a table with a row for each web / social network and the fo
 
 ## Language
 
-For each [language](PROFILE.Preferences), this statistic displays information about:
+For each [language](PROFILE.Preferences#language), this statistic displays information about:
 
 * Language
 * Number of users who have chosen that language
@@ -324,7 +324,7 @@ For each [language](PROFILE.Preferences), this statistic displays information ab
 
 ## Icons
 
-For each [icon set](PROFILE.Preferences), this statistic displays information about:
+For each [icon set](PROFILE.Preferences#icons), this statistic displays information about:
 
 * Icon set
 * Number of users who have chosen that icon set
@@ -332,7 +332,7 @@ For each [icon set](PROFILE.Preferences), this statistic displays information ab
 
 ## Menu
 
-For each [menu layout](PROFILE.Preferences), this statistic displays information about:
+For each [menu layout](PROFILE.Preferences#menu), this statistic displays information about:
 
 * Menu layout (horizontal / vertical)
 * Number of users who have chosen that menu layout
@@ -340,15 +340,15 @@ For each [menu layout](PROFILE.Preferences), this statistic displays information
 
 ## Calendar
 
-For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences), information is displayed about:
+For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences#calendar), information is displayed about:
 
-* Calendar (First day of the week: Monday / Sunday)
+* Calendar (first day of the week: Monday / Sunday)
 * Number of users who have chosen that option
 * Percentage of users who have chosen that option
 
 ## Theme
 
-For each [theme (colours)](PROFILE.Preferences), this statistic displays information about:
+For each [theme (colours)](PROFILE.Preferences#theme), this statistic displays information about:
 
 * Theme
 * Number of users who have chosen that theme
@@ -356,7 +356,7 @@ For each [theme (colours)](PROFILE.Preferences), this statistic displays informa
 
 ## Columns
 
-For each of the four [layouts of columns](PROFILE.Preferences), this statistic displays information about:
+For each of the four [layouts of columns](PROFILE.Preferences#columns), this statistic displays information about:
 
 * Layout of columns
 * Number of users who have chosen that layout of columns
@@ -366,11 +366,11 @@ For each of the four [layouts of columns](PROFILE.Preferences), this statistic d
 
 This statistic displays two tables with the privacy for:
 
-* [Users' photos](PROFILE.Photo)
+* [Users' photo](PROFILE.Photo)
 * [Public profile](SOCIAL.Profiles)
 
-For each of [privacy options](PROFILE.Preferences), each table displays information about:
+For each of [privacy options](PROFILE.Preferences#privacy), each table displays information about:
 
-* Number of users who have chosen that privacy
-* Percentage of users who have chosen that privacy
+* Number of users who have chosen that privacy option
+* Percentage of users who have chosen that privacy option
 
