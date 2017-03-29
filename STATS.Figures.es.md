@@ -29,7 +29,7 @@ Se muestra un formulario con dos menús desplegables:
     * [Mensajes](#mensajes)
     * [Encuestas](#encuestas)
     * [Webs / redes sociales](#webs--redes-sociales)
-    * [Idioma](#lenguaje)
+    * [Idioma](#idioma)
     * [Iconos](#iconos)
     * [Menu](#men%C3%BA)
     * [Calendario](#calendario)
