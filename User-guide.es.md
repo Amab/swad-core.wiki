@@ -7,7 +7,7 @@ SWAD puede incluir en una sola plataforma una, varias o incluso miles de institu
 * Plataforma
 * Países
 * Instituciones (universidades, academias, organizaciones, empresas,...)
-* Centres (facultades, escuelas, edificios,...)
+* Centros (facultades, escuelas, edificios,...)
 * Titulaciones (grados, másteres,...)
 * Asignaturas (materias)
 * Tipos de grupo (teoría, prácticas, seminarios,...)
