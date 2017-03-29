@@ -1,5 +1,19 @@
 # SWAD user guide
 
+## Hierarchical organization
+
+SWAD can accommodate in a single platform one or multiple educational organizations. It uses the following hierarchical structure:
+
+* Countries
+* Institutions (universities, academies, organizations, companies,...)
+* Centres (faculties, schools, buildings,...)
+* Degrees (degrees, masters,...)
+* Courses (subjects)
+* Group types (lectures, practicals, seminars,...)
+* Groups (A, B, morning, afternoon,...)
+
+The central element of this hierarchy is the course, which can register several teachers and students.
+
 ## Roles
 
 Each user has a role of student or teacher at each of the courses in which he/she is enrolled. In addition, some users may be administrators.
@@ -11,10 +25,10 @@ These are all available roles:
 2. _Visitor_: Student or teacher in other courses but not belonging to the current course
 3. _Student_: Student in current course
 4. _Teacher_: Teacher in current course
-5. _Degree admin_: Degree administrator
-6. _Centre admin_: Centre administrator
-7. _Institution admin_: Institution administrator
-8. _System admin_: System administrator (superuser)
+5. _Degree admin_: Administrator of the current degree
+6. _Centre admin_: Administrator of the current centre
+7. _Institution admin_: Administrator of the current institution
+8. _System admin_: System administrator (also known as superuser)
 
 ## Tabs and options inside tabs
 
