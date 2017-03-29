@@ -145,9 +145,9 @@ Información y gestión de grupos y usuarios:
 
 Red social, foros, chat:
 
-* [timeline](SOCIAL.Timeline) (timeline de la red social)
-* [perfiles públicos](SOCIAL.Profiles) de usuarios
-* [foros de discusión](SOCIAL.Forums)
+* [timeline](SOCIAL.Timeline.es) (timeline de la red social)
+* [perfiles públicos](SOCIAL.Profiles.es) de usuarios
+* [foros de discusión](SOCIAL.Forums.es)
 * chat
 
 ## MENSAJES
