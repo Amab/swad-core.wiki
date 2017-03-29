@@ -2,8 +2,9 @@
 
 ## Hierarchical organization
 
-SWAD can accommodate in a single platform one or multiple educational organizations. It uses the following hierarchical structure:
+SWAD can accommodate in a single platform one, several or even thousands of educational institutions. To do this, it uses the following hierarchical structure:
 
+* Sistema
 * Countries
 * Institutions (universities, academies, organizations, companies,...)
 * Centres (faculties, schools, buildings,...)
