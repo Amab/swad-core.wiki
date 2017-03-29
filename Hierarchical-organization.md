@@ -1,4 +1,4 @@
-# Hierarchical organization
+# Hierarchical organization (this section has been moved to [User guide](User-guide))
 
 SWAD can accommodate in a single platform one or multiple educational organizations. It uses the following hierarchical structure:
 
