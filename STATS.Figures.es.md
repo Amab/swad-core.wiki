@@ -31,7 +31,7 @@ Se muestra un formulario con dos menús desplegables:
     * [Webs / redes sociales](#webs--redes-sociales)
     * [Idioma](#idioma)
     * [Iconos](#iconos)
-    * [Menu](#men%C3%BA)
+    * [Menú](#men%C3%BA)
     * [Calendario](#calendario)
     * [Tema](#tema)
     * [Columnas](#columnas)
