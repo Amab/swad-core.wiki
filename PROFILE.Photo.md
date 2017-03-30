@@ -18,7 +18,7 @@ A form will appear to upload or delete your photo.
 
 To change the privacy of your photo, go to one of these options:
 * [PROFILE > Record > _Upload/Change photo_ > Privacy](PROFILE.Record)
-* [PROFILE > Preferences > Privacy](PROFILE.Preferences)
+* [PROFILE > Preferences > Privacy](PROFILE.Preferences#privacy)
 
 You can select one of the following privacy options:
 * _User_: Visible by you and your teachers / your students
