@@ -40,10 +40,10 @@ In **PROFILE > Preferences** you can change your preferences on the following fe
 
 ## Theme
 
-* White (default)
-* Grey
-* Blue
-* Yellow
+* _White_ (default)
+* _Grey_
+* _Blue_
+* _Yellow_
 
 ## Columns
 
@@ -54,60 +54,60 @@ In **PROFILE > Preferences** you can change your preferences on the following fe
 
 ## Privacy
 
-* Photo:
+* [Photo](PROFILE.Photo):
     * User: Visible by me and my teachers / my students
     * Course: Visible by users with whom I share courses
     * System: Visible by any logged user (default)
     * World: Visible by everyone
-* Public profile:	
+* [Public profile](SOCIAL.Profiles.es#view-public-profile):	
     * User: Visible by me and my teachers / my students
     * Course: Visible by users with whom I share courses
     * System: Visible by any logged user (default)
     * World: Visible by everyone
-* Public activity:	
+* [Timeline](SOCIAL.Timeline):	
     * System: Visible by any logged user (the only option available)
 
 ## Notifications
 
-* Create internal notifications on: (default on)
-    * New document files
-    * New teachers' files
-    * New shared files
-    * New assignments
-    * New announcements of exam
-    * New files with marks
-    * New enrolments as a student
-    * New enrolments as a teacher
-    * New enrolment requests
-    * New comments to my social posts
-    * New favourite to my social posts
-    * New sharings of my social posts
-    * New mentions
-    * New followers
-    * New posts in course forums
-    * New replies to my posts in forums
-    * New notices
-    * New messages
-    * New surveys
+* Create [internal notifications](MESSAGES.Notifications) on: (default on)
+    * New [document files](FILES.Documents)
+    * New [teachers' private files](FILES.Private)
+    * New [shared files](FILES.Shared)
+    * New [assignments](ASSESSMENT.Assignments)
+    * New [announcements of exam](ASSESSMENT.Announcements)
+    * New [files with marks](FILES.Marks)
+    * New [enrolments](USERS.Enrolment) as a student
+    * New [enrolments](USERS.Enrolment) as a teacher
+    * New [enrolment requests](USERS.Requests)
+    * New comments to my social posts or comments in [timeline](SOCIAL.Timeline)
+    * New favourite to my social posts or comments in [timeline](SOCIAL.Timeline)
+    * New sharings of my social posts in [timeline](SOCIAL.Timeline)
+    * New mentions in [timeline](SOCIAL.Timeline)
+    * New [followers](SOCIAL.Follow)
+    * New posts in course [forums](SOCIAL.Forums)
+    * New replies to my posts in [forums](SOCIAL.Forums)
+    * New [notices](MESSAGES.Notices)
+    * New [messages](MESSAGES.Received)
+    * New [surveys](STATS.Surveys)
 * Notify by e-mail on: (default off)
-    * New document files
-    * New teachers' files
-    * New shared files
-    * New assignments
-    * New announcements of exam
-    * New files with marks
-    * New enrolments as a student
-    * New enrolments as a teacher
-    * New enrolment requests
-    * New comments to my social posts
-    * New favourite to my social posts
-    * New sharings of my social posts
-    * New mentions
-    * New followers
-    * New posts in course forums
-    * New replies to my posts in forums
-    * New notices
-    * New messages
-    * New surveys
+    * New [document files](FILES.Documents)
+    * New [teachers' private files](FILES.Private)
+    * New [shared files](FILES.Shared)
+    * New [assignments](ASSESSMENT.Assignments)
+    * New [announcements of exam](ASSESSMENT.Announcements)
+    * New [files with marks](FILES.Marks)
+    * New [enrolments](USERS.Enrolment) as a student
+    * New [enrolments](USERS.Enrolment) as a teacher
+    * New [enrolment requests](USERS.Requests)
+    * New comments to my social posts or comments in [timeline](SOCIAL.Timeline)
+    * New favourite to my social posts or comments in [timeline](SOCIAL.Timeline)
+    * New sharings of my social posts in [timeline](SOCIAL.Timeline)
+    * New mentions in [timeline](SOCIAL.Timeline)
+    * New [followers](SOCIAL.Follow)
+    * New posts in course [forums](SOCIAL.Forums)
+    * New replies to my posts in [forums](SOCIAL.Forums)
+    * New [notices](MESSAGES.Notices)
+    * New [messages](MESSAGES.Received)
+    * New [surveys](STATS.Surveys)
 
 You can only receive email notifications if your email address is confirmed ([PROFILE > Account](PROFILE.Account)) and ends in one of the allowed domains ([MESSAGES > Notifications > Domains](MESSAGES.Domains)).
