@@ -1,4 +1,6 @@
-## How to upload or change your photo
+# Photo
+
+## How to upload, change or delete your photo
 
 To change your photo, go to [PROFILE > Record](PROFILE.Record), and then click on _Upload photo_ if you do not have a photo in SWAD or _Change photo_ if you already have one.
 
@@ -15,7 +17,7 @@ A form will appear to upload or delete your photo.
 ## Privacy of your photo
 
 To change the privacy of your photo, go to one of these options:
-* [PROFILE > Record > _Upload photo_ / _Change photo_ > Privacy](PROFILE.Record)
+* [PROFILE > Record > _Upload/Change photo_ > Privacy](PROFILE.Record)
 * [PROFILE > Preferences > Privacy](PROFILE.Preferences)
 
 You can select one of the following privacy options:
