@@ -1,6 +1,6 @@
 # Messages received
 
-The **MESSAGES > Received** option lists the received messages (all or those that pass the filter) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
+The **MESSAGES > Received** option lists the received messages (all or those that pass un [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
 
 The following information is displayed in the header of each message:
 * Icon indicating the **status** of the message for you:
