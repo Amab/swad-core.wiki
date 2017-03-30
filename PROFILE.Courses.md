@@ -21,4 +21,4 @@ The **PROFILE > Courses** option is one of the ways to move to your degrees and 
                 * `<degree 4>`
                     * `<course 6>`
 
-You can click on any of the items in that hierarchy to go to the corresponding section within the platform..
+You can click on any of the items in that hierarchy to go to the corresponding section within the platform.
