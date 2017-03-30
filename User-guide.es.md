@@ -190,7 +190,7 @@ Comunicación entre usuarios:
 * [anuncios globales](MESSAGES.Announcements)
 * [avisos](MESSAGES.Notices) de la asignatura
 * mensajería web interna entre usuarios de la plataforma
-    * [redactar mensaje](MESSAGES.Write)
+    * [redactar mensaje](MESSAGES.Write.es)
     * [mensajes recibidos](MESSAGES.Received)
     * [mensajes enviados](MESSAGES.Sent)
 * [correo electrónico](MESSAGES.Email) a estudiantes
@@ -218,14 +218,14 @@ Información personal del usuario identificado:
 
 * [creación de cuenta](PROFILE.SignUp.es)
 * [acceso](PROFILE.LogIn.es)
-* [cambio de rol y cierre de sesión](PROFILE.Session)
-* [listado de asignaturas](PROFILE.Courses) del usuario
-* [horario](PROFILE.Timetable)
+* [cambio de rol y cierre de sesión](PROFILE.Session.es)
+* [listado de asignaturas](PROFILE.Courses.es) del usuario
+* [horario](PROFILE.Timetable.es)
 * [agenda](PROFILE.Agenda.es)
 * datos de la [cuenta](PROFILE.Account.es) (apodo, correo, ID, [contraseña](PROFILE.Password.es))
-* [ficha](PROFILE.Record) con datos personales
-* [institución, centro y departamento](PROFILE.Institution)
-* [webs y redes sociales](PROFILE.Webs)
-* [foto](PROFILE.Photo)
-* [preferencias](PROFILE.Preferences) personales
-* [maletín](PROFILE.Briefcase) (disco virtual personal)
+* [ficha](PROFILE.Record.es) con datos personales
+* [institución, centro y departamento](PROFILE.Institution.es)
+* [webs y redes sociales](PROFILE.Webs.es)
+* [foto](PROFILE.Photo.es)
+* [preferencias](PROFILE.Preferences.es) personales
+* [maletín](PROFILE.Briefcase.es) (disco virtual personal)
