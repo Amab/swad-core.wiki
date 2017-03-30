@@ -12,4 +12,19 @@ Si usted ya tiene una [cuenta](PROFILE.SignUp.es) en la plataforma y ha [iniciad
 Si la asignatura ya tenía profesores, a cada uno de los [profesores](USERS.Teachers) le llegará una [notificación](MESSAGES.Notifications) de solicitud de inscripción.
 Si la asignatura no tenía profesores, la [notificación](MESSAGES.Notifications) de solicitud de inscripción les llegará a los [administradores](USERS.Administrators).
 
-Los profesores o administradores revisarán su solicitud y la aceptarán o denegarán usando la opción [USUARIOS > Solicitudes](USERS.Requests). Si después de unas pocas horas (o tal vez días) usted no recibe ninguna [notificación](MESSAGES.Notifications) de que ha sido inscrito, intente contactar con sus [profesores](USERS.Teachers) o [administradores](USERS.Administrators).
+## Confirmar inscripción
+
+Los profesores o administradores revisarán su solicitud y la aceptarán o denegarán usando la opción [USUARIOS > Solicitudes](USERS.Requests.es).
+
+Cuando un profesor o administrador acepte su inscripción, usted recibirá una [notification](MESSAGES.Notifications) de aceptación que le llevará a **USUARIOS > Estudiantes > Inscripción** o a **USUARIOS > Profesores > Inscripción**, dependiendo del rol solicitado. Allí se le formulará la siguiente pregunta:
+
+> Un profesor/a o un administrador/a le ha inscrito como estudiante en la asignatura `X`. ¿Confirma la inscripción o prefiere ser eliminado/a de la asignatura?
+
+seguida de dos botones para confirmar o rechazar su inscripción:
+
+* Confirmar mi inscripción
+* Eliminarme de esta asignatura
+
+Pulse en el botón adecuado para aceptar o rechazar su inscripción.
+
+Si después de unas pocas horas (o tal vez días) usted no recibe ninguna [notificación](MESSAGES.Notifications) de que ha sido inscrito, intente contactar con sus [profesores](USERS.Teachers.es) o [administradores](USERS.Administrators.es).
