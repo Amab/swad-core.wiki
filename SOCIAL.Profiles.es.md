@@ -1,6 +1,6 @@
 # Ver perfil público
 
-En **SOCIAL > Perfiles > Perfil de otro usuario** puede introducir el @apodo odel usuario cuyo perfil público desea ver. También puede llegar a esta opción pulsando en la fotografía de cualquier usuario.
+En **SOCIAL > Perfiles > Perfil de otro usuario** puede introducir el @apodo del usuario cuyo perfil público desea ver. También puede llegar a esta opción pulsando en la fotografía de cualquier usuario.
 
 El perfil público de un usuario consiste en:
 * Un resumen de su **ficha de usuario**, incluyendo si fotografía
@@ -8,11 +8,22 @@ El perfil público de un usuario consiste en:
 * El número de usuarios seguidos por ese usuario (**Seguidos**) y el número de usuario que le siguen (**Seguidores**). Pulsando en _Seguidos_ o _Seguidores_ puede ver los usuarios respectivos
 * **Timeline** del usuario
 
-El perfil de un usuario se mostrará o no dependiendo del nivel de privacidad elegido en por ese usuario en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences#privacy).
+El perfil de un usuario se mostrará o no dependiendo del nivel de privacidad elegido por ese usuario en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences#privacy). Hay cuatro opciones de privacidad:
+
+* **Usuario**: visible por el usuario y sus profesores / sus estudiantes
+* **Asignatura**: visible por todos los usuarios con los que comparte asignaturas
+* **Plataforma**: visible por cualquier usuario identificado
+* **Mundo**: visible por todo el mundo
+
+# Seguir usuarios
+
+Para **seguir** a un usuario particular tiene que acceder a su perfil público pulsando en la foto del usuario o escribiendo su @apodo en [SOCIAL > Perfiles](SOCIAL.Profiles.es), siempre que el usuario haya dado permiso para ver su perfil, de acuerdo con su nivel de privacidad elegido en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences.es#privacidad).
+
+Si un usuario quiere que cualquier otro usuario de la plataforma pueda seguirle, debería establecer como nivel de privacidad unas de las dos últimas opciones: _plataforma_ o _mundo_.
 
 # A quién seguir
 
-La plataforma le sugerirá 9 usuarios aleatorios a los que seguir, escogidos entre:
+En **SOCIAL > Perfiles > A quién seguir** la plataforma le sugerirá 9 usuarios aleatorios a los que seguir, escogidos entre:
 * **Usuarios probablemente conocidos** (9*2/3 = 6 usuarios):
     * Usuarios seguidos por los usuarios a los que usted sigue, que aún no sean seguidos por usted, y cuyo nivel de privacidad sea uno de los siguientes:
         * Plataforma (cualquier usuario identificado)
