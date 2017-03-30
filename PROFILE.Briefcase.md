@@ -1,16 +1,16 @@
 # Briefcase
 
-Each student or teacher has a temporary private storage or virtual personal drive in PROFILE > Briefcase. The briefcase is not writable by guests.
+Each student or teacher has a temporary private storage or virtual personal drive in **PROFILE > Briefcase**. The briefcase is not writable by guests.
 
-Depending on your role, you could copy-paste to/from:
-* [INSTITUTION > Documents](INSTITUTION.Documents)
-* [INSTITUTION > Shared](INSTITUTION.Shared)
-* [CENTRE > Documents](CENTRE.Documents)
-* [CENTRE > Shared](CENTRE.Shared)
-* [DEGREE > Documents](DEGREE.Documents)
-* [DEGREE > Shared](DEGREE.Shared)
-* [COURSE > Documents](COURSE.Documents)
-* [COURSE > Private](COURSE.Private)
-* [COURSE > Shared](COURSE.Shared)
-* [ASSESSMENT > Works](ASSESSMENT.Works)
-* [ASSESSMENT > Marks](ASSESSMENT.Marks)
+Depending on your [role](User-guide.es#roles), you could copy-paste to/from:
+* [FILES > Documents](FILES.Documents) (institution)
+* [FILES > Shared](FILES.Shared) (institution)
+* [FILES > Documents](FILES.Documents) (centre)
+* [FILES > Shared](FILES.Shared) (centre)
+* [FILES > Documents](FILES.Documents) (degree)
+* [FILES > Shared](FILES.Shared) (degree)
+* [FILES > Documents](FILES.Documents) (course)
+* [FILES > Private](FILES.Private) (course)
+* [FILES > Shared](FILES.Shared) (course)
+* [FILES > Works](FILES.Works) (course)
+* [FILES > Marks](FILES.Marks) (course)
