@@ -12,7 +12,7 @@ If you already have an [account](PROFILE.SignUp) in the platform and you are [lo
 If the course already had teachers, a [notification](MESSAGES.Notifications) of enrolment request will arrive to each of the [teachers](USERS.Teachers).
 If the course did not have teachers, a [notification](MESSAGES.Notifications) of enrolment request will arrive to [administrators](USERS.Administrators).
 
-## Confirm enrollment
+## Confirm enrolment
 
 Teachers or administrators will review your request and accept or deny it in [USERS > Requests](USERS.Requests).
 
