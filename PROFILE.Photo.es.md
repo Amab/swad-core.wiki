@@ -18,7 +18,7 @@ Aparecerá un formulario para subir o eliminar su foto.
 
 Para cambiar la privacidad de su foto, vaya a una de estas opciones:
 * [PERFIL > Ficha > _Subir/Cambiar foto_ > Privacidad](PROFILE.Record.es)
-* [PERFIL > Preferencias > Privacidad](PERFIL.Preferences#privacidad)
+* [PERFIL > Preferencias > Privacidad](PROFILE.Preferences.es#privacidad)
 
 Puede seleccionar una de las siguientes opciones de privacidad:
 * _Usuario_: Visible por usted y sus profesores / sus estudiantes
