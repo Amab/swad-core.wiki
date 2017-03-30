@@ -16,7 +16,7 @@ If the course did not have teachers, a [notification](MESSAGES.Notifications) of
 
 Teachers or administrators will review your request and accept or deny it in [USERS > Requests](USERS.Requests).
 
-When a teacher or administrator accepts your registration, you will receive an acceptance [notification](MESSAGES.Notifications) that will take you to **USERS > Students > Enrolment** or to **USERS > Teachers > enrolment**, depending on the rol requested. There you will be asked the following question:
+When a teacher or administrator accepts your registration, you will receive an acceptance [notification](MESSAGES.Notifications) that will take you to **USERS > Students > Enrolment** or to **USERS > Teachers > enrolment**, depending on the role requested. There you will be asked the following question:
 
 > A teacher or an administrator has enroled you as a student/teacher into the course `X`. Do you want to confirm the enrollment or do you prefer to be removed from the course?
 
