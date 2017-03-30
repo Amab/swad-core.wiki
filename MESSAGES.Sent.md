@@ -1,6 +1,6 @@
 # Messages sent
 
-The **MESSAGES > Sent** option lists the sent messages (all or those that pass the filter) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
+The **MESSAGES > Sent** option lists the sent messages (all or those that pass a [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
 
 The following information is displayed in the header of each message:
 * Icon indicating the **status** of the message for you:
@@ -34,8 +34,8 @@ It is possible to filter the list of sent messages by filling in one or more of 
 
 * Messages sent from:
     * any course
-    * Course 1
-    * Course 2
+    * `Course 1`
+    * `Course 2`
     * ...
 * To: `<recipient name>`
 * Message: `<part of message content>`
