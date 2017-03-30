@@ -1,0 +1,113 @@
+# Preferencias
+
+En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes elementos:
+
+* [Idioma](#idioma)
+* [Iconos](#iconos)
+* [Menú](#men%C3%BA)
+* [Calendario](#calendario)
+* [Tema](#tema) (colores)
+* [Columnas](#columnas)
+* [Privacidad](#privacidad)
+* [Notificaciones](#notificaciones)
+
+## Idioma
+
+* Català
+* Deutsch
+* English
+* Español
+* Français
+* Avañe'ẽ
+* Italiano
+* Polski
+* Português
+
+## Iconos
+
+* [Awesome](http://fontawesome.io/icons/) (opción por omisión)
+* [Nuvola](http://www.icon-king.com/projects/nuvola/)
+
+## Menú
+
+* Horizontal (opción por omisión)
+* Vertical
+
+## Calendario
+
+* Primer día de la semana: lunes (opción por omisión)
+* Primer día de la semana: domingo
+
+## Tema
+
+* _White_ (opción por omisión)
+* _Grey_
+* _Blue_
+* _Yellow_
+
+## Columnas
+
+* Mostrar sólo el área central
+* Mostrar la columna derecha
+* Mostrar la columna izquierda
+* Mostrar tanto al columna izquierda como la derecha (opción por omisión)
+
+## Privacidad
+
+* [Foto](PROFILE.Photo.es):
+    * Usuario: Visible por usted y sus profesores / sus estudiantes
+    * Asignatura: Visible por usuarios con los que comparte asignaturas
+    * Plataforma: Visible por cualquier usuario identificado (opción por omisión)
+    * Mundo: Visible por todo el mundo
+* [Perfil público](SOCIAL.Profiles.es#ver-perfil-p%C3%BAblico):	
+    * Usuario: Visible por usted y sus profesores / sus estudiantes
+    * Asignatura: Visible por usuarios con los que comparte asignaturas
+    * Plataforma: Visible por cualquier usuario identificado (opción por omisión)
+    * Mundo: Visible por todo el mundo
+* [Timeline](SOCIAL.Timeline.es):	
+    * Plataforma: Visible por cualquier usuario identificado (única opción disponible)
+
+## Notificaciones
+
+* Crear [notificaciones internas](MESSAGES.Notifications) cuando: (activadas por omisión)
+    * Nuevos [documentos](FILES.Documents)
+    * Nuevos [archivos privados para profesores](FILES.Private)
+    * Nuevos [archivos compartidos](FILES.Shared)
+    * Nuevas [actividades](ASSESSMENT.Assignments)
+    * Nuevas [convocatorias de exámenes](ASSESSMENT.Announcements)
+    * Nuevos [archivos de calificaciones](FILES.Marks)
+    * Nuevas [inscripciones](USERS.Enrolment.es) como estudiante
+    * Nuevas [inscripciones](USERS.Enrolment.es) como profesor/a
+    * Nuevas [solicitudes de inscripción](USERS.Requests.es)
+    * Nuevos comentarios a sus mensajes (posts) o comentarios sociales en el [timeline](SOCIAL.Timeline.es)
+    * Nuevos favoritos a sus mensajes (posts) o comentarios sociales en el [timeline](SOCIAL.Timeline.es)
+    * Nuevas comparticiones de sus mensajes (posts) sociales en el [timeline](SOCIAL.Timeline.es)
+    * Nuevas menciones en el [timeline](SOCIAL.Timeline.es)
+    * Nuevos [seguidores](SOCIAL.Follow.es)
+    * Nuevos mensajes (posts) en [foros](SOCIAL.Forums.es) de asignaturas
+    * Nuevas respuestas a sus mensajes (posts) en [foros](SOCIAL.Forums.es)
+    * Nuevos [avisos](MESSAGES.Notices)
+    * Nuevos [mensajes](MESSAGES.Received)
+    * Nuevas [encuestas](STATS.Surveys.es)
+* Notificar por correo electrónico cuando: (desactivadas por omisión)
+    * Nuevos [documentos](FILES.Documents)
+    * Nuevos [archivos privados para profesores](FILES.Private)
+    * Nuevos [archivos compartidos](FILES.Shared)
+    * Nuevas [actividades](ASSESSMENT.Assignments)
+    * Nuevas [convocatorias de exámenes](ASSESSMENT.Announcements)
+    * Nuevos [archivos de calificaciones](FILES.Marks)
+    * Nuevas [inscripciones](USERS.Enrolment.es) como estudiante
+    * Nuevas [inscripciones](USERS.Enrolment.es) como profesor/a
+    * Nuevas [solicitudes de inscripción](USERS.Requests.es)
+    * Nuevos comentarios a sus mensajes (posts) o comentarios sociales en el [timeline](SOCIAL.Timeline.es)
+    * Nuevos favoritos a sus mensajes (posts) o comentarios sociales en el [timeline](SOCIAL.Timeline.es)
+    * Nuevas comparticiones de sus mensajes (posts) sociales en el [timeline](SOCIAL.Timeline.es)
+    * Nuevas menciones en el [timeline](SOCIAL.Timeline.es)
+    * Nuevos [seguidores](SOCIAL.Follow.es)
+    * Nuevos mensajes (posts) en [foros](SOCIAL.Forums.es) de asignaturas
+    * Nuevas respuestas a sus mensajes (posts) en [foros](SOCIAL.Forums.es)
+    * Nuevos [avisos](MESSAGES.Notices)
+    * Nuevos [mensajes](MESSAGES.Received)
+    * Nuevas [encuestas](STATS.Surveys.es)
+
+Sólo podrá recibir notificaciones por correo electrónico si su dirección de correo electrónico está confirmada ([PERFIL > Cuenta](PROFILE.Account.es)) y termina en uno de los dominios permitidos ([MENSAJES > Notificaciones > Dominios](MESSAGES.Domains)).
