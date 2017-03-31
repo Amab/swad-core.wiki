@@ -191,8 +191,8 @@ Comunicación entre usuarios:
 * [avisos](MESSAGES.Notices) de la asignatura
 * mensajería web interna entre usuarios de la plataforma
     * [redactar mensaje](MESSAGES.Write.es)
-    * [mensajes recibidos](MESSAGES.Received)
-    * [mensajes enviados](MESSAGES.Sent)
+    * [mensajes recibidos](MESSAGES.Received.es)
+    * [mensajes enviados](MESSAGES.Sent.es)
 * [correo electrónico](MESSAGES.Email) a estudiantes
 
 ## ESTADÍSTICAS
