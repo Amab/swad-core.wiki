@@ -9,10 +9,11 @@ For each of the notifications the following information is displayed:
 * **Date**. Date and time of the event.
 * **Email**. Status of sending an email with notification.
 
-Above the list of notifications there are three links:
+Before the list of notifications you can see some of the following four links:
 * **Show all** checkbox. By default the notifications list only shows those unread notifications. Checking the _Show all_ checkbox causes all notifications, including those already read, to be displayed.
-* **Mark all as read** link. By clicking on this link, all notifications will be marked as read.
+* **Mark all as read** link (shown only if there is an unread notification). By clicking on this link, all notifications will be marked as read.
 * **Preferences** link. Click on this link to go to [PROFILE > Preferences](PROFILE.Preferences#notifications) and view or modify your preferences on notifications.
+* **Domains** link. Click on this link to view (and edit if you are a system administrator) the [list of email domains allowed to receive email notifications](MESSAGES.Domains).
 
 ## Events
 
