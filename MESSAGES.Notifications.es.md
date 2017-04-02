@@ -22,16 +22,16 @@ Estos son los eventos que pueden causar notificaciones:
 * Pestaña [EVALUACIÓN](User-guide.es#evaluaci%C3%93n)
     * Nueva [actividad](ASSESSMENT.Assignments.es)
     * Nueva [convocatoria de examen](ASSESSMENT.Announcements.es)
-* Pestaña [ARCHIVOS](User-guide#archivos)
+* Pestaña [ARCHIVOS](User-guide.es#archivos)
     * Nuevo [documento](COURSE.Documents.es)
     * Nuevo [archivo para profesores](COURSE.Private.es)
     * Nuevo [archivo compartido](COURSE.Shared.es)
     * Nuevo [archivo de calificaciones](ASSESSMENT.Marks.es)
-* Pestaña [USUARIOS](User-guide#usuarios)
+* Pestaña [USUARIOS](User-guide.es#usuarios)
     * Nueva [inscripción](USERS.SignUp.es) como estudiante
     * Nueva [inscripción](USERS.SignUp.es) como profesor
     * Nueva [solicitud de inscripción](USERS.Requests.es)
-* Pestaña [SOCIAL](User-guide#social)
+* Pestaña [SOCIAL](User-guide.es#social)
     * Nuevo [comentario](SOCIAL.Timeline.es) a un mensaje social
     * Nuevo [favorito](SOCIAL.Timeline.es) a un mensaje social
     * Nueva [compartición](SOCIAL.Timeline.es) de un mensaje social
@@ -39,7 +39,7 @@ Estos son los eventos que pueden causar notificaciones:
     * Nuevo [seguidor](SOCIAL.Profiles.es#seguir-usuarios)
     * Nuevo [mensaje (post) en un foro](SOCIAL.Forums.es)
     * Nueva [respuesta en un foro](SOCIAL.Forums.es)
-* Pestaña [MENSAJES](User-guide#mensajes)
+* Pestaña [MENSAJES](User-guide.es#mensajes)
     * Nuevo [aviso](MESSAGES.Notices.es)
     * Nuevo [mensaje](MESSAGES.Received.es)
 * Pestaña [ESTADÍSTICAS](User-guide.es#estad%C3%8Dsticas)
