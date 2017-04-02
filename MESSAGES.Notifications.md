@@ -19,38 +19,37 @@ Before the list of notifications you can see some of the following four links:
 
 Here are the events that can cause notifications:
 
-* [COURSE](User guide#course) tab
+* [ASSESSMENT](User-guide#assessment) tab
+    * New [assignment](ASSESSMENT.Assignments)
+    * New [announcement of exam](ASSESSMENT.Announcements)
+* [FILES](User-guide#files) tab
     * New [document file](COURSE.Documents)
     * New [teachers' file](COURSE.Private)
     * New [shared file](COURSE.Shared)
-* [ASSESSMENT](User guide#assessment) tab
-    * New [assignment](ASSESSMENT.Assignments)
-    * New [announcement of exam](ASSESSMENT.Announcements)
     * New [file with marks](ASSESSMENT.Marks)
-* [USERS](User guide#users) tab
+* [USERS](User-guide#users) tab
     * New [enrolment](USERS.Sign up) as a student
     * New [enrolment](USERS.Sign up) as a teacher
     * New [enrolment request](USERS.Requests)
-* [SOCIAL](User guide#social) tab
-    * New [comment](SOCIAL.Activity) to social post
-    * New [favourite](SOCIAL.Activity) to social post
-    * New [sharing](SOCIAL.Activity) of social post
-    * New [mention](SOCIAL.Activity)
-    * New [follower](SOCIAL.Profiles#who-to-follow)
+* [SOCIAL](User-guide#social) tab
+    * New [comment](SOCIAL.Timeline) to social post
+    * New [favourite](SOCIAL.Timeline) to social post
+    * New [sharing](SOCIAL.Timeline) of social post
+    * New [mention](SOCIAL.Timeline)
+    * New [follower](SOCIAL.Profiles#follow-users)
     * New [post in a forum](SOCIAL.Forums)
     * New [reply in a forum](SOCIAL.Forums)
-* [MESSAGES](User guide#messages) tab
+* [MESSAGES](User-guide#messages) tab
     * New [notice](MESSAGES.Notices)
     * New [message](MESSAGES.Received)
-* [STATS](User guide#stats) tab
+* [STATS](User-guide#stats) tab
     * New [survey](STATS.Surveys)
 
 ## Email status
 
-These are the possible states of the email:
+Here are the possible states related to sending an email with a notification:
 
 * **No email**. No email is sent because in your [preferences](PROFILE.Preferences#notifications) you do not want any emails sent for this type of event.
 * **Pending**. Email pending to be sent.
 * **Cancelled**. Email cancelled because you have seen this list of notifications, and therefore the email is no longer necessary.
 * **Sent**. Email with notification has been sent.
-
