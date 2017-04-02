@@ -13,43 +13,43 @@ Antes de la lista de notificaciones pueden verse algunos de los siguientes cuatr
 * Selector (_checkbox_) **Mostrar todas**. Por omisión la lista de notificaciones sólo muestra las notificaciones no leídas. Marcar el selector _Mostrar todas_ checkbox hace que se muestren todas las notificaciones, incluyendo las que ya ha leído.
 * Enlace **Marcar todas como leídas** (mostrado sólo si hay alguna notificación sin leer). Al pulsar en este enlace, todas las notificaciones se marcarán como leídas.
 * Enlace **Preferencias**. Pulse en este enlace para ir a [PERFIL > Preferencias](PROFILE.Preferences.es#notificaciones) y ver o modificar sus preferencias sobre notificaciones.
-* Enlace **Dominios**. Pulse en este enlace para ver (y editar si es administrador del sistema) la [lista de dominios de correo electrónico permitidos para recibir notificaciones por correo electrónico](MESSAGES.Domains).
+* Enlace **Dominios**. Pulse en este enlace para ver (y editar si es administrador del sistema) la [lista de dominios de correo electrónico permitidos para recibir notificaciones por correo electrónico](MESSAGES.Domains.es).
 
-## Events
+## Eventos
 
-Here are the events that can cause notifications:
+Estos son los eventos que pueden causar notificaciones:
 
-* [COURSE](User guide#course) tab
-    * New [document file](COURSE.Documents)
-    * New [teachers' file](COURSE.Private)
-    * New [shared file](COURSE.Shared)
-* [ASSESSMENT](User guide#assessment) tab
-    * New [assignment](ASSESSMENT.Assignments)
-    * New [announcement of exam](ASSESSMENT.Announcements)
-    * New [file with marks](ASSESSMENT.Marks)
-* [USERS](User guide#users) tab
-    * New [enrolment](USERS.Sign up) as a student
-    * New [enrolment](USERS.Sign up) as a teacher
-    * New [enrolment request](USERS.Requests)
-* [SOCIAL](User guide#social) tab
-    * New [comment](SOCIAL.Activity) to social post
-    * New [favourite](SOCIAL.Activity) to social post
-    * New [sharing](SOCIAL.Activity) of social post
-    * New [mention](SOCIAL.Activity)
-    * New [follower](SOCIAL.Profiles#who-to-follow)
-    * New [post in a forum](SOCIAL.Forums)
-    * New [reply in a forum](SOCIAL.Forums)
-* [MESSAGES](User guide#messages) tab
-    * New [notice](MESSAGES.Notices)
-    * New [message](MESSAGES.Received)
-* [STATS](User guide#stats) tab
-    * New [survey](STATS.Surveys)
+* Pestaña [EVALUACIÓN](User-guide.es#evaluaci%C3%93n)
+    * Nueva [actividad](ASSESSMENT.Assignments.es)
+    * Nueva [convocatoria de examen](ASSESSMENT.Announcements.es)
+* Pestaña [ARCHIVOS](User-guide#archivos)
+    * Nuevo [documento](COURSE.Documents.es)
+    * Nuevo [archivo para profesores](COURSE.Private.es)
+    * Nuevo [archivo compartido](COURSE.Shared.es)
+    * Nuevo [archivo de calificaciones](ASSESSMENT.Marks.es)
+* Pestaña [USUARIOS](User-guide#usuarios)
+    * Nueva [inscripción](USERS.SignUp.es) como estudiante
+    * Nueva [inscripción](USERS.SignUp.es) como profesor
+    * Nueva [solicitud de inscripción](USERS.Requests.es)
+* Pestaña [SOCIAL](User-guide#social)
+    * Nuevo [comentario](SOCIAL.Timeline.es) a un mensaje social
+    * Nuevo [favorito](SOCIAL.Timeline.es) a un mensaje social
+    * Nueva [compartición](SOCIAL.Timeline.es) de un mensaje social
+    * Nueva [mención](SOCIAL.Timeline.es)
+    * Nuevo [seguidor](SOCIAL.Profiles.es#seguir-usuarios)
+    * Nuevo [mensaje (post) en un foro](SOCIAL.Forums.es)
+    * Nueva [respuesta en un foro](SOCIAL.Forums.es)
+* Pestaña [MENSAJES](User-guide#mensajes)
+    * Nuevo [aviso](MESSAGES.Notices.es)
+    * Nuevo [mensaje](MESSAGES.Received.es)
+* Pestaña [ESTADÍSTICAS](User-guide.es#estad%C3%8Dsticas)
+    * Nueva [encuesta](STATS.Surveys.es)
 
-## Email status
+## Estado del correo electrónico
 
-These are the possible states of the email:
+Estos son los posibles estados relacionados con el envío de una notificación por correo electrónico:
 
-* **No email**. No email is sent because in your [preferences](PROFILE.Preferences#notifications) you do not want any emails sent for this type of event.
-* **Pending**. Email pending to be sent.
-* **Cancelled**. Email cancelled because you have seen this list of notifications, and therefore the email is no longer necessary.
-* **Sent**. Email with notification has been sent.
+* **No debe enviarse nada**. No se envía ningún correo porque en sus [preferencias](PROFILE.Preferences.es#notificaciones) usted especificó que no quiere ningún correo para ese tipo de evento.
+* **Pendiente**. Correo pendiente de enviar.
+* **Cancelado**. Correo cancelado porque usted ha visto la lista de notificaciones, y por tanto el correo ya no es necesario.
+* **Enviado**. Se ha enviado un correo con la notificación.
