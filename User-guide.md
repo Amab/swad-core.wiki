@@ -4,7 +4,7 @@
 
 SWAD can accommodate in a single platform one, several or even thousands of educational institutions. To do this, it uses the following hierarchical structure:
 
-* Sistema
+* System
 * Countries
 * Institutions (universities, academies, organizations, companies,...)
 * Centres (faculties, schools, buildings,...)
