@@ -1,6 +1,6 @@
 # Information about institution
 
-The INSTITUTION > Information option displays a table with basic information about the selected institution, automatically generated, with the following items:
+The **INSTITUTION > Information** option displays a table with basic information about the selected institution, automatically generated, with the following items:
 
 * **Logo**. Logo of the institution. Editable by institution administrators and system administrators:
     * Mandatory file format: _png_.
