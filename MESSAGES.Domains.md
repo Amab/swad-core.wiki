@@ -3,7 +3,7 @@
 The **MESSAGES > Notifications > Domains** option lists the email domains allowed to send [notifications](MESSAGES.Notifications) by email. The option displays a list with three columns:
 * **Email domain**
 * **Information** about the domain
-* Number of **users** whose email addresses belong to that domain
+* **Number of users** whose email addresses belong to that domain
 
 The list can be sorted by any of the three columns by clicking on the column heading. By default it is sorted by the third column (number of users).
 
