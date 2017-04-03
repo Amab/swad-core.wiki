@@ -3,7 +3,7 @@
 La opción **MENSAJES > Notificaciones > Dominios** lista los dominios de correo a los que está permitido enviar [notificaciones](MESSAGES.Notifications.es) por correo electrónico. Esta opción muestra una lista con tres columnas:
 * **Dominio de correo**
 * **Información** sobre el dominio
-* Número de **usuarios** cuyas direcciones de correo pertenecen a ese dominio
+* **Número de usuarios** cuyas direcciones de correo pertenecen a ese dominio
 
 La lista puede ordenarse por cualquiera de las tres columnas pulsando en el encabezado de la columna. Por omisión se ordenada por la tercera columna (número de usuarios).
 
