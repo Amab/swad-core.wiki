@@ -1,10 +1,10 @@
 # Holidays
 
-The **INSTITUTION > Calendar > Holidays** option lists the holidays of the selected [institution](INSTITUTION.Information). A holiday may be:
-* **Holiday**: A single day. Written in red on the [calendar](ASSESSMENT.Calendar).
-* **Non school period**: A vacation period of one or more days. Written in purple on the [calendar](ASSESSMENT.Calendar).
+The **Holidays** icon at the upper left corner of the institution calendar ([**INSTITUTION > Calendar**](INSTITUTION.Calendar)) allows you to view the holidays of the selected [institution](INSTITUTION.Information). A holiday may be:
+* **Holiday**: A single day. Written in red on the [calendar](Calendar).
+* **Non school period**: A vacation period of one or more days. Written in purple on the [calendar](Calendar).
 
-You can sort the list of holidays alphabetically by the name of the place or by ascending start date (default option). To change the sorting criteria, click on the header of one of the two columns.
+You can sort the list of holidays by the name of the place or by start date (default option). To change the sorting criteria, click on the header of one of the two columns.
 
 ## Edit
 
@@ -13,7 +13,7 @@ Institution administrators and system administrators can edit the holidays of th
 When you click on _Edit_, two boxes appear:
 * **New holiday**. The first box allows you to **add a new holiday** by filling in the following columns and then clicking on the _Create holiday_ button:
     * **Place**. _All places_ / one of the [places in the institution](INSTITUTION.Places).
-    * **Type**. _Holiday_ (written in red on the [calendar](ASSESSMENT.Calendar)) / _Non school period_ (written in purple on the [calendar](ASSESSMENT.Calendar))
+    * **Type**. _Holiday_ (written in red on the [calendar](Calendar)) / _Non school period_ (written in purple on the [calendar](Calendar))
     * **Start date**. Year, month and day.
     * **End date**. Year, month and day. Same as start date when type is _Holiday_.
     * **Holiday**. Name of the holiday. For example: "New Year's Day", "Christmas"...
