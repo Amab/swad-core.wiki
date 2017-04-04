@@ -23,6 +23,6 @@ SWAD primero muestra un formulario para **crear un nuevo centro**, con los sigui
 * Nombre completo del centro.
 * WWW: URL completo, incluyendo `http://` o `https://`
 
-Cuando un usuario crea un nuevo centro, se le asigna el estado _Nuevo_, que significa "pendiente de revisión", aunque es completamente utilizable. Los administradores del sistema pueden visitar [PLATAFORMA > Jerarquía](SYSTEM.Hierarchy.es) para revisar las instituciones que tienen centros pendientes de revisión.
+Cuando un usuario crea un nuevo centro, se le asigna el estado _Nuevo_, que significa "pendiente de revisión", aunque es completamente utilizable. Los administradores del sistema pueden visitar [PLATAFORMA > Jerarquía > Pendientes](SYSTEM.Hierarchy.es#pendientes) para revisar las instituciones que tienen centros pendientes de revisión.
 
 Debajo del recuadro anterior hay una **lista con todos los centros actuales** en la institución seleccionada. Los administradores de la institución y los administradores del sistema puede editar en ella los campos lugar, nombre y WWW, así como eliminar aquellos centros que no tengan ninguna titulación ni ningún usuario. Un administrador de la institución o un administrador del sistema también puede activar los centros pendientes tras corregir posibles errores. Si el creador del centro no es un administrador de la institución ni administrador del sistema, puede continuar editando el centro mientras se encuentre en el estado _nuevo_.
