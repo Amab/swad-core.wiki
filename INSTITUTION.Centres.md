@@ -1,6 +1,6 @@
 # List of centres
 
-The **INSTITUtion > Centres** displays a list of all centres in the selected institution. A centre is a faculty, school, college, division or building. By default, the list is sorted by the number of users claiming to belong to each centre, from highest to lowest, and may also be sorted by centre name.
+The **INSTITUTION > Centres** displays a list of all centres in the selected institution. A centre is a faculty, school, college, division or building. By default, the list is sorted by the number of users claiming to belong to each centre, from highest to lowest, and may also be sorted by centre name.
 
 Each of the rows of the list contains the following columns:
 
