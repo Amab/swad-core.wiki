@@ -1,12 +1,12 @@
 # Departments
 
-The **INSTITUTION > Departments** option lists the departments of the selected [institution](INSTITUTION.Information) and the number of [teachers](USERS.Teachers) in each department. A department may be an academic division of the institution that comprises a group of teachers (for example a university department).
+The **INSTITUTION > Departments** option lists the departments of the selected [institution](INSTITUTION.Information) and the number of [teachers](USERS.Teachers) in each department. A department may be an academic division of the institution that comprises a group of teachers and devoted to a particular academic discipline (for example a [university department](https://en.wikipedia.org/wiki/Academic_department)).
 
-You can sort the list alphabetically by the name of the department (default option) or numerically descending by the number of teachers. To change the sorting criteria, click on the header of one of the two columns.
+You can sort the list by the name of the department (default option) or by the number of teachers. To change the sorting criteria, click on the header of one of the two columns.
 
 ## Edit
 
-Institution administrators and system administrators can edit departments by clicking on the _Edit_ icon (pencil) in the upper left corner.
+Institution administrators and system administrators can edit departments by clicking on the _Edit_ icon (pencil) in the upper left corner of the _Departments_ box.
 
 When you click on _Edit_, two boxes appear:
 * **New department**. The first box allows you to **add a new department** by filling in the following columns and then clicking on the _Create department_ button:
