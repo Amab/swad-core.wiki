@@ -2,7 +2,7 @@
 
 ## List courses
 
-The **DEGREE > Courses** option displays a list of all courses in the selected degree. A course is a subject or discipline. The list is sorted by year and course name.
+The **DEGREE > Courses** option displays a list of all courses in the selected degree. A course is a subject or discipline. The list is sorted first by year or semester and second by course name.
 
 Each of the rows of the list contains the following columns:
 
@@ -11,7 +11,7 @@ Each of the rows of the list contains the following columns:
 * **Course**: name of the course.
 * **Teachers**: number of teachers of the course.
 * **Students**: number of students enrolled in the course.
-* **Status**: _Pending_ or _Active_.
+* **Status**: _New_ (pending review) or _Active_.
 
 ## Edit courses
 
