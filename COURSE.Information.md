@@ -1,6 +1,6 @@
 # Information about course
 
-The **COURSE > Information** option displays information about the selected course, in two boxes:
+The **COURSE > Information** option displays information about the selected course distributed in two boxes:
 
 1. **[Basic information](#basic-information)** about the course, automatically generated.
 2. **[Textual information](#textual-information)**, editable by teachers.
@@ -10,21 +10,21 @@ The **COURSE > Information** option displays information about the selected cour
 The **first box shows a table with basic information** about the course, automatically generated, with the following items:
 
 * **Degree**.  Editable by centre administrators, institution administrators and system administrators.
-* **Course**. Full name of the course
-* **Short name**. Short name of the course
+* **Course**. Full name of the course.
+* **Short name**. Short name of the course.
 * **Year or semester**. Editable by teachers, degree administrators, centre administrators, institution administrators and system administrators.
 * **Institutional code**. Optional. Editable by teachers, degree administrators, centre administrators, institution administrators and system administrators.
-* **Internal code**. Automatically generated when the course was created.
+* **Internal code**. Numerical code automatically generated when the course was created.
 * **Shortcut**. Direct link to the course inside SWAD. You can copy this link and put it in an external web page to enter directly to the course.
-* **Teachers**.  Current number of teachers registered in the course.
-* **Students**. Current number of teachers registered in the course.
+* **Teachers**. Current number of teachers registered in the course.
+* **Students**. Current number of students registered in the course.
 * **Indicators**. Number of quality indicators (0 to 5) fulfilled by the course, linking to [STATS > Indicators](STATS.Indicators).
 
-The _Print_ icon at the top left of the box shows a printable version of this table, including a QR code associated to the course.
+The _Print_ icon at the top left of the box shows a printable version of this table, including a [QR code](https://en.wikipedia.org/wiki/QR_code) associated to the course.
 
 ## Textual information
 
-The **second box shows a wider textual information**, editable by teachers. Teachers can force students to read this information by checking the _Force students to read this information_ checkbox.
+The **second box shows a wider textual information** about the course, editable by teachers. Teachers can force students to read this information by checking the _Force students to read this information_ checkbox.
 
 ### Edit
 
