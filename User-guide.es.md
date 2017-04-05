@@ -102,8 +102,8 @@ Gestión de centros de la institución seleccionada:
 Gestión de titulaciones del centro seleccionado:
 
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* [información](CENTRE.Information) sobre el centro seleccionado
-* listado y edición de [tipos de titulación](CENTRE.DegreeTypes)
+* [información](CENTRE.Information.es) sobre el centro seleccionado
+* listado y edición de [tipos de titulación](CENTRE.DegreeTypes.es)
 * listado y edición de [titulaciones](CENTRE.Degrees) del centro seleccionado
 * [calendario](Calendar.es) académico
 
