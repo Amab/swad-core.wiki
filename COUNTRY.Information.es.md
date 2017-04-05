@@ -1,0 +1,23 @@
+# Información sobre el país
+
+La opción **PAÍS > Información** muestra una tabla con información básica sobre el país seleccionado, generada automáticamente, con los siguientes elementos:
+
+* **Mapa**. Mapa del país. No editable. Subido directamente al servidor:
+    * Formato de archivo obligatorio: _png_.
+    * Fondo recomendado: transparente.
+    * Resolución obligatoria de la imagen: 500x500 píxeles.
+
+    En futuras versiones debería ser editable por los administradores del sistema.
+* **Atribución del mapa**. Texto con la atribución de la imagen del mapa del país. Editable por administradores del sistema.
+* **País**. Nombre completo del país en el idioma seleccionado.
+* **Acceso directo**. Enlace directo al país dentro de SWAD. Puede copiar este enlace e incluirlo en una página web externa para acceder directamente al país.
+* **Usuarios del país**. Número actual de usuarios que dicen tener esta nacionalidad.
+* **Instituciones**. Número actual de instituciones en el país.
+* **Centros**. Número actual de centres en el país.
+* **Titulaciones**. Número actual de titulaciones en el país.
+* **Asignaturas**. Número actual de asignaturas en el país.
+* **Profesores**. Número actual de profesores inscritos en asignaturas del país.
+* **Estudiantes**. Número actual de estudiantes inscritos en asignaturas del país.
+* **Profesores + Estudiantes**. Número actual de usuarios inscritos en asignaturas del país.
+
+El icono _Imprimir_ de la esquina superior izquierda del recuadro muestra una versión imprimible de esta tabla, incluyendo un [código QR](https://es.wikipedia.org/wiki/C%C3%B3digo_QR) asociado al país.
