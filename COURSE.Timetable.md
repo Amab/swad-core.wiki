@@ -10,4 +10,4 @@ To **print** the class timetable, click the _Print_ icon in the upper left corne
 
 ## Edit
 
-If you are logged in as a teacher, you can edit the timetable by clicking on the _Edit_ icon in the upper left corner of the box shown in **COURSE > Timetable**.
+If you are logged in as a teacher, you can edit the timetable by clicking on the _Edit_ icon (pencil) in the upper left corner of the box shown in **COURSE > Timetable**.
