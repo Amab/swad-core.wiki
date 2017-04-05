@@ -20,7 +20,7 @@ The **CENTRE > Information** option displays a table with basic information abou
 * **Degrees**. Current number of degrees in the centre.
 * **Courses**. Current number of courses in the centre.
 * **Teachers**. Current number of teachers registered in the courses of the centre.
-* **Students**. Current number of teachers registered in the courses of the centre.
+* **Students**. Current number of students registered in the courses of the centre.
 * **Teachers + Students**. Current number of users registered in the courses of the centre.
 
-The _Print_ icon at the top left of the box shows a printable version of this table, including a QR code associated to the centre. The _Logo_ icon at the top left of the box allows uploading a new logo for the centre. The _Photo_ icon at the top left of the box allows uploading a new photo for the centre.
+The _Print_ icon at the top left of the box shows a printable version of this table, including a [QR code](https://en.wikipedia.org/wiki/QR_code) associated to the centre. The _Logo_ icon at the top left of the box allows uploading a new logo for the centre. The _Photo_ icon at the top left of the box allows uploading a new photo for the centre.
