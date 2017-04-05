@@ -4,7 +4,7 @@ You can list the types of degree and the number of degrees for each type by clic
 
 ## Edit
 
-System administrators can edit types of degree by clicking on the _Edit_ icon (pencil) in the upper left corner.
+System administrators can edit types of degree by clicking on the _Edit_ icon (pencil) in the upper left corner of the box in which these types of degree are listed.
 
 When you click on _Edit_ two boxes appear:
 * The first box allows you to **add a new type of degree** by typing its name and clicking on the _Create type of degree_ button.
