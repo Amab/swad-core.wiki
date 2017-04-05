@@ -74,7 +74,7 @@ Configuración global y administración de países:
 * listado y edición de [banners](SYSTEM.Banners.es)
 * listado y edición de [enlaces del sistema](SYSTEM.Links.es)
 * listado y edición de [plugins](http://openswad.org/ws/)
-* [calendario](Calendar) académico
+* [calendario](Calendar.es) académico
 
 ## PAÍS
 
@@ -83,7 +83,7 @@ Gestión de instituciones del país seleccionado:
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](COUNTRY.Information.es) sobre el país seleccionado
 * listado y edición de [instituciones](COUNTRY.Institutions.es) del país seleccionado
-* [calendario](Calendar) académico
+* [calendario](Calendar.es) académico
 
 ## INSTITUCIÓN
 
@@ -95,7 +95,7 @@ Gestión de centros de la institución seleccionada:
 * listado y edición de [departamentos](INSTITUTION.Departments.es) de la institución seleccionada
 * listado y edición de [lugares](INSTITUTION.Places.es) (sedes o campus) de la institución seleccionada
 * listado y edición de [días festivos](INSTITUTION.Holidays.es) in the places de la institución seleccionada
-* [calendario](Calendar) académico
+* [calendario](Calendar.es) académico
 
 ## CENTRO
 
@@ -105,7 +105,7 @@ Gestión de titulaciones del centro seleccionado:
 * [información](CENTRE.Information) sobre el centro seleccionado
 * listado y edición de [tipos de titulación](CENTRE.DegreeTypes)
 * listado y edición de [titulaciones](CENTRE.Degrees) del centro seleccionado
-* [calendario](Calendar) académico
+* [calendario](Calendar.es) académico
 
 ## TITULACIÓN
 
@@ -114,7 +114,7 @@ Gestión de asignaturas de la titulación seleccionada:
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](DEGREE.Information.es) sobre la titulación seleccionada
 * listado y edición de [courses](DEGREE.Courses.es) de la titulación seleccionada
-* [calendario](Calendar) académico
+* [calendario](Calendar.es) académico
 
 ## ASIGNATURA
 
@@ -128,7 +128,7 @@ Información y documentación de la asignatura seleccionada:
 * [FAQ (Frequently Asked Questions)](COURSE.FAQ.es)
 * [enlaces](COURSE.Links.es)
 * [horario de clases](COURSE.Timetable.es)
-* [calendario](Calendar) académico
+* [calendario](Calendar.es) académico
 
 ## EVALUACIÓN
 
