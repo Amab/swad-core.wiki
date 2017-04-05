@@ -1,6 +1,6 @@
 # Calendar
 
-The **SYSTEM > Calendar**, **COUNTRY > Calendar**, **INSTITUTION > Calendar**, **CENTRE > Calendar**, **DEGREE > Calendar** and **COURSE > Calendar** options display a calendar with several months around the current date. The current date is shown in green in the normal version (not in the [printable version](#print)). If you have selected an institution, a centre, a degree or a course, Sundays and the holidays configured in [INSTITUTION > Holidays](INSTITUTION.Holidays) are shown in red.
+The **SYSTEM > Calendar**, **COUNTRY > Calendar**, **INSTITUTION > Calendar**, **CENTRE > Calendar**, **DEGREE > Calendar** and **COURSE > Calendar** options display a calendar with several months around the current date. The current date is shown in green in the normal version (not in the [printable version](#print)). If you have selected an institution, a centre, a degree or a course, Sundays and the holidays configured in [INSTITUTION > Centres > Holidays](INSTITUTION.Holidays) are shown in red.
 
 ## Examinations
 
@@ -8,7 +8,7 @@ If you have selected a course, exam dates are highlighted in orange in the calen
 
 ## Current month
 
-In the left column of the screen (shown or not depending on your preferences on columns selected in [PROFILE > Preferences > Columns](PROFILE.Preferences#columns) and the resolution of the screen), the current month is displayed. The name of the month is a link to _Calendar_.
+In the left column of the screen (shown or not depending on your preferences on columns selected in [PROFILE > Preferences > Columns](PROFILE.Preferences#columns) and the resolution of the screen), the current month is displayed. The name of the month is a link to _calendar_.
 
 ## Print
 
@@ -17,7 +17,7 @@ Clicking on the _Print_ icon in the upper left corner, a calendar view ready to 
 ## Start day of the week
 
 Above the calendar two icons allow you to select the day of the beginning of the week between:
-* Monday (default option)
+* Monday (default option, according to the standard [ISO 8601](https://es.wikipedia.org/wiki/ISO_8601))
 * Sunday
 
-The chosen preference is stored in your profile in the database and will be remembered. At any time you can change it here or in [PROFILE > Preferences > Calendar](PROFILE.Preferences#calendar).
+The chosen preference is stored in your profile in the database and will be remembered for future sessions. At any time you can change it here, in [COURSE > Timetable](COURSE.Timetable), in [PROFILE > Timetable](PROFILE.Timetable) or in [PROFILE > Preferences > Calendar](PROFILE.Preferences#calendar).
