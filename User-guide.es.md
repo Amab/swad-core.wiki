@@ -81,8 +81,8 @@ Configuración global y administración de países:
 Gestión de instituciones del país seleccionado:
 
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* [información](COUNTRY.Information) sobre el país seleccionado
-* listado y edición de [instituciones](COUNTRY.Institutions) del país seleccionado
+* [información](COUNTRY.Information.es) sobre el país seleccionado
+* listado y edición de [instituciones](COUNTRY.Institutions.es) del país seleccionado
 * [calendario](Calendar) académico
 
 ## INSTITUCIÓN
@@ -90,11 +90,11 @@ Gestión de instituciones del país seleccionado:
 Gestión de centros de la institución seleccionada:
 
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* [información](INSTITUTION.Information) sobre la institución seleccionada
-* listado y edición de [centros](INSTITUTION.Centres) de la institución seleccionada
-* listado y edición de [departamentos](INSTITUTION.Departments) de la institución seleccionada
-* listado y edición de [lugares](INSTITUTION.Places) (sedes o campus) de la institución seleccionada
-* listado y edición de [días festivos](INSTITUTION.Holidays) in the places de la institución seleccionada
+* [información](INSTITUTION.Information.es) sobre la institución seleccionada
+* listado y edición de [centros](INSTITUTION.Centres.es) de la institución seleccionada
+* listado y edición de [departamentos](INSTITUTION.Departments.es) de la institución seleccionada
+* listado y edición de [lugares](INSTITUTION.Places.es) (sedes o campus) de la institución seleccionada
+* listado y edición de [días festivos](INSTITUTION.Holidays.es) in the places de la institución seleccionada
 * [calendario](Calendar) académico
 
 ## CENTRO
@@ -112,8 +112,8 @@ Gestión de titulaciones del centro seleccionado:
 Gestión de asignaturas de la titulación seleccionada:
 
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* [información](DEGREE.Information) sobre la titulación seleccionada
-* listado y edición de [courses](DEGREE.Courses) de la titulación seleccionada
+* [información](DEGREE.Information.es) sobre la titulación seleccionada
+* listado y edición de [courses](DEGREE.Courses.es) de la titulación seleccionada
 * [calendario](Calendar) académico
 
 ## ASIGNATURA
@@ -121,20 +121,20 @@ Gestión de asignaturas de la titulación seleccionada:
 Información y documentación de la asignatura seleccionada:
 
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
-* [información](COURSE.Information) sobre la asignatura seleccionada
-* [guía académica](COURSE.Guide) de la asignatura
-* [programa](COURSE.Syllabus) de teoría y prácticas
-* [bibliografía](COURSE.Bibliography)
-* [FAQ (Frequently Asked Questions)](COURSE.FAQ)
-* [enlaces](COURSE.Links)
-* [horario de clases](COURSE.Timetable)
+* [información](COURSE.Information.es) sobre la asignatura seleccionada
+* [guía académica](COURSE.Guide.es) de la asignatura
+* [programa](COURSE.Syllabus.es) de teoría y prácticas
+* [bibliografía](COURSE.Bibliography.es)
+* [FAQ (Frequently Asked Questions)](COURSE.FAQ.es)
+* [enlaces](COURSE.Links.es)
+* [horario de clases](COURSE.Timetable.es)
 * [calendario](Calendar) académico
 
 ## EVALUACIÓN
 
 Evaluación de estudiantes de la asignatura seleccionada:
 
-* información del [sistema de evaluación](ASSESSMENT.System)
+* información del [sistema de evaluación](ASSESSMENT.System.es)
 * [actividades](ASSESSMENT.Assignments)
 * [tests de autoevaluación](ASSESSMENT.Tests)
 * [convocatorias de examen](ASSESSMENT.Announcements)
@@ -144,12 +144,12 @@ Evaluación de estudiantes de la asignatura seleccionada:
 
 Subida/descarga y gestión de archivos:
 
-* [documentos](FILES.Documents) (apuntes, presentaciones, problemas,...)
-* [archivos privados](FILES.Private) (sólo para profesores)
-* [archivos compartidos](FILES.Shared) entre estudiantes y profesores
-* [subida de actividades y otros trabajos](FILES.Homework#for-students)
-* [revisión de actividades y otros trabajos](FILES.Homework#for-teachers) enviados por estudiantes
-* [calificaciones](FILES.Marks) individualizadas
+* [documentos](FILES.Documents.es) (apuntes, presentaciones, problemas,...)
+* [archivos privados](FILES.Private.es) (sólo para profesores)
+* [archivos compartidos](FILES.Shared.es) entre estudiantes y profesores
+* [subida de actividades y otros trabajos](FILES.Homework.es#para-estudiantes)
+* [revisión de actividades y otros trabajos](FILES.Homework.es#para-profesores) enviados por estudiantes
+* [calificaciones](FILES.Marks.es) individualizadas
 
 ## USUARIOS
 
@@ -185,15 +185,15 @@ Red social, foros, chat:
 
 Comunicación entre usuarios:
 
-* eventos [notificaciones](MESSAGES.Notifications) a usuarios
-* listado y edición de [dominios de correo permitidos para notificaciones](MESSAGES.Domains)
-* [anuncios globales](MESSAGES.Announcements)
-* [avisos](MESSAGES.Notices) de la asignatura
+* eventos [notificaciones](MESSAGES.Notifications.es) a usuarios
+* listado y edición de [dominios de correo permitidos para notificaciones](MESSAGES.Domains.es)
+* [anuncios globales](MESSAGES.Announcements.es)
+* [avisos](MESSAGES.Notices.es) de la asignatura
 * mensajería web interna entre usuarios de la plataforma
     * [redactar mensaje](MESSAGES.Write.es)
     * [mensajes recibidos](MESSAGES.Received.es)
     * [mensajes enviados](MESSAGES.Sent.es)
-* [correo electrónico](MESSAGES.Email) a estudiantes
+* [correo electrónico](MESSAGES.Email.es) a estudiantes
 
 ## ESTADÍSTICAS
 
