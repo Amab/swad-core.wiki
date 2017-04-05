@@ -48,39 +48,38 @@ Si usted es un profesor, pulse en el enlace **Resultados de tests**, después se
 
 ## Escribir una nueva pregunta
 
-By clicking on _New question_ icon (plus sign) on the top left corner of the box, a form appears in which teachers can select existing self-assessment test questions.
+Si pulsa en el icono _Nueva pregunta_ (signo más) de la esquina superior izquierda del recuadro, aparece un formulario en el que los profesores pueden seleccionar las preguntas de tests de autoevaluación existentes.
 
-At the top left you can be select up to 5 **tags** or descriptors for the question from all the tags that have been written previously on other questions. At the top right new tags may be introduced if not written yet.
+Cuando selecciona una pregunta, aparece un nuevo formulario. En la parte superior izquierda puede seleccionar hasta cinco **descriptores** o etiquetas para la pregunta de entre todos los descriptores que fueron escritos previamente en otras preguntas. En la parte superior derecha pueden introducirse nuevos descriptores si no existían ya.
 
-Underneath these tags, the **stem** or wording of the question is written.
+Bajo estos descriptores, se escribe el **enunciado** de la pregunta.
 
-Under the heading you can select one of the following **types of answers**:
-* Integer number
-* Real number
-* True / False
-* Unique choice among several options
-* Multiple choice among several options
-* Text
+Bajo los descriptores y el enunciado puede seleccionar uno de los siguientes **tipos de respuestas**:
+* Número entero
+* Número real
+* Verdadero / Falso
+* Elección única entre varias opciones
+* Elección múltiple entre varias opciones
+* Texto
 
-Finally the **answers** must be written.
-* For an integer type answer you must indicate the correct number.
-* For a real type answer you must specify the correct closed interval. For example, if you ask for the value of Pi, [3,140 ... 3,142] could be established as valid range interval. The real numbers can be entered with dots or commas and using exponential notation is allowed.
-* In the case of a true / false answer, the correct answer must be chosen.
-* In the case of unique or multiple choice answer, you can write from 2 to 10 possible answers and indicate which one or ones are right by the markings on the left of the answers, and you can indicate whether the order of the answers will be shuffled.
-* If the answer is text, you should write one or more possible correct answers considering that SWAD is not sensitive to the use of upper / lower case. For example, if the question requests the author of the Theory of General Relativity you can provide the answers "Albert Einstein" or "Einstein" as valid.
+Finalmente debe escribir las **respuestas**.
+* Para una respuesta de tipo número entero debe indicar el número correcto.
+* Para una respuesta de tipo número real debe especificar el intervalo cerrado correcto. Por ejemplo, si pregunta por el valor de Pi, podría establecer [3,140 ... 3,142] como un intervalo válido. Los números reales pueden introducirse con puntos o comas y también es posible usar notación exponencial.
+* En el caso de una respuesta verdadero / falso, debe elegirse la respuesta correcta.
+* En el caso de respuesta de elección única o múltiple, puede escribir de 2 a 10 posibles respuestas e indicar cuál o cuáles son correctas por los selectores de la izquierda de las respuestas, y puede indicar si el orden de las respuestas puede barajarse.
+* Si la respuesta es de texto, debería escribir uno o más textos correctos teniendo en cuenta que SWAD no será sensible al uso de mayúsculas. Por ejemplo, si la pregunta pide el autor de la Teoría General de la Relatividad puede introducir las respuestas "Albert Einstein" o "Einstein" como válidas.
 
-For the stem and any of the unique choice, multiple choice or text answers, you can add a **feedback text**. 
-For the stem and any of the unique choice or multiple choice answers, you can add an **image**. Each image can have an optional title/attribution and an optional link to the source of the image.
+Tanto para el enunciado como para cualquiera de las respuestas de elección única, elección múltiple o texto, puede añadir un **texto de realimentación**. Para el enunciado y para las respuestas de elección única o múltiple, puede añadir una **imagen** opcional. Cada imagen puede tener un título/atribución y un enlace opcional a la fuente de la imagen.
 
-When the form is submitted, a confirmation is obtained. In the confirmation screen you can remove or re-edit the newly written question. In the case of unique or multiple choice answer you are also allowed to choose whether you want SWAD shuffle the order of random answers.
+Cuando envíe el formulario pulsando en el botón **Crear pregunta**, obtendrá una confirmación. En la pantalla de confirmación puede eliminar o volver a editar la pregunta recién escrita. En el caso de respuesta única o múltiple también puede elegir si quiere que SWAD baraje aleatoriamente el orden de las respuestas.
 
 ## Editar preguntas escritas anteriormente
 
-By clicking on _Edit_ icon on the top left corner of the box, a form appears in which the teacher chooses what questions he/she wants to edit. The form allows you to choose the tags included in the questions, the types of answers and a range of dates in which they were published.
+Al pulsar en el icono _Editar_ (lápiz) de la esquina superior izquierda del recuadro, aparece un formulario en el que el profesor elije qué preguntas quiere editar. El formulario permite escoger los descriptores incluidos en las preguntas, los tipos de respuestas y el rango de fechas en el que fueron publicadas.
 
-By clicking on "Show questions" button, a list appears. The teacher can **delete** or **re-edit** (change) any of the questions from the list by clicking on the corresponding icons. In the case of unique or multiple choice answer, you are also allowed to choose whether to **shuffle** the order of the answers.
+Cuando pulse en el botón "Mostrar preguntas", aparece un listado de preguntas a editar. Como profesor puede **eliminar** o **reeditar** (cambiar) cualquier de las preguntas del listado pulsando en los iconos correspondientes. En el caso de respuestas de elección única o múltiple, también puede elegir si puede **barajarse** el orden de las respuestas.
 
-By default, the questions are listed in alphabetical order by the stem. They can also be sorted by the number of times they have been answered, and by the mean score. The latter criterion allows the teacher to identify the difficulty of the questions or possible errors in the wording or the answers. For the average score, SWAD stored for each question the total score and the number of times it has been answered.
+Por omisión, las preguntas se listan en ordenadas alfabéticamente por el enunciado. También pueden ordenarse por el número de veces que han sido respondidas, y por la puntuación media. El último criterio permite al profesor identificar la dificultad de las preguntas o posibles errores en el enunciado o las respuestas. Para calcular la puntuación media, SWAD almacena para cada pregunta la puntuación total y el número de veces que ha sido respondida.
 
 ## Exportar / importar preguntas de test
 
