@@ -28,8 +28,8 @@ To **remove** an existing announcement, click on the _Remove_ icon (red cross). 
 
 To **hide** an existing announcement, click on the _Hide_ icon (eye). To **unhide** a hidden announcement, click the _Unhide_ icon (strikethrough eye).
 
-To **edit** an existing announcement, click on the _Edit_ icon. A form identical to the one for [creating a new announcement](#new-announcement) will appear. When the editing is finished, click on the _Publish announcement_ button.
+To **edit** an existing announcement, click on the _Edit_ icon (pencil). A form identical to the one for [creating a new announcement](#new-announcement) will appear. When the editing is finished, click on the _Publish announcement_ button.
 
 ## Print announcement
 
-To **print** an existing announcement, click on the _Print_ icon. The announcement of exam will be displayed ready to be printed on a new page. At the end of the announcement, a blank space is left in case the teachers want to sign. Below the call is a QR code, which students can scan with their smartphones to access the announcement in the platform.
+To **print** an announcement, click on the _Print_ icon. The announcement of exam will be displayed ready to be printed on a new page. At the end of the announcement, a blank space is left in case the teachers want to sign. Below the call is a [QR code](https://en.wikipedia.org/wiki/QR_code), which students can scan with their smartphones to access the announcement in the platform.
