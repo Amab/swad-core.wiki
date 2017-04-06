@@ -24,7 +24,7 @@ Debajo está el **listado** de estudiantes de los grupos seleccionados (o de tod
 
 ### Seleccionar estudiantes
 
-Junto a cada estudiante hay un **selector o _checkbox_** en el que puede pulsar para seleccionar a ese estudiante. Si desea seleccionar a todos los estudiantes, pulse en el selector _Students:_ en la parte superior del listado. Si quiere anular la selección de todos los estudiantes, pulse de nuevo en el selector _Students:_.
+Junto a cada estudiante hay un **selector o _checkbox_** en el que puede pulsar para seleccionar a ese estudiante. Si desea seleccionar a todos los estudiantes, pulse en el selector _Estudiantes:_ en la parte superior del listado. Si quiere anular la selección de todos los estudiantes, pulse de nuevo en el selector _Estudiantes:_.
 
 Si pulsa en el botón **Ver trabajos**, se mostrarán los trabajos de todos los estudiantes seleccionados.
 
