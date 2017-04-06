@@ -1,13 +1,13 @@
 # Announcements of exams
 
-In **ASSESSMENT > Announcements** teachers can create announcements of exams for the current course. The announcements are listed in descending order of date, from the most recent to the oldest. Each of the announcements is shown in the [calendar](ASSESSMENT.Calendar) as an event in orange with a link to the announcement.
+In **ASSESSMENT > Announcements** teachers can create announcements of exams for the current course. The announcements are listed in descending order of date, from the most recent to the oldest. Each of the announcements is shown in the [calendar](Calendar) as an event in orange with a link to the announcement.
 
 ## New announcement
 
 To **create** a new announcement, you must click on the _New announcement_ icon (plus sign) at the top left of the box or the button _New announcement_ at the end of the list. A form appears with the following fields:
 
 * **Course**. By default this field appears filled with the full name of the course, but you can edit it.
-* **Year**. N/A, 1st, 2nd, 3rd, 4th,...
+* **Year or semester**. N/A, 1st, 2nd, 3rd, 4th,...
 * **Session**. Ordinary, extraordinary, partial, final, June, September,...
 * **Exam date**. Date (year, month and day) on which the exam will take place.
 * **Start time**. Time (hour and minute) for the exam to take place. Unlike other dates and times on the platform, which are displayed in the user's local time zone, exam announcements always show the dates and times that teachers wrote, without adjusting them to the local time zone of the user.
@@ -20,7 +20,7 @@ To **create** a new announcement, you must click on the _New announcement_ icon 
 * **Material allowed**. Notes, books, pen, pencil, calculator,... which can optionally be taken to the exam.
 * **Other information**. Any other information for the students that the teachers consider opportune to clarify.
 
-When you fill in the fields, you must press the button _Publish announcement_. The new announcement will be listed and a link to it will be created in the [calendar](ASSESSMENT.Calendar).
+When you fill in the fields, you must press the button _Publish announcement_. The new announcement will be listed and a link to it will be created in the [calendar](Calendar).
 
 ## Edit announcement
 
