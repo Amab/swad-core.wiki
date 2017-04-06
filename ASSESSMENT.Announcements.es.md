@@ -24,12 +24,12 @@ Cuando rellene estos campos, pulse en el botón _Publicar convocatoria_. La nuev
 
 ## Editar convocatoria
 
-To **remove** an existing announcement, click on the _Remove_ icon (red cross). To effectively remove the announcement you will have to confirm the deletion by clicking on the _Remove announcement_ button.
+Para **eliminar** una convocatoria existente, pulse en el icono _Eliminar_ (aspa roja). Para eliminar efectivamente la convocatoria tendrá que confirmar el borrado pulsando en el botón _Eliminar convocatoria_.
 
-To **hide** an existing announcement, click on the _Hide_ icon (eye). To **unhide** a hidden announcement, click the _Unhide_ icon (strikethrough eye).
+Para **ocultar** una convocatoria existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** una convocatoria oculta, pulse en el icono _Mostrar_ (ojo tachado).
 
-To **edit** an existing announcement, click on the _Edit_ icon. A form identical to the one for [creating a new announcement](#new-announcement) will appear. When the editing is finished, click on the _Publish announcement_ button.
+Para **editar** una convocatoria existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al usado para [crear una nueva convocatoria](#nueva-convocatoria). Cuando finalice la edición, pulse en el botón _Publicar convocatoria_.
 
 ## Imprimir convocatoria
 
-To **print** an existing announcement, click on the _Print_ icon. The announcement of exam will be displayed ready to be printed on a new page. At the end of the announcement, a blank space is left in case the teachers want to sign. Below the call is a QR code, which students can scan with their smartphones to access the announcement in the platform.
+Para **imprimir** una convocatoria, pulse en el icono _Imprimir_. La convocatoria de examen se mostrará enuna nueva página lista para imprimir. Al final de la convocatoria se deja un espacio en blanco por si los profesores desean firmarla. Debajo de la convocatoria hay un [código QR](https://es.wikipedia.org/wiki/C%C3%B3digo_QR), que los estudiantes pueden escanear con sus teléfonos móviles para acceder a la convocatoria dentro de la plataforma.
