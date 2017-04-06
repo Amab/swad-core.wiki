@@ -32,7 +32,7 @@ Si pulsa en el botón **Ver trabajos**, se mostrarán los trabajos de todos los 
 
 Después de pulsar en _Ver trabajos_, aparece una lista con los estudiantes seleccionados. Para cada estudiante se muestra lo siguiente:
 
-* **Datos personales**. Foro, ID, nombre y correo del estudiante.
+* **Datos personales**. Foto, ID, nombre y correo del estudiante.
 * **Zona de actividades**. Trabajos subidos por el estudiante a las carpetas asociadas a las actividades creadas por los profesores en [EVALUACIÓN > Actividades](ASSESSMENT.Assignments.es) teniendo en cuenta plazos de entrega.
 * **Zona de otros trabajos**. Trabajos subidos por el estudiante sin plazos de entrega.
 
