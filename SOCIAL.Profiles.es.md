@@ -1,3 +1,5 @@
+[English](SOCIAL.Profiles.en) | [**Español**](SOCIAL.Profiles.es)
+
 # Ver perfil público
 
 En **SOCIAL > Perfiles > Perfil de otro usuario** puede introducir el @apodo del usuario cuyo perfil público desea ver. También puede llegar a esta opción pulsando en la fotografía de cualquier usuario.
