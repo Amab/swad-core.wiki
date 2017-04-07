@@ -1,3 +1,5 @@
+[English](INSTITUTION.Centres.en) | [**Español**](INSTITUTION.Centres.es)
+
 # Listado de centros
 
 La opción **INSTITUCIÓN > Centros** muestra un listado con todos los centros de la institución seleccionada. Un centro es una facultad, escuela, colegio, división o edificio. Por omisión, el listado se ordena por el número de usuarios que dicen pertenecer a cada centro, de mayor a menor, y también puede ordenarse por el nombre del centro.
