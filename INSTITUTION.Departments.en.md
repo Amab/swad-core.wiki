@@ -1,3 +1,5 @@
+[**English**](INSTITUTION.Departments.en) | [Español](INSTITUTION.Departments.es)
+
 # Departments
 
 The **INSTITUTION > Departments** option lists the departments of the selected [institution](INSTITUTION.Information.en) and the number of [teachers](USERS.Teachers.en) in each department. A department may be an academic division of the institution that comprises a group of teachers and devoted to a particular academic discipline (for example a [university department](https://en.wikipedia.org/wiki/Academic_department)).
