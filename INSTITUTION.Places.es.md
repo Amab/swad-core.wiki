@@ -1,3 +1,5 @@
+[English](INSTITUTION.Places.en) | [**Español**](INSTITUTION.Places.es)
+
 # Lugares / sedes
 
 Para llegar a esta opción tiene que ir a [**INSTITUCIÓN > Centros**](INSTITUTION.Centres.es) y pulsar el icono _Lugares / sedes_ (símbolo de ubicación en un mapa) situado en la esquina superior izquierda del recuadro _Centros_.
