@@ -1,3 +1,5 @@
+[**English**](MESSAGES.Write.en) | [Español](MESSAGES.Write.es)
+
 # Write message
 
 The **MESSAGES > Write** option allows you to write a new message to one or more users, or to reply to a [received message](MESSAGES.Received.en).
