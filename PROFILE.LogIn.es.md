@@ -1,3 +1,5 @@
+[English](PROFILE.LogIn.en) | [**Español**](PROFILE.LogIn.es)
+
 # Iniciar sesión
 
 El acceso a la plataforma SWAD puede realizarse:
