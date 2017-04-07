@@ -1,3 +1,5 @@
+[English](COURSE.Timetable.en) | [**Español**](COURSE.Timetable.es)
+
 # Horario de clases
 
 A través de la opción **ASIGNATURA > Horario** puede ver en una tabla el **horario de la asignatura seleccionada**. La tabla permite hasta tres clases simultáneas en la misma hora del mismo día.
