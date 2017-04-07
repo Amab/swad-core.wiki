@@ -1,3 +1,5 @@
+[**English**](PROFILE.Institution.en) | [Español](PROFILE.Institution.es)
+
 # Editing your institution
 
 To edit your institution, centre, department, office and office phone, click on [PROFILE > Record](PROFILE.Record.en) > _Edit my institution_.
