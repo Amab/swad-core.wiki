@@ -1,3 +1,5 @@
+[**English**](PROFILE.Photo.en) | [Español](PROFILE.Photo.es)
+
 # Photo
 
 ## How to upload, change or delete your photo
