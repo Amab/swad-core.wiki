@@ -19,7 +19,7 @@ El perfil de un usuario se mostrará o no dependiendo del nivel de privacidad el
 
 # Seguir usuarios
 
-Para **seguir** a un usuario particular tiene que acceder a su perfil público pulsando en la foto del usuario o escribiendo su @apodo en **SOCIAL > Perfiles**, siempre que el usuario haya dado permiso para ver su perfil, de acuerdo con su nivel de privacidad elegido en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences.es#privacidad).
+Para **seguir** a un usuario particular tiene que acceder a su perfil público pulsando en la foto del usuario o escribiendo su @apodo en **SOCIAL > Perfiles > Perfil de otro usuario**, siempre que el usuario haya dado permiso para ver su perfil, de acuerdo con su nivel de privacidad elegido en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences.es#privacidad).
 
 Si un usuario quiere que cualquier otro usuario de la plataforma pueda seguirle, debería establecer como nivel de privacidad unas de las dos últimas opciones: _plataforma_ o _mundo_.
 
