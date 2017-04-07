@@ -1,3 +1,5 @@
+[**English**](USERS.Requests.en) | [Español](USERS.Requests.es)
+
 # Enrolment requests
 
 [Teachers](USERS.Teachers.en) and [administrators](USERS.Administrators.en) will receive [enrolment requests](USERS.SignUp.en) as [notifications](MESSAGES.Notifications.en).
