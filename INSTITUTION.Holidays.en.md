@@ -2,7 +2,7 @@
 
 # Holidays
 
-The **Holidays** icon at the upper left corner of the institution calendar ([**INSTITUTION > Calendar**](INSTITUTION.Calendar.en)) allows you to view the holidays of the selected [institution](INSTITUTION.Information.en). A holiday may be:
+The **Holidays** icon at the upper left corner of the institution calendar ([**INSTITUTION > Calendar**](Calendar.en)) allows you to view the holidays of the selected [institution](INSTITUTION.Information.en). A holiday may be:
 * **Holiday**: A single day. Written in red on the [calendar](Calendar.en).
 * **Non school period**: A vacation period of one or more days. Written in purple on the [calendar](Calendar.en).
 
