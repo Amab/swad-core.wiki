@@ -1,3 +1,5 @@
+[**English**](STATS.Frequent.en) | [Español](STATS.Frequent.es)
+
 # Frequent actions
 
 The option **STATS > Frequent** shows your **10 most frequent actions**, sorted from highest to lowest frequency of use.
