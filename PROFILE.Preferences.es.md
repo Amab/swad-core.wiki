@@ -71,13 +71,13 @@ En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes
 
 ## Notificaciones
 
-* Crear [notificaciones internas](MESSAGES.Notifications) cuando: (activadas por omisión)
-    * Nuevos [documentos](FILES.Documents)
-    * Nuevos [archivos privados para profesores](FILES.Private)
-    * Nuevos [archivos compartidos](FILES.Shared)
-    * Nuevas [actividades](ASSESSMENT.Assignments)
-    * Nuevas [convocatorias de exámenes](ASSESSMENT.Announcements)
-    * Nuevos [archivos de calificaciones](FILES.Marks)
+* Crear [notificaciones internas](MESSAGES.Notifications.es) cuando: (activadas por omisión)
+    * Nuevos [documentos](FILES.Documents.es)
+    * Nuevos [archivos privados para profesores](FILES.Private.es)
+    * Nuevos [archivos compartidos](FILES.Shared.es)
+    * Nuevas [actividades](ASSESSMENT.Assignments.es)
+    * Nuevas [convocatorias de exámenes](ASSESSMENT.Announcements.es)
+    * Nuevos [archivos de calificaciones](FILES.Marks.es)
     * Nuevas [inscripciones](USERS.Enrolment.es) como estudiante
     * Nuevas [inscripciones](USERS.Enrolment.es) como profesor/a
     * Nuevas [solicitudes de inscripción](USERS.Requests.es)
@@ -88,16 +88,16 @@ En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes
     * Nuevos [seguidores](SOCIAL.Follow.es)
     * Nuevos mensajes (posts) en [foros](SOCIAL.Forums.es) de asignaturas
     * Nuevas respuestas a sus mensajes (posts) en [foros](SOCIAL.Forums.es)
-    * Nuevos [avisos](MESSAGES.Notices)
-    * Nuevos [mensajes](MESSAGES.Received)
+    * Nuevos [avisos](MESSAGES.Notices.es)
+    * Nuevos [mensajes](MESSAGES.Received.es)
     * Nuevas [encuestas](STATS.Surveys.es)
 * Notificar por correo electrónico cuando: (desactivadas por omisión)
-    * Nuevos [documentos](FILES.Documents)
-    * Nuevos [archivos privados para profesores](FILES.Private)
-    * Nuevos [archivos compartidos](FILES.Shared)
-    * Nuevas [actividades](ASSESSMENT.Assignments)
-    * Nuevas [convocatorias de exámenes](ASSESSMENT.Announcements)
-    * Nuevos [archivos de calificaciones](FILES.Marks)
+    * Nuevos [documentos](FILES.Documents.es)
+    * Nuevos [archivos privados para profesores](FILES.Private.es)
+    * Nuevos [archivos compartidos](FILES.Shared.es)
+    * Nuevas [actividades](ASSESSMENT.Assignments.es)
+    * Nuevas [convocatorias de exámenes](ASSESSMENT.Announcements.es)
+    * Nuevos [archivos de calificaciones](FILES.Marks.es)
     * Nuevas [inscripciones](USERS.Enrolment.es) como estudiante
     * Nuevas [inscripciones](USERS.Enrolment.es) como profesor/a
     * Nuevas [solicitudes de inscripción](USERS.Requests.es)
@@ -108,8 +108,8 @@ En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes
     * Nuevos [seguidores](SOCIAL.Follow.es)
     * Nuevos mensajes (posts) en [foros](SOCIAL.Forums.es) de asignaturas
     * Nuevas respuestas a sus mensajes (posts) en [foros](SOCIAL.Forums.es)
-    * Nuevos [avisos](MESSAGES.Notices)
-    * Nuevos [mensajes](MESSAGES.Received)
+    * Nuevos [avisos](MESSAGES.Notices.es)
+    * Nuevos [mensajes](MESSAGES.Received.es)
     * Nuevas [encuestas](STATS.Surveys.es)
 
-Sólo podrá recibir notificaciones por correo electrónico si su dirección de correo electrónico está confirmada ([PERFIL > Cuenta](PROFILE.Account.es)) y termina en uno de los dominios permitidos ([MENSAJES > Notificaciones > Dominios](MESSAGES.Domains)).
+Sólo podrá recibir notificaciones por correo electrónico si su dirección de correo electrónico está confirmada ([PERFIL > Cuenta](PROFILE.Account.es)) y termina en uno de los dominios permitidos ([MENSAJES > Notificaciones > Dominios](MESSAGES.Domains.es)).
