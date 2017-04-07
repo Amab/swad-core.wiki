@@ -1,3 +1,5 @@
+[English](MESSAGES.Write.en) | [**Español**](MESSAGES.Write.es)
+
 # Redactar mensaje
 
 La opción **MENSAJES > Redactar** le permite escribir un nuevo mensaje a uno o más usuarios, o responder a un [mensaje recibido](MESSAGES.Received.es).
