@@ -25,10 +25,10 @@ Here are the events that can cause notifications:
     * New [assignment](ASSESSMENT.Assignments.en)
     * New [announcement of exam](ASSESSMENT.Announcements.en)
 * [FILES](UserGuide.en#files) tab
-    * New [document file](COURSE.Documents.en)
-    * New [teachers' file](COURSE.Private.en)
-    * New [shared file](COURSE.Shared.en)
-    * New [file with marks](ASSESSMENT.Marks.en)
+    * New [document file](FILES.Documents.en)
+    * New [teachers' file](FILES.Private.en)
+    * New [shared file](FILES.Shared.en)
+    * New [file with marks](FILES.Marks.en)
 * [USERS](UserGuide.en#users) tab
     * New [enrolment](USERS.SignUp.en) as a student
     * New [enrolment](USERS.SignUp.en) as a teacher
