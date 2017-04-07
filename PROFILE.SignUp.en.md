@@ -1,3 +1,5 @@
+[**English**](PROFILE.SignUp.en) | [Español](PROFILE.SignUp.es)
+
 # How to create a new account
 
 If you do not have a user account, you can create a new one by going to [PROFILE > Account](PROFILE.Account.en) and clicking on the **_Create account_** green button.
