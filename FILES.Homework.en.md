@@ -14,7 +14,7 @@ If you are a **teacher** in the course, the option **FILES > Homework** will all
 
 ### Select groups
 
-If [**groups**](COURSE.Groups.en) have been created in the current course, a box is displayed to select the groups of students whose homework you want to see. By default the groups to which you belong are selected. If you change this selection, you have to click on the link _Update students_ to update the list of students to be shown below.
+If [**groups**](USERS.Groups.en) have been created in the current course, a box is displayed to select the groups of students whose homework you want to see. By default the groups to which you belong are selected. If you change this selection, you have to click on the link _Update students_ to update the list of students to be shown below.
 
 ### List of students
 
