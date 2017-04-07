@@ -1,3 +1,5 @@
+[**English**](SYSTEM.Countries.en) | [Español](SYSTEM.Countries.es)
+
 # List of countries
 
 This option displays a list of all countries. By default, the list is sorted by the number of users claiming to be from each country, from highest to lowest, and may also be sorted alphabetically by country name.
