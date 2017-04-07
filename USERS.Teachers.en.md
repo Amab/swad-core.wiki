@@ -1,3 +1,5 @@
+[**English**](USERS.Teachers.en) | [Español](USERS.Teachers.es)
+
 # Teachers
 
 The **USERS > Teachers** option displays the list of teachers in the current course (or another scope if you are [logged in as administrator](PROFILE.Session.en#role)).
