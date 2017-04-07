@@ -1,3 +1,5 @@
+[**English**](USERS.Connected.en) | [Español](USERS.Connected.es)
+
 # Connected users
 
 The option **USERS > Connected** displays information about open sessions and currently connected users.
