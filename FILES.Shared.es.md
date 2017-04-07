@@ -1,3 +1,5 @@
+[English](FILES.Shared.en) | [**Español**](FILES.Shared.es)
+
 # Archivos compartidos
 
 En algunas instituciones, centros, titulaciones y asignaturas hay documentos y otros archivos en **ARCHIVOS > Compartidos**, una zona de archivos en la que tanto los profesores como los estudiantes pueden subir archivos que será visibles por otros usuarios.
