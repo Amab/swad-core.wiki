@@ -2,7 +2,7 @@
 
 By means of **COURSE > Timetable** option, you can see in a table the **schedule of the selected course**. The table allows up to three simultaneous classes at the same time on the same day.
 
-If the course selected has [groups](USERS.Groups), you can select whether you want to display **all groups** or **only the groups in which you are enrolled**.
+If the course selected has [groups](USERS.Groups.en), you can select whether you want to display **all groups** or **only the groups in which you are enrolled**.
 
 You can also choose the **first day of the week** (Monday or Sunday).
 
