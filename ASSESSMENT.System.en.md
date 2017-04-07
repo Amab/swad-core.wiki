@@ -1,3 +1,5 @@
+[**English**](ASSESSMENT.System.en) | [Español](ASSESSMENT.System.es)
+
 # Information about the assessment system
 
 The **ASSESSMENT > System** option displays information about the assessment system used in the selected course, editable by teachers. Teachers can force students to read this information by checking the _Force students to read this information_ checkbox.
