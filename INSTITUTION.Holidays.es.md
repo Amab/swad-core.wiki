@@ -15,7 +15,7 @@ Los administradores de la institución y los administradores del sistema pueden 
 Cuando se pulsa en _Editar_ aparecen dos recuadros:
 * **Nueva festividad**. El primer recuadro permite **añadir una nueva festividad** rellenando las siguientes columnas y pulsando después en el botón _Crear festividad_:
     * **Lugar**. _Todos los lugares_ / uno de los [lugares de la institución](INSTITUTION.Places.es).
-    * **Tipo**. _Día festivo_ (mostrado en rojo en el [calendario](Calendar)) / _Período no lectivo_ (mostrado en morado en el [calendario](Calendar))
+    * **Tipo**. _Día festivo_ (mostrado en rojo en el [calendario](Calendar.es)) / _Período no lectivo_ (mostrado en morado en el [calendario](Calendar.es))
     * **Inicio**. Año, mes y día.
     * **Final**. Año, mes y día. El mismo día que la fecha inicial cuando el tipo es _Día festivo_.
     * **Festividad**. Nombre de la festividad. Por ejemplo: "Día de año nuevo", "Navidad"...
