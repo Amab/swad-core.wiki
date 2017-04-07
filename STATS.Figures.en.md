@@ -66,7 +66,7 @@ This option displays a table with the top 100 users (one row per user) ranked by
 * Downloads: total number of file downloads
 * [Forums](SOCIAL.Forums.en): total number of posts in forums
 * [Messages](MESSAGES.Sent.en): total number of messages to users
-* [Followers](SOCIAL.Profiles.en): number of users who follow that user
+* [Followers](SOCIAL.Profiles.en#follow-users): number of users who follow that user
 
 ## Hierarchy
 
