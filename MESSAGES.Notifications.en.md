@@ -19,19 +19,19 @@ Before the list of notifications you can see some of the following four links:
 
 Here are the events that can cause notifications:
 
-* [ASSESSMENT](User-guide.en#assessment) tab
+* [ASSESSMENT](UserGuide.en#assessment) tab
     * New [assignment](ASSESSMENT.Assignments.en)
     * New [announcement of exam](ASSESSMENT.Announcements.en)
-* [FILES](User-guide.en#files) tab
+* [FILES](UserGuide.en#files) tab
     * New [document file](COURSE.Documents.en)
     * New [teachers' file](COURSE.Private.en)
     * New [shared file](COURSE.Shared.en)
     * New [file with marks](ASSESSMENT.Marks.en)
-* [USERS](User-guide.en#users) tab
+* [USERS](UserGuide.en#users) tab
     * New [enrolment](USERS.SignUp.en) as a student
     * New [enrolment](USERS.SignUp.en) as a teacher
     * New [enrolment request](USERS.Requests.en)
-* [SOCIAL](User-guide.en#social) tab
+* [SOCIAL](UserGuide.en#social) tab
     * New [comment](SOCIAL.Timeline.en) to social post
     * New [favourite](SOCIAL.Timeline.en) to social post
     * New [sharing](SOCIAL.Timeline.en) of social post
@@ -39,10 +39,10 @@ Here are the events that can cause notifications:
     * New [follower](SOCIAL.Profiles.en#follow-users)
     * New [post in a forum](SOCIAL.Forums.en)
     * New [reply in a forum](SOCIAL.Forums.en)
-* [MESSAGES](User-guide.en#messages) tab
+* [MESSAGES](UserGuide.en#messages) tab
     * New [notice](MESSAGES.Notices.en)
     * New [message](MESSAGES.Received.en)
-* [STATS](User-guide.en#stats) tab
+* [STATS](UserGuide.en#stats) tab
     * New [survey](STATS.Surveys)
 
 ## Email status
