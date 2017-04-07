@@ -1,3 +1,5 @@
+[**English**](MESSAGES.Domains.en) | [Español](MESSAGES.Domains.es)
+
 # Email domains allowed for notifications
 
 The **MESSAGES > Notifications > Domains** option lists the email domains allowed to send [notifications](MESSAGES.Notifications.en) by email. The option displays a list with three columns:
