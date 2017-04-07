@@ -1,3 +1,5 @@
+[English](STATS.Surveys.en) | [**Español**](STATS.Surveys.es)
+
 # Encuestas
 
 En **ESTADÍSTICAS > Encuestas** los profesores y administradores pueden crear encuestas anónimas para estudiantes o profesores.
