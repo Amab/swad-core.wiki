@@ -1,3 +1,5 @@
+[**English**](MESSAGES.Notifications.en) | [Español](MESSAGES.Notifications.es)
+
 # Notifications
 
 The **MESSAGES > Notifications** option displays a list of recent event notifications for you, sorted from the most recent to the oldest.
