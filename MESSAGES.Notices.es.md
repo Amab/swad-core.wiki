@@ -1,3 +1,5 @@
+[English](MESSAGES.Notices.en) | [**Español**](MESSAGES.Notices.es)
+
 # Avisos
 
 Los avisos son notas amarillas que los [profesores](USERS.Teachers.es) publican en sus asignaturas con información de interés para los estudiantes o para cualquiera que visite la asignatura.
