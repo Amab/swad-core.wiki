@@ -1,3 +1,5 @@
+[English](USERS.SignUp.en) | [**Español**](USERS.SignUp.es)
+
 # Inscripción en una asignatura
 
 Si usted ya tiene una [cuenta](PROFILE.SignUp.es) en la plataforma y ha [iniciado sesión](PROFILE.LogIn.es), pero no está inscrito en una determinada asignatura ([aparece como visitante](PROFILE.Session#role) en esa asignatura), puede solicitar su inscripción en ella. Para ello:
