@@ -1,3 +1,5 @@
+[**English**](MESSAGES.Sent.en) | [Español](MESSAGES.Sent.es)
+
 # Messages sent
 
 The **MESSAGES > Sent** option lists the sent messages (all or those that pass a [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
