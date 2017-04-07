@@ -1,3 +1,5 @@
+[English](PROFILE.Photo.en) | [**Español**](PROFILE.Photo.es)
+
 # Foto
 
 ## Cómo subir, cambiar o eliminar su foto
