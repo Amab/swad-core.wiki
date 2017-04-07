@@ -1,3 +1,5 @@
+[English](COUNTRY.Information.en) | [**Español**](COUNTRY.Information.es)
+
 # Información sobre el país
 
 La opción **PAÍS > Información** muestra una tabla con información básica sobre el país seleccionado, generada automáticamente, con los siguientes elementos:
