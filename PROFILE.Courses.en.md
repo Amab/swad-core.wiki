@@ -1,3 +1,5 @@
+[**English**](PROFILE.Courses.en) | [Español](PROFILE.Courses.es)
+
 # My courses
 
 The **PROFILE > Courses** option is one of the ways to move to your degrees and courses. It shows the [hierarchy](UserGuide.en#hierarchical-organization) of countries, institutions, centres and degrees that leads to each of your courses:
