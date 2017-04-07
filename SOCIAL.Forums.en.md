@@ -1,3 +1,5 @@
+[**English**](SOCIAL.Forums.en) | [Español](SOCIAL.Forums.es)
+
 # Forums
 
 Discussion forums in **SOCIAL > Forums** are designed to discuss asynchronously issues that may be of interest to several users.
