@@ -6,7 +6,7 @@ La opción **USUARIOS > Estudiantes** muestra un listado de los estudiantes de l
 
 ## Seleccionar grupos
 
-Si se han creado [**grupos**](COURSE.Groups.es) en la asignatura actual, se muestra un recuadro para seleccionar los grupos de estudiantes que usted desea ver. Por omisión están seleccionados los grupos a los que usted pertenece. Si cambia esta selección, tendrá que pulsar en el enlace _Actualizar estudiantes_ para actualizar el listado de estudiantes mostrado debajo.
+Si se han creado [**grupos**](USERS.Groups.es) en la asignatura actual, se muestra un recuadro para seleccionar los grupos de estudiantes que usted desea ver. Por omisión están seleccionados los grupos a los que usted pertenece. Si cambia esta selección, tendrá que pulsar en el enlace _Actualizar estudiantes_ para actualizar el listado de estudiantes mostrado debajo.
 
 ## Listado de estudiantes
 
