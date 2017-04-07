@@ -1,3 +1,5 @@
+[English](CENTRE.Degrees.en) | [**Español**](CENTRE.Degrees.es)
+
 # Listado de titulaciones
 
 La opción **CENTRO > Titulaciones** muestra un listado de todas las titulaciones del centro seleccionado. Una titulación es una carrera, diploma, grado, posgrado, máster, ciclo o nivel. El listado se ordena por nombre de la titulación.
