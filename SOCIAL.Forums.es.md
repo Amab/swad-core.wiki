@@ -1,3 +1,5 @@
+[English](SOCIAL.Forums.en) | [**Español**](SOCIAL.Forums.es)
+
 # Foros
 
 Los foros de discusión de **SOCIAL > Foros** están pensados para discutir asíncronamente asuntos que puedan resultar de interés para varios usuarios.
