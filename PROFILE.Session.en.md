@@ -1,3 +1,5 @@
+[**English**](PROFILE.Session.en) | [Español](PROFILE.Session.es)
+
 # Session
 
 The **PROFILE > Session** option allows you to:
