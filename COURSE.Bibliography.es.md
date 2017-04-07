@@ -1,3 +1,5 @@
+[English](COURSE.Bibliography.en) | [**Español**](COURSE.Bibliography.es)
+
 # Bibliografía
 
 La opción **ASIGNATURA > Bibliografía** muestra información sobre la bibliografía usada en la asignatura seleccionada, editable por los profesores de la asignatura. Los profesores pueden forzar a los estudiantes a leer esta información activando el selector o _checkbox_ _Obligar a los estudiantes a leer esta información_.
