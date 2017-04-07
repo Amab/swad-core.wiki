@@ -1,3 +1,5 @@
+[**English**](ASSESSMENT.Announcements.en) | [Español](ASSESSMENT.Announcements.es)
+
 # Announcements of exams
 
 In **ASSESSMENT > Announcements** teachers can create announcements of exams for the current course. The announcements are listed in descending order of date, from the most recent to the oldest. Each of the announcements is shown in the [calendar](Calendar.en) as an event in orange with a link to the announcement.
