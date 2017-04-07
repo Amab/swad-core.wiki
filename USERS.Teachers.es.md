@@ -2,7 +2,7 @@
 
 # Profesores
 
-La opción **USUARIOS > Profesores** muestra un listado de los profesores de la asignatura actual (o de otro ámbito si usted está [identificado/a como administrador/a](PROFILE.Session#role)).
+La opción **USUARIOS > Profesores** muestra un listado de los profesores de la asignatura actual (o de otro ámbito si usted está [identificado/a como administrador/a](PROFILE.Session.es#rol)).
 
 ## Listado de profesores
 
@@ -33,18 +33,18 @@ Al pulsar en _Mostrar fichas_, se muestra un listado con las fichas de todos los
 
 En la esquina superior izquierda de cada ficha hay varios iconos para interactuar con el profesor:
 
-* Editar [datos personales](PROFILE.Record) (sólo si usted es el profesor mostrado)
-* Ver [perfil público](SOCIAL.Profiles#view-public-profile)
+* Editar [datos personales](PROFILE.Record.es) (sólo si usted es el profesor mostrado)
+* Ver [perfil público](SOCIAL.Profiles.es#ver-perfil-p%C3%BAblico)
 * Ver ficha compartida y horario de tutorías
-* Ver [agenda pública](PROFILE.Agenda#public-agenda)
-* [Administrar usuario](USERS.Administration#administer-one-user) (sólo si usted es profesor en la asignatura actual o administrador)
-* Ver [código QR](USERS.Attendance) (sólo si usted es el profesor mostrado o administrador)
-* Escribir un [mensaje](MESSAGES.Write)
-* [Seguir o dejar de seguir](SOCIAL.Profiles) (si usted no es el profesor mostrado)
+* Ver [agenda pública](PROFILE.Agenda.es#agenda-p%C3%BAblica)
+* [Administrar usuario](USERS.Administration.es#administrar-un-usuario) (sólo si usted es profesor en la asignatura actual o administrador)
+* Ver [código QR](USERS.Attendance.es) (sólo si usted es el profesor mostrado o administrador)
+* Escribir un [mensaje](MESSAGES.Write.es)
+* [Seguir o dejar de seguir](SOCIAL.Profiles.es#seguir-usuarios) (si usted no es el profesor mostrado)
 
 ### Horario
 
-Se muestra el horario de tutorías del profesor. Cada profesor puede editar su horario de tutorías en [PERFIL > Horario](PROFILE.Timetable).
+Se muestra el horario de tutorías del profesor. Cada profesor puede editar su horario de tutorías en [PERFIL > Horario](PROFILE.Timetable.es).
 
 ## Imprimir fichas
 
