@@ -1,3 +1,5 @@
+[**English**](SOCIAL.Profiles.en) | [Español](SOCIAL.Profiles.es)
+
 # View public profile
 
 In **SOCIAL > Profiles > Another user's profile** you can enter the @nickname of a user whose public profile you want to see. You can also reach this option by clicking on the photo of any user.
