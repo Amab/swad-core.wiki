@@ -8,7 +8,7 @@ The user public profile consists of:
 * Number of users followed by the user (**Following**) and number of users who follow him/her (**Followers**). Clicking on _Following_ or _Followers_ you can see the respective users
 * User's **timeline**
 
-User profile will be shown depending on the privacy chosen by the user in [PROFILE > Preferences > Privacy > Public profile](PROFILE.Preferences#privacy). There are four options of privacy:
+User profile will be shown depending on the privacy chosen by the user in [PROFILE > Preferences > Privacy > Public profile](PROFILE.Preferences.en#privacy). There are four options of privacy:
 
 * **User**: visible for him/her and his/her teachers / his/her students
 * **Course**: visible for users with whom he/she shares courses
@@ -17,7 +17,7 @@ User profile will be shown depending on the privacy chosen by the user in [PROFI
 
 # Follow users
 
-To **follow** a particular user you have to access to his/her public profile by clicking on his/her photo or writing his/her @nickname in **SOCIAL > Profiles > Another user's profile**, provided that the user has given permission to you to see his/her profile, according to his/her privacy level chosen in [PROFILE > Preferences > Privacy > Public Profile](PROFILE.Preferences#privacy).
+To **follow** a particular user you have to access to his/her public profile by clicking on his/her photo or writing his/her @nickname in **SOCIAL > Profiles > Another user's profile**, provided that the user has given permission to you to see his/her profile, according to his/her privacy level chosen in [PROFILE > Preferences > Privacy > Public Profile](PROFILE.Preferences.en#privacy).
 
 If a user wants that any other user of the platform can follow him/her, he/she should set as privacy level one of the last two options: _system_ or _world_.
 
