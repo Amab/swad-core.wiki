@@ -33,7 +33,7 @@ En la esquina superior izquierda de cada ficha hay varios iconos para interactua
 * [Administrar usuario](USERS.Administration.es#administrar-un-usuario) (sólo si usted es un administrador del sistema)
 * Ver [código QR](USERS.Attendance.es) (sólo si usted es el invitado mostrado o un administrador del sistema)
 * Escribir un [mensaje](MESSAGES.Write.es)
-* [Seguir o dejar de seguir](SOCIAL.Profiles.es) (si usted no es el invitado mostrado)
+* [Seguir o dejar de seguir](SOCIAL.Profiles.es#seguir-usuarios) (si usted no es el invitado mostrado)
 
 ## Imprimir fichas
 
