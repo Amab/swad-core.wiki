@@ -35,7 +35,7 @@ Estos son todos los roles disponibles:
 
 Las funcionalidades de la plataforma SWAD están organizadas en varios grupos o **pestañas**.
 
-Cada una de las pestañas contiene varias funcionalidades u **opciones**, descritas más abajo. Las opciones de una pestaña se organizan como un menú con iconos y texto, que pueden mostrarse en una fila en la parte superior de la pestaña o en una columna en la parte izquierda de la pestaña, dependiendo de sus [preferencias](PROFILE.Preferences#menu).
+Cada una de las pestañas contiene varias funcionalidades u **opciones**, descritas más abajo. Las opciones de una pestaña se organizan como un menú con iconos y texto, que pueden mostrarse en una fila en la parte superior de la pestaña o en una columna en la parte izquierda de la pestaña, dependiendo de sus [preferencias](PROFILE.Preferences.es#menu).
 
 Para llegar a una opción, debe pulsar en la pestaña correspondiente y después en la opción.
 
@@ -94,7 +94,7 @@ Gestión de centros de la institución seleccionada:
 * listado y edición de [centros](INSTITUTION.Centres.es) de la institución seleccionada
 * listado y edición de [departamentos](INSTITUTION.Departments.es) de la institución seleccionada
 * listado y edición de [lugares](INSTITUTION.Places.es) (sedes o campus) de la institución seleccionada
-* listado y edición de [días festivos](INSTITUTION.Holidays.es) in the places de la institución seleccionada
+* listado y edición de [días festivos](INSTITUTION.Holidays.es) en los lugares/sedes de la institución seleccionada
 * [calendario](Calendar.es) académico
 
 ## CENTRO
@@ -104,7 +104,7 @@ Gestión de titulaciones del centro seleccionado:
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](CENTRE.Information.es) sobre el centro seleccionado
 * listado y edición de [tipos de titulación](CENTRE.DegreeTypes.es)
-* listado y edición de [titulaciones](CENTRE.Degrees) del centro seleccionado
+* listado y edición de [titulaciones](CENTRE.Degrees.es) del centro seleccionado
 * [calendario](Calendar.es) académico
 
 ## TITULACIÓN
@@ -135,9 +135,9 @@ Información y documentación de la asignatura seleccionada:
 Evaluación de estudiantes de la asignatura seleccionada:
 
 * información del [sistema de evaluación](ASSESSMENT.System.es)
-* [actividades](ASSESSMENT.Assignments)
-* [tests de autoevaluación](ASSESSMENT.Tests)
-* [convocatorias de examen](ASSESSMENT.Announcements)
+* [actividades](ASSESSMENT.Assignments.es)
+* [tests de autoevaluación](ASSESSMENT.Tests.es)
+* [convocatorias de examen](ASSESSMENT.Announcements.es)
 * [ficha del estudiante en la asignatura](USERS.Students.es#ficha-de-la-asignatura)
 
 ## ARCHIVOS
@@ -208,7 +208,7 @@ Estadísticas y monitorización de accesos:
     * listado detallado de accesos
 * [estadísticas de acceso globales](STATS.Visits.es#accesos-globales)
     * por usuario, fecha, hora, acción, titulación, asignatura,...
-    * [últimos clics en tiempo real](USERS.Connected#last-clicks)
+    * [últimos clics en tiempo real](USERS.Connected.es#last-clicks)
 * [informe de uso](STATS.Report.es)
 * [acciones frecuentes](STATS.Frequent.es)
 
