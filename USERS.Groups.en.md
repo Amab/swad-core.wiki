@@ -8,7 +8,7 @@ If the current course has groups, in all the options where students are listed y
 
 The options where you can change the group selection are:
 * [ASSESSMENT > Tests > Test results](ASSESSMENT.Tests.en#test-results)
-* [FILES > Homework](FILES.Homework.en)
+* [FILES > Homework](FILES.Homework.en#for-teachers)
 * [USERS > Students](USERS.Students.en)
 * [USERS > Attendance](USERS.Attendance.en) > Show one event
 * [USERS > Attendance > List attendance](USERS.Attendance.en#attendance-list)
