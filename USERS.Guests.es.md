@@ -28,12 +28,12 @@ Al pulsar en _Mostrar fichas_, se muestra un listado con las fichas de todos los
 
 En la esquina superior izquierda de cada ficha hay varios iconos para interactuar con el invitado::
 
-* Ver [perfil público](SOCIAL.Profiles#view-public-profile)
+* Ver [perfil público](SOCIAL.Profiles.es#ver-perfil-p%C3%BAblico)
 * Ver [agenda pública](PROFILE.Agenda.es#agenda-p%C3%BAblica)
-* [Administrar usuario](USERS.Administration#administer-one-user) (sólo si usted es un administrador del sistema)
-* Ver [código QR](USERS.Attendance) (sólo si usted es el invitado mostrado o un administrador del sistema)
-* Escribir un [mensaje](MESSAGES.Write)
-* [Seguir o dejar de seguir](SOCIAL.Profiles) (si usted no es el invitado mostrado)
+* [Administrar usuario](USERS.Administration.es#administrar-un-usuario) (sólo si usted es un administrador del sistema)
+* Ver [código QR](USERS.Attendance.es) (sólo si usted es el invitado mostrado o un administrador del sistema)
+* Escribir un [mensaje](MESSAGES.Write.es)
+* [Seguir o dejar de seguir](SOCIAL.Profiles.es) (si usted no es el invitado mostrado)
 
 ## Imprimir fichas
 
