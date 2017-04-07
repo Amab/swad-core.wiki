@@ -58,9 +58,9 @@ La opción **PERFIL > Cuenta** muestra una lista con las siguientes filas que le
 
 Por favor, rellene sus ID. Se trata de un dato **opcional**, pero se recomienda que lo rellene porque facilita:
 
-* el proceso de [inscripción](USERS.SignUp) de usuarios en asignaturas
+* el proceso de [inscripción](USERS.SignUp.es) de usuarios en asignaturas
     * Muchos profesores suelen inscribir estudiantes en sus asignaturas usando una lista con los ID de dichos estudiantes.
-* la [consulta de calificaciones](ASSESSMENT.Marks)
-    * Un estudiante sólo podrá ver sus calificaciones individualizadas en [EVALUACIÓN > Calificaciones](ASSESSMENT.Marks) si ha rellenado su ID y el profesor ha confirmado ese ID.
+* la [consulta de calificaciones](FILES.Marks.es)
+    * Un estudiante sólo podrá ver sus calificaciones individualizadas en [ARCHIVOS > Calificaciones](FILES.Marks.es) si ha rellenado su ID y el profesor ha confirmado ese ID.
 
 Si existen varias versiones de su ID (por ejemplo con o sin letra al final), por favor indique todas las versiones.
