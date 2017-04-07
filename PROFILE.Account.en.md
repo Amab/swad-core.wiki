@@ -60,7 +60,7 @@ Please fill in your IDs. It is an **optional** data, but it is recommended that 
 
 * [registration](USERS.SignUp.en) process of users in courses
     * Some teachers often enrol students in their courses using a list of IDs.
-* [consulting marks](ASSESSMENT.Marks.en)
-    * A student will only be able to check his/her individualized marks in [ASSESSMENT > Marks](ASSESSMENT.Marks.en) if he/she have filled in his/her ID and a teacher has confirmed that ID.
+* [consulting marks](FILES.Marks.en)
+    * A student will only be able to check his/her individualized marks in [FILES > Marks](FILES.Marks.en) if he/she have filled in his/her ID and a teacher has confirmed that ID.
 
 If there are multiple versions of your ID (eg. with or without letter at the end), please write out all versions.
