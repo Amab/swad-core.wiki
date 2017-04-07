@@ -1,3 +1,5 @@
+[English](INSTITUTION.Holidays.en) | [**Español**](INSTITUTION.Holidays.es)
+
 # Festivos
 
 El icono **Días festivos** situado en la esquina superior izquierda del calendario de la institución ([**INSTITUCIÓN > Calendario**](INSTITUTION.Calendar.es)) permite ver las festividades de la [institución](INSTITUTION.Information.es) seleccionada. Una festividad puede ser:
