@@ -7,9 +7,9 @@ La opción **PERFIL > Sesión** le permite:
 
 ## Rol
 
-Un usuario puede estar identificado con distintos [roles](User-guide.es#roles).
+Un usuario puede estar identificado con distintos [roles](UserGuide.es#roles).
 
-Si usted no es un [administrador](USERS.Administrators.es) en el lugar actual de la [jerarquía](User-guide.es#organizaci%C3%B3n-jer%C3%A1rquica), no podrá cambiar su rol, y sólo se le informará de su rol actual.
+Si usted no es un [administrador](USERS.Administrators.es) en el lugar actual de la [jerarquía](UserGuide.es#organizaci%C3%B3n-jer%C3%A1rquica), no podrá cambiar su rol, y sólo se le informará de su rol actual.
 
 Si, por el contrario, usted puede elegir entre varios roles (por ejemplo, _profesor_ o _administrador de titulación_), aparecerá una lista desplegable con cada uno de los roles disponibles y usted podrá elegir uno de ellos.
 
