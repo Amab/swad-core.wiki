@@ -1,3 +1,5 @@
+[**English**](INSTITUTION.Centres.en) | [Español](INSTITUTION.Centres.es)
+
 # List of centres
 
 The **INSTITUTION > Centres** displays a list of all centres in the selected institution. A centre is a faculty, school, college, division or building. By default, the list is sorted by the number of users claiming to belong to each centre, from highest to lowest, and may also be sorted by centre name.
