@@ -1,3 +1,5 @@
+[English](CENTRE.Information.en) | [**Español**](CENTRE.Information.es)
+
 # Información sobre el centro
 
 La opción **CENTRO > Información** muestra una tabla con información básica sobre el centro seleccionado, generada automáticamente, con los siguientes elementos:
