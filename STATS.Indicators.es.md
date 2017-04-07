@@ -1,3 +1,5 @@
+[English](STATS.Indicators.en) | [**Español**](STATS.Indicators.es)
+
 # Indicadores de asignaturas
 
 La opción **ESTADÍSTICAS > Indicadores** muestra información sobre el grado de cumplimiento de ciertos indicadores de calidad por parte de las asignaturas alojadas en la plataforma. En [ASIGNATURA > Información](COURSE.Information) hay un enlace a los indicadores que cumple la asignatura actual.
