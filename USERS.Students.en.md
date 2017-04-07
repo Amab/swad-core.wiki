@@ -47,7 +47,7 @@ In the upper left corner of each record card there are a series of icons for int
 * View [attendance](USERS.Attendance.en)
 * View [QR code](USERS.Attendance.en) (only if you are the student shown, teacher in the current course or administrator)
 * Write a [message](MESSAGES.Write.en)
-* [Follow or unfollow](SOCIAL.Profiles.en) (only if you are not the student shown)
+* [Follow or unfollow](SOCIAL.Profiles.en#follow-users) (only if you are not the student shown)
 
 ### Course record card
 
