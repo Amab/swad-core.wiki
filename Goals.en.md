@@ -1,3 +1,5 @@
+[**English**](Goals.en) | [Español](Goals.es)
+
 # Goals
 
 The objectives addressed in the development of the platform SWAD can be specified depending on its potential beneficiaries:
