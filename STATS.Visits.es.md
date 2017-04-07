@@ -1,3 +1,5 @@
+[English](STATS.Visits.en) | [**Español**](STATS.Visits.es)
+
 # Accesos
 
 La opción **ESTADÍSTICAS > Accesos** permite visualizar estadísticas de los [accesos globales](#accesos-globales) o los [accesos a la asignatura actual](#accesos-a-la-asignatura).
