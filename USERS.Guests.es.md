@@ -1,3 +1,5 @@
+[English](USERS.Guests.en) | [**Español**](USERS.Guests.es)
+
 # Invitados
 
 La opción **[USUARIOS > Otros](USERS.Others.es) > Invitados** muestra el listado de invitados (usuarios con cuenta en la plataforma, pero no inscritos en ninguna asignatura) en el ámbito actual. Sólo los administradores del sistema pueden listar los invitados.
