@@ -1,3 +1,5 @@
+[English](PROFILE.Account.en) | [**Español**](PROFILE.Account.es)
+
 # Cuenta de usuario
 
 Si usted no está identificado, la opción **PERFIL > Cuenta** le permite [crear una nueva cuenta](PROFILE.SignUp.es).
