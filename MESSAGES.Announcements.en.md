@@ -1,3 +1,5 @@
+[**English**](MESSAGES.Announcements.en) | [Español](MESSAGES.Announcements.es)
+
 # Announcements
 
 The **MESSAGES > Announcements** option allows system administrators to publish global announcements, which are displayed:
