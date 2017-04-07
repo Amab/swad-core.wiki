@@ -1,3 +1,5 @@
+[English](PROFILE.Timetable.en) | [**Español**](PROFILE.Timetable.es)
+
 # Horario
 
 A través de la opción **PERFIL > Horario**, puede ver en una única tabla el **horario de todas las asignaturas en las que está inscrito**. La tabla permite hasta tres asignaturas simultáneas a la misma hora del mismo día. Si hay más de tres asignaturas simultáneas, no es posible mostrarlas todas.
