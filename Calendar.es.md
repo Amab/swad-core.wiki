@@ -1,3 +1,5 @@
+[English](Calendar.en) | [**Español**](Calendar.es)
+
 # Calendario
 
 Las opciones **PLATAFORMA > Calendario**, **PAÍS > Calendario**, **INSTITUCIÓN > Calendario**, **CENTRO > Calendario**, **TITULACIÓN > Calendario** y **ASIGNATURA > Calendario** muestran un calendario con varios meses alrededor de la fecha actual. La fecha actual se muestra en verde en la versión normal (no así en la [versión imprimible](#imprimir)). Si ha seleccionado una institución, un centro, una titulación o una asignatura, los domingos y los días festivos configurados en [INSTITUCIÓN > Centros > Festivos](INSTITUTION.Holidays.es) se muestran en rojo.
