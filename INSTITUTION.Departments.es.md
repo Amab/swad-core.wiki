@@ -1,3 +1,5 @@
+[English](INSTITUTION.Departments.en) | [**Español**](INSTITUTION.Departments.es)
+
 # Departamentos
 
 La opción **INSTITUCIÓN > Departamentos** lista los departamentos de la [institución](INSTITUTION.Information.es) seleccionada y el número de [profesores](USERS.Teachers.es) en cada departamento. Un departamento puede ser una división académica de la institución constituida por un grupo de profesores y dedicada a una disciplina académica particular (por ejemplo un [departamento universitario](https://en.wikipedia.org/wiki/Academic_department)).
