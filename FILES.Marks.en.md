@@ -1,3 +1,5 @@
+[**English**](FILES.Marks.en) | [Español](FILES.Marks.es)
+
 # Individualized consultation of marks
 
 The most usual way to inform students of their marks/grades is the publication of lists of marks. This action may violate the principle of privacy by making public personal data of students. SWAD solves this problem by allowing **exclusive access of each student to his/her grades**. Although the teacher sends a file to the server with the grades of all students in a course or group, a student can only see his/her grades.
