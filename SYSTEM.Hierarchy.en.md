@@ -1,3 +1,5 @@
+[**English**](SYSTEM.Hierarchy.en) | [Español](SYSTEM.Hierarchy.es)
+
 # Pending
 
 System administrators can visit **SYSTEM > Hierarchy** to check for:
