@@ -1,3 +1,5 @@
+[**English**](UserGuide.en) - [Español](UserGuide.es)
+
 # SWAD user guide
 
 ## Hierarchical organization
