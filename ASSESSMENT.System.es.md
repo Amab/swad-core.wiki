@@ -1,3 +1,5 @@
+[English](ASSESSMENT.System.en) | [**Español**](ASSESSMENT.System.es)
+
 # Información sobre el sistema de evaluación
 
 La opción **EVALUACIÓN > Sistema** muestra información sobre el sistema de evaluación usado en la asignatura seleccionada, editable por los profesores de la asignatura. Los profesores pueden forzar a los estudiantes a leer esta información activando el selector o _checkbox_ _Obligar a los estudiantes a leer esta información_.
