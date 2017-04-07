@@ -1,3 +1,5 @@
+[**English**](COURSE.Timetable.en) | [Español](COURSE.Timetable.es)
+
 # Class timetable
 
 By means of **COURSE > Timetable** option, you can see in a table the **schedule of the selected course**. The table allows up to three simultaneous classes at the same time on the same day.
