@@ -1,3 +1,5 @@
+[**English**](STATS.Figures.en) | [Español](STATS.Figures.es)
+
 # Figures (system utilization)
 
 This option calculates and displays some figures about the current use of the platform.
