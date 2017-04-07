@@ -1,3 +1,5 @@
+[English](DEGREE.Information.en) | [**Español**](DEGREE.Information.es)
+
 # Información sobre la titulación
 
 La opción **TITULACIÓN > Información** muestra una tabla con información básica sobre la titulación seleccionada, generada automáticamente, con los siguientes elementos:
