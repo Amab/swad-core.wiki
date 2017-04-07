@@ -1,3 +1,5 @@
+[**English**](FILES.Documents.en) | [Español](FILES.Documents.es)
+
 # Documents
 
 Depending on the scope (institution, centre, degree or course), the **FILES > Documents** option is used to host the following documents:
