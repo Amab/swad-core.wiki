@@ -1,3 +1,5 @@
+[**English**](MESSAGES.Email.en) | [Español](MESSAGES.Email.es)
+
 # Email to students
 
 The option **MESSAGES > Email** displays a list of the email addresses of the students of the course (or the students of [the selected groups](USERS.Groups.en)) separated by commas, in order to compose an email message using an [external email client](https://en.wikipedia.org/wiki/Email_client).
