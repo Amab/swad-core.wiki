@@ -1,3 +1,5 @@
+[English](INSTITUTION.Information.en) | [**Español**](INSTITUTION.Information.es)
+
 # Información sobre la institución
 
 La opción **INSTITUCIÓN > Información** muestra una tabla con información básica sobre la institución seleccionada, generada automáticamente, con los siguientes elementos:
