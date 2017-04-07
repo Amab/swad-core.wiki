@@ -1,3 +1,5 @@
+[English](USERS.Students.en) | [**Español**](USERS.Students.es)
+
 # Estudiantes
 
 La opción **USUARIOS > Estudiantes** muestra un listado de los estudiantes de la asignatura actual (o de otro ámbito si usted está [identificado/a como administrador/a](PROFILE.Session#role)).
