@@ -1,3 +1,5 @@
+[English](DEGREE.Courses.en) | [**Español**](DEGREE.Courses.es)
+
 # Asignaturas de la titulación actual
 
 ## Listado de asignaturas
