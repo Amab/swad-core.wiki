@@ -11,7 +11,7 @@ Only system administrators can edit global announcements.
 To **create** a new announcement, you must click on the icon _New announcement_ (plus sign) in the upper left corner, or on the button _New announcement_ at the bottom of the box. A form appears with the following fields:
 * **Subject**: a title line for the announcement
 * **Message**: a text area to write the content of the announcement
-* **Users**: checkboxes to select the user [roles](User-guide.en#roles) who will see the announcement:
+* **Users**: checkboxes to select the user [roles](UserGuide.en#roles) who will see the announcement:
     * unknown
     * guests
     * students
