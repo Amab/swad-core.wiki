@@ -1,3 +1,5 @@
+[**English**](USERS.Students.en) | [Español](USERS.Students.es)
+
 # Students
 
 The **USERS > Students** option displays the list of students in the current course (or another scope if you are [logged in as administrator](PROFILE.Session.en#role)).
