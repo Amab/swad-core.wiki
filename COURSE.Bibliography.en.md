@@ -1,3 +1,5 @@
+[**English**](COURSE.Bibliography.en) | [Español](COURSE.Bibliography.es)
+
 # Bibliography
 
 The **COURSE > Bibliography** option displays information about the bibliography used in the selected course, editable by teachers. Teachers can force students to read this information by checking the _Force students to read this information_ checkbox.
