@@ -12,7 +12,7 @@ Si usted está identificado, la opción **PERFIL > Cuenta** muestra, y le permit
 
 ## Contraseña
 
-Si desea cambiar su contraseña, pulse en el enlace [_Cambiar contraseña_](PROFILE.Password) dentro de **PERFIL > Cuenta**.
+Si desea cambiar su contraseña, pulse en el enlace [_Cambiar contraseña_](PROFILE.Password.es) dentro de **PERFIL > Cuenta**.
 
 ## Apodo
 
