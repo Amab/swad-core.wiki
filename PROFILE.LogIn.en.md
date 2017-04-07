@@ -29,4 +29,4 @@ Just when you log in, if your email is not confirmed, you will see a message ask
 
 Once logged in, you can select one of your courses by the drop-down menu at the top center of the page.
 
-Before your name, at the top right of the page, your [role](User-guide.en#roles) appears. In case it is possible for a user to be identified using different [roles](User-guide.en#roles), for example teacher or administrator of degree, before your name a selector appears that allows you to change your role.
+Before your name, at the top right of the page, your [role](PROFILE.Session.en#role) appears. In case it is possible for a user to be identified using different [roles](UserGuide.en#roles), for example teacher or administrator of degree, before your name a selector appears that allows you to change your role.
