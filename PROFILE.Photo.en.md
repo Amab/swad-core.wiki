@@ -2,7 +2,7 @@
 
 ## How to upload, change or delete your photo
 
-To change your photo, go to [PROFILE > Record](PROFILE.Record), and then click on _Upload photo_ if you do not have a photo in SWAD or _Change photo_ if you already have one.
+To change your photo, go to [PROFILE > Record](PROFILE.Record.en), and then click on _Upload photo_ if you do not have a photo in SWAD or _Change photo_ if you already have one.
 
 A form will appear to upload or delete your photo.
 * To **upload** your photo, click on _Browse_ button. You can send a file with an image in [JPEG](https://en.wikipedia.org/wiki/JPEG) format. The image must contain at least one face in vertical and frontal position, and the background must be white or very light.
@@ -17,8 +17,8 @@ A form will appear to upload or delete your photo.
 ## Privacy of your photo
 
 To change the privacy of your photo, go to one of these options:
-* [PROFILE > Record > _Upload/Change photo_ > Privacy](PROFILE.Record)
-* [PROFILE > Preferences > Privacy](PROFILE.Preferences#privacy)
+* [PROFILE > Record > _Upload/Change photo_ > Privacy](PROFILE.Record.en)
+* [PROFILE > Preferences > Privacy](PROFILE.Preferences.en#privacy)
 
 You can select one of the following privacy options:
 * _User_: Visible by you and your teachers / your students
