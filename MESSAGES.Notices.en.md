@@ -1,3 +1,5 @@
+[**English**](MESSAGES.Notices.en) | [Español](MESSAGES.Notices.es)
+
 # Notices
 
 Notices are public yellow notes that [teachers](USERS.Teachers.en) publish in their courses with information of interest for students or for anyone visiting the course.
