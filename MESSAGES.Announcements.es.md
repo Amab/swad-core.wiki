@@ -11,7 +11,7 @@ Sólo los administradores del sistema pueden editar los anuncios globales.
 Para **crear** un nuevo anuncio pulse en el icono _Nuevo anuncio_ (signo más) de la esquina superior izquierda, o en el botón _Nuevo anuncio_ de la parte inferior del recuadro. Aparecerá un formulario con los siguientes campos:
 * **Asunto**: una línea de título para el anuncio
 * **Mensaje**: un área de texto para escribir el contenido del anuncio
-* **Usuarios**: selectores (_checkboxes_) para seleccionar los [roles](User-guide.es#roles) de los usuarios a los que se les mostrará el anuncio:
+* **Usuarios**: selectores (_checkboxes_) para seleccionar los [roles](UserGuide.es#roles) de los usuarios a los que se les mostrará el anuncio:
     * desconocidos
     * invitados
     * estudiantes
