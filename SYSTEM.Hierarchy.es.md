@@ -1,3 +1,5 @@
+[English](SYSTEM.Hierarchy.en) | [**Español**](SYSTEM.Hierarchy.es)
+
 # Pendientes
 
 Los administradores del sistema pueden visitar **PLATAFORMA > Jerarquía** para comprobar:
