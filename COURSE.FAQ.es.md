@@ -1,3 +1,5 @@
+[English](COURSE.FAQ.en) | [**Español**](COURSE.FAQ.es)
+
 # FAQ (preguntas frecuentemente formuladas) sobre la asignatura
 
 La opción **ASIGNATURA > FAQ** muestra una lista FAQ (Frequently Asked Questions, _preguntas frecuentemente formuladas_ en español) sobre la asignatura seleccionada, editable por los profesores de la asignatura. Los profesores pueden forzar a los estudiantes a leer esta información activando el selector o _checkbox_ _Obligar a los estudiantes a leer esta información_.
