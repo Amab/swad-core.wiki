@@ -14,7 +14,7 @@ Si usted es un **profesor** en la asignatura, la opción **ARCHIVOS > Trabajos**
 
 ### Seleccionar grupos
 
-Si se han creado [**grupos**](COURSE.Groups.es) en la asignatura actual, se muestra un recuadro para seleccionar los grupos de estudiantes cuyos trabajos desee ver. Por omisión se seleccionan los grupos a los que usted pertenece. Si cambia esta selección, tiene que pulsar después en el enlace _Actualizar estudiantes_ para actualizar el listado de estudiantes que se muestra debajo.
+Si se han creado [**grupos**](USERS.Groups.es) en la asignatura actual, se muestra un recuadro para seleccionar los grupos de estudiantes cuyos trabajos desee ver. Por omisión se seleccionan los grupos a los que usted pertenece. Si cambia esta selección, tiene que pulsar después en el enlace _Actualizar estudiantes_ para actualizar el listado de estudiantes que se muestra debajo.
 
 ### Listado de estudiantes
 
