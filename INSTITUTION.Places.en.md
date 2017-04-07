@@ -1,3 +1,5 @@
+[**English**](INSTITUTION.Places.en) | [Español](INSTITUTION.Places.es)
+
 # Places
 
 To reach this option you have to go to [**INSTITUTION > Centres**](INSTITUTION.Centres.en) and click on the icon _Places_ (symbol of location in a map) located in the upper left corner of the _Centres_ box.
