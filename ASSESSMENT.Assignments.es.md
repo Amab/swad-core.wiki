@@ -1,3 +1,5 @@
+[English](ASSESSMENT.Assignments.en) | [**Español**](ASSESSMENT.Assignments.es)
+
 # Actividades
 
 En la opción **EVALUACIÓN > Actividades** los profesores pueden crear actividades para los estudiantes.
