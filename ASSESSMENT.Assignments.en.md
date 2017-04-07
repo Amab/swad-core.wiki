@@ -1,3 +1,5 @@
+[**English**](ASSESSMENT.Assignments.en) | [Español](ASSESSMENT.Assignments.es)
+
 # Assignments
 
 In **ASSESSMENT > Assignments** teachers can create assignments for students.
