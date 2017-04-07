@@ -2,7 +2,7 @@
 
 Cada estudiante o profesor tiene una zona de almacenamiento privado temporal o disco personal virtual en **PERFIL > Maletín**. Los invitados no pueden escribir en el maletín.
 
-Dependiendo de su [rol](User-guide.es#roles), usted podrá copiar-pegar a/desde:
+Dependiendo de su [rol](PROFILE.Session.es#rol), usted podrá copiar-pegar a/desde:
 * [ARCHIVOS > Documentos](FILES.Documents.es) (institución)
 * [ARCHIVOS > Compartidos](FILES.Shared.es) (institución)
 * [ARCHIVOS > Documentos](FILES.Documents.es) (centro)
