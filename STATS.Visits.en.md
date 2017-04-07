@@ -1,3 +1,5 @@
+[**English**](STATS.Visits.en) | [Español](STATS.Visits.es)
+
 # Visits
 
 The **STATS > Visits** option allows you to display statistics of [global visits](#global-visits) or [current course visits](#visits-to-course).
