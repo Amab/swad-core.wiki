@@ -1,3 +1,5 @@
+[**English**](INSTITUTION.Holidays.en) | [Español](INSTITUTION.Holidays.es)
+
 # Holidays
 
 The **Holidays** icon at the upper left corner of the institution calendar ([**INSTITUTION > Calendar**](INSTITUTION.Calendar.en)) allows you to view the holidays of the selected [institution](INSTITUTION.Information.en). A holiday may be:
