@@ -3,7 +3,7 @@
 ## For students
 
 If you are a **student** in the course, the option **FILES > Homework** will allow you to upload your works to these two areas:
-* **Assignments area**. This first zone of files called _Assignments_ will allow you to upload files in the automatically created folders for each of the assignments that teachers have created in [ASSESSMENT > Assignments](ASSESSMENT.Assignments) with the upload option enabled, as long as the current date is within the range specified by the teacher for the assignment (the range of dates will be displayed in green).
+* **Assignments area**. This first zone of files called _Assignments_ will allow you to upload files in the automatically created folders for each of the assignments that teachers have created in [ASSESSMENT > Assignments](ASSESSMENT.Assignments.en) with the upload option enabled, as long as the current date is within the range specified by the teacher for the assignment (the range of dates will be displayed in green).
 * **Homework area**. This second zone of files called _Homework_ will allow you to upload files at any time, regardless of deadlines.
 
 ## For teachers
@@ -12,7 +12,7 @@ If you are a **teacher** in the course, the option **FILES > Homework** will all
 
 ### Select groups
 
-If [**groups**](COURSE.Groups) have been created in the current course, a box is displayed to select the groups of students whose homework you want to see. By default the groups to which you belong are selected. If you change this selection, you have to click on the link _Update students_ to update the list of students to be shown below.
+If [**groups**](COURSE.Groups.en) have been created in the current course, a box is displayed to select the groups of students whose homework you want to see. By default the groups to which you belong are selected. If you change this selection, you have to click on the link _Update students_ to update the list of students to be shown below.
 
 ### List of students
 
@@ -33,7 +33,7 @@ If you click on the button **View homework**, the homework of all the selected s
 After clicking on _View homework_, a list with the selected students will be displayed. For each student it is shown:
 
 * **Personal data**. Student's photo, ID, name and email.
-* **Assignments area**. Works uploaded by the student to the folders associated with the assignments created by teachers in [ASSESSMENT > Assignments](ASSESSMENT.Assignments) taking into account deadlines.
+* **Assignments area**. Works uploaded by the student to the folders associated with the assignments created by teachers in [ASSESSMENT > Assignments](ASSESSMENT.Assignments.en) taking into account deadlines.
 * **Homework area**. Works uploaded by the student without regard to deadlines.
 
 ### ZIP file
