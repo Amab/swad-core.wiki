@@ -62,19 +62,19 @@ This option displays a table with the top 100 users (one row per user) ranked by
 * Clicks: total number of clicks
 * Clicks per day: average number of clicks per day
 * Downloads: total number of file downloads
-* [Forums](SOCIAL.Forums): total number of posts in forums
-* [Messages](MESSAGES.Sent): total number of messages to users
-* [Followers](SOCIAL.Profiles): number of users who follow that user
+* [Forums](SOCIAL.Forums.en): total number of posts in forums
+* [Messages](MESSAGES.Sent.en): total number of messages to users
+* [Followers](SOCIAL.Profiles.en): number of users who follow that user
 
 ## Hierarchy
 
 This option displays a table with the following rows:
 
-* [Countries](SYSTEM.Countries)
-* [Institutions](COUNTRY.Institutions)
-* [Centres](INSTITUTION.Centres)
-* [Degrees](CENTRE.Degrees)
-* [Courses](DEGREE.Courses)
+* [Countries](SYSTEM.Countries.en)
+* [Institutions](COUNTRY.Institutions.en)
+* [Centres](INSTITUTION.Centres.en)
+* [Degrees](CENTRE.Degrees.en)
+* [Courses](DEGREE.Courses.en)
 
 and the following columns:
 
@@ -88,7 +88,7 @@ and the following columns:
 
 ## Institutions
 
-Lists of [institutions](COUNTRY.Institutions) ordered according to several criteria:
+Lists of [institutions](COUNTRY.Institutions.en) ordered according to several criteria:
 
 * by number of centres
 * by number of degrees
@@ -104,7 +104,7 @@ You can choose the format of listings between:
 
 ## Types of degree
 
-List of [types of degree](CENTRE.DegreeTypes) and number of degrees for each type, ordered according to two criteria:
+List of [types of degree](CENTRE.DegreeTypes.en) and number of degrees for each type, ordered according to two criteria:
 
 * by type of degree
 * by number of degrees
@@ -113,16 +113,16 @@ List of [types of degree](CENTRE.DegreeTypes) and number of degrees for each typ
 
 This option displays a table with information about folders and files for each type of file zone. The table contains one row for each of the file zones:
 
-* [Documents](COURSE.Documents) (courses)
-* [Documents](COURSE.Documents) (groups)
-* [Private](COURSE.Private) (courses)
-* [Private](COURSE.Private) (groups)
-* [Shared](COURSE.Shared) (courses)
-* [Shared](COURSE.Shared) (groups)
-* [Marks](ASSESSMENT.Marks) (courses)
-* [Marks](ASSESSMENT.Marks) (groups)
-* [Assignments](ASSESSMENT.Homework)
-* [Homework](ASSESSMENT.Homework)
+* [Documents](FILES.Documents.en) (courses)
+* [Documents](FILES.Documents.en) (groups)
+* [Private](FILES.Private.en) (courses)
+* [Private](FILES.Private.en) (groups)
+* [Shared](FILES.Shared.en) (courses)
+* [Shared](FILES.Shared.en) (groups)
+* [Marks](FILES.Marks.en) (courses)
+* [Marks](FILES.Marks.en) (groups)
+* [Assignments](FILES.Homework.en)
+* [Homework](FILES.Homework.en)
 * Total size for courses
 
 and finally a row for the areas of private files:
@@ -156,7 +156,7 @@ For each of these areas the information is distributed in the following columns:
 
 ## Assignments
 
-Assignments are tasks and homework assigned by teachers to students in [ASSESSMENT > Assignments](ASSESSMENT.Assignments). This statistic displays the following information about assignments:
+Assignments are tasks and homework assigned by teachers to students in [ASSESSMENT > Assignments](ASSESSMENT.Assignments.en). This statistic displays the following information about assignments:
 
 * Total number of assignments
 * Number of courses with assignments
@@ -165,7 +165,7 @@ Assignments are tasks and homework assigned by teachers to students in [ASSESSME
 
 ## Tests
 
-This option displays a table with information about [test questions](ASSESSMENT.Tests) for each type of answers. The table contains one row for each type of answers:
+This option displays a table with information about [test questions](ASSESSMENT.Tests.en) for each type of answers. The table contains one row for each type of answers:
 
 * Integer number
 * Real number
@@ -190,7 +190,7 @@ For each type of answers the information is distributed in the following columns
 
 ## Timeline
 
-This statistic displays a table with information about [public activity in the timeline of the social network](SOCIAL.Timeline), distributed into the following columns:
+This statistic displays a table with information about [public activity in the timeline of the social network](SOCIAL.Timeline.en), distributed into the following columns:
 
 * Type of event
 * Number of social posts
@@ -201,8 +201,8 @@ This statistic displays a table with information about [public activity in the t
 and a row for each type of event published in the social timeline:
 
 * Unknown event
-* Public document file (intitution)
-* Public shared file (intitution)
+* Public document file (institution)
+* Public shared file (institution)
 * Public document file (centre)
 * Public shared file (centre)
 * Public document file (degree)
@@ -217,7 +217,7 @@ and a row for each type of event published in the social timeline:
 
 ## Followed / Followers
 
-This statistic displays a table with information about [users who follow other users](SOCIAL.Profiles), distributed on four rows:
+This statistic displays a table with information about [users who follow other users](SOCIAL.Profiles.en), distributed on four rows:
 
 * Followed
 * Followers
@@ -232,7 +232,7 @@ and three columns:
 
 ## Forums
 
-This statistic displays a table with information about [forums](SOCIAL.Forums), distributed into the following columns:
+This statistic displays a table with information about [forums](SOCIAL.Forums.en), distributed into the following columns:
 
 * Forums
 * Number of forums
@@ -261,19 +261,19 @@ and a row for each type of forum:
 
 ## Notifications
 
-This option displays a table with information about [notifications](MESSAGES.Notifications) sent by email. The table contains one row for each of the types of events that can cause notifications and a last row for the total of notifications.
+This option displays a table with information about [notifications](MESSAGES.Notifications.en) sent by email. The table contains one row for each of the types of events that can cause notifications and a last row for the total of notifications.
 
 The information for each event is distributed into the following columns:
 
 * Type of event
-* Number of users [who want to receive notifications by email](PROFILE.Preferences)
+* Number of users [who want to receive notifications by email](PROFILE.Preferences.en)
 * Percentage of users who want to receive notifications by email
 * Number of events sent in email notifications
 * Number of e-mails sent
 
 ## Notices
 
-[Notices](MESSAGES.Notices) are public yellow notes that teachers publish in their courses with information of interest for students or for anyone visiting the course. This statistic displays the following information about notices:
+[Notices](MESSAGES.Notices.en) are public yellow notes that teachers publish in their courses with information of interest for students or for anyone visiting the course. This statistic displays the following information about notices:
 
 * Number of active notices
 * Number of obsolete notices
@@ -285,8 +285,8 @@ The information for each event is distributed into the following columns:
 
 This statistic displays a table with two rows:
 
-* the first row for [sent messages](MESSAGES.Sent)
-* the second row for [received messages](MESSAGES.Received)
+* the first row for [sent messages](MESSAGES.Sent.en)
+* the second row for [received messages](MESSAGES.Received.en)
 
 The following information is shown in the five columns of the table:
 
@@ -298,7 +298,7 @@ The following information is shown in the five columns of the table:
 
 ## Surveys
 
-This statistic displays the following information about [surveys](STATS.Surveys):
+This statistic displays the following information about [surveys](STATS.Surveys.en):
 
 * Number of surveys
 * Number of courses with surveys
@@ -316,7 +316,7 @@ This statistic shows a table with a row for each web / social network and the fo
 
 ## Language
 
-For each [language](PROFILE.Preferences#language), this statistic displays information about:
+For each [language](PROFILE.Preferences.en#language), this statistic displays information about:
 
 * Language
 * Number of users who have chosen that language
@@ -324,7 +324,7 @@ For each [language](PROFILE.Preferences#language), this statistic displays infor
 
 ## Icons
 
-For each [icon set](PROFILE.Preferences#icons), this statistic displays information about:
+For each [icon set](PROFILE.Preferences.en#icons), this statistic displays information about:
 
 * Icon set
 * Number of users who have chosen that icon set
@@ -332,7 +332,7 @@ For each [icon set](PROFILE.Preferences#icons), this statistic displays informat
 
 ## Menu
 
-For each [menu layout](PROFILE.Preferences#menu), this statistic displays information about:
+For each [menu layout](PROFILE.Preferences.en#menu), this statistic displays information about:
 
 * Menu layout (horizontal / vertical)
 * Number of users who have chosen that menu layout
@@ -340,7 +340,7 @@ For each [menu layout](PROFILE.Preferences#menu), this statistic displays inform
 
 ## Calendar
 
-For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences#calendar), information is displayed about:
+For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences.en#calendar), information is displayed about:
 
 * Calendar (first day of the week: Monday / Sunday)
 * Number of users who have chosen that option
@@ -348,7 +348,7 @@ For each of the two options on the [first day of the week (Monday or Sunday)](PR
 
 ## Theme
 
-For each [theme (colours)](PROFILE.Preferences#theme), this statistic displays information about:
+For each [theme (colours)](PROFILE.Preferences.en#theme), this statistic displays information about:
 
 * Theme
 * Number of users who have chosen that theme
@@ -356,7 +356,7 @@ For each [theme (colours)](PROFILE.Preferences#theme), this statistic displays i
 
 ## Columns
 
-For each of the four [layouts of columns](PROFILE.Preferences#columns), this statistic displays information about:
+For each of the four [layouts of columns](PROFILE.Preferences.en#columns), this statistic displays information about:
 
 * Layout of columns
 * Number of users who have chosen that layout of columns
@@ -366,11 +366,10 @@ For each of the four [layouts of columns](PROFILE.Preferences#columns), this sta
 
 This statistic displays two tables with the privacy for:
 
-* [Users' photo](PROFILE.Photo)
-* [Public profile](SOCIAL.Profiles)
+* [Users' photo](PROFILE.Photo.en)
+* [Public profile](SOCIAL.Profiles.en)
 
-For each of [privacy options](PROFILE.Preferences#privacy), each table displays information about:
+For each of [privacy options](PROFILE.Preferences.en#privacy), each table displays information about:
 
 * Number of users who have chosen that privacy option
 * Percentage of users who have chosen that privacy option
-
