@@ -1,3 +1,5 @@
+[English](FILES.Marks.en) | [**Español**](FILES.Marks.es)
+
 # Consulta individualizada de calificaciones
 
 La forma más habitual de informar a los estudiantes sobre sus calificaciones es la publicación de listas de notas. Esta acción puede violar el principio de privacidad al hacer públicos datos personales de estudiantes. SWAD resuelve este problema permitiendo el **acceso exclusivo de cada estudiante a sus calificaciones**. Aunque el profesor envíe un archivo al servidor con las notas de todos los estudiantes en una asignatura o grupo, cada estudiante sólo puede ver sus calificaciones.
