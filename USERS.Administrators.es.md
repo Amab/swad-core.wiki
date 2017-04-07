@@ -1,3 +1,5 @@
+[English](USERS.Administrators.en) | [**Español**](USERS.Administrators.es)
+
 # Administradores
 
 En la opción **USUARIOS > Otros > Administradores** se muestra una lista de administradores, que incluye:
