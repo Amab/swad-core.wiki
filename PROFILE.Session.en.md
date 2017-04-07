@@ -7,9 +7,9 @@ The **PROFILE > Session** option allows you to:
 
 ## Role
 
-A user can be logged in with multiple [roles](User-guide.en#roles).
+A user can be logged in with multiple [roles](UserGuide.en#roles).
 
-If you are not an [administrator](USERS.Administrators.en) in the current place of the [hierarchy](User-guide.en#hierarchical-organization), you will not be able to change your role, and you will simply be informed of your current role.
+If you are not an [administrator](USERS.Administrators.en) in the current place of the [hierarchy](UserGuide.en#hierarchical-organization), you will not be able to change your role, and you will simply be informed of your current role.
 
 If, on the other hand, you can choose between several roles (for example, _teacher_ or _administrator of degree_), a drop-down list will appear with each of the roles and you can choose any one of them.
 
