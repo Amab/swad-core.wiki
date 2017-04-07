@@ -1,3 +1,5 @@
+[**English**](PROFILE.Password.en) | [Español](PROFILE.Password.es)
+
 # User password
 
 Although there are many functions of SWAD that can be accessed without being logged, to access all of them you must [enter](PROFILE.LogIn.en) with a user name and a password.
