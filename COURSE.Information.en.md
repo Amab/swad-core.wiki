@@ -1,3 +1,5 @@
+[**English**](COURSE.Information.en) | [Español](COURSE.Information.es)
+
 # Information about course
 
 The **COURSE > Information** option displays information about the selected course distributed in two boxes:
