@@ -2,11 +2,11 @@
 
 # Estudiantes
 
-La opción **USUARIOS > Estudiantes** muestra un listado de los estudiantes de la asignatura actual (o de otro ámbito si usted está [identificado/a como administrador/a](PROFILE.Session#role)).
+La opción **USUARIOS > Estudiantes** muestra un listado de los estudiantes de la asignatura actual (o de otro ámbito si usted está [identificado/a como administrador/a](PROFILE.Session.es#rol)).
 
 ## Seleccionar grupos
 
-Si se han creado [**grupos**](COURSE.Groups) en la asignatura actual, se muestra un recuadro para seleccionar los grupos de estudiantes que usted desea ver. Por omisión están seleccionados los grupos a los que usted pertenece. Si cambia esta selección, tendrá que pulsar en el enlace _Actualizar estudiantes_ para actualizar el listado de estudiantes mostrado debajo.
+Si se han creado [**grupos**](COURSE.Groups.es) en la asignatura actual, se muestra un recuadro para seleccionar los grupos de estudiantes que usted desea ver. Por omisión están seleccionados los grupos a los que usted pertenece. Si cambia esta selección, tendrá que pulsar en el enlace _Actualizar estudiantes_ para actualizar el listado de estudiantes mostrado debajo.
 
 ## Listado de estudiantes
 
@@ -37,17 +37,17 @@ Al pulsar en _Mostrar fichas_, se muestra un listado con las fichas de todos los
 
 En la esquina superior izquierda de cada ficha hay varios iconos para interactuar con el estudiante:
 
-* Editar [datos personales](PROFILE.Record) (sólo si usted es el estudiante mostrado)
-* Ver [perfil público](SOCIAL.Profiles#view-public-profile)
+* Editar [datos personales](PROFILE.Record.es) (sólo si usted es el estudiante mostrado)
+* Ver [perfil público](SOCIAL.Profiles.es#ver-perfil-p%C3%BAblico)
 * Ver ficha compartida y ficha personalizada para la asignatura
-* Ver [agenda pública](PROFILE.Agenda#public-agenda)
-* [Administrar usuario](USERS.Administration#administer-one-user) (sólo si usted es profesor en la asignatura actual o administrador)
-* Ver [actividades y otros trabajos](FILES.Homework#assignments-and-homework-area)
-* Ver [tests](ASSESSMENT.Tests)
-* Ver [asistencia](USERS.Attendance)
-* Ver [código QR](USERS.Attendance) (sólo si usted es el estudiante mostrado, profesor de la asignatura o administrador)
-* Escribir un [mensaje](MESSAGES.Write)
-* [Seguir o dejar de seguir](SOCIAL.Profiles) (si usted no es el estudiante mostrado)
+* Ver [agenda pública](PROFILE.Agenda.es#agenda-p%C3%BAblica)
+* [Administrar usuario](USERS.Administration.es#administrar-un-usuario) (sólo si usted es profesor en la asignatura actual o administrador)
+* Ver [actividades y otros trabajos](FILES.Homework.es#zonas-de-actividades-y-trabajos)
+* Ver [tests](ASSESSMENT.Tests.es)
+* Ver [asistencia](USERS.Attendance.es)
+* Ver [código QR](USERS.Attendance.es) (sólo si usted es el estudiante mostrado, profesor de la asignatura o administrador)
+* Escribir un [mensaje](MESSAGES.Write.es)
+* [Seguir o dejar de seguir](SOCIAL.Profiles.es) (si usted no es el estudiante mostrado)
 
 ### Ficha de la asignatura
 
