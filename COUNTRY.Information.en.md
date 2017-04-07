@@ -1,3 +1,5 @@
+[**English**](COUNTRY.Information.en) | [Español](COUNTRY.Information.es)
+
 # Information about country
 
 The **COUNTRY > Information** option displays a table with basic information about the selected country, automatically generated, with the following items:
