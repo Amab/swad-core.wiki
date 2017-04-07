@@ -1,3 +1,5 @@
+[English](MESSAGES.Received.en) | [**Español**](MESSAGES.Received.es)
+
 # Mensajes recibidos
 
 La opción **MENSAJES > Recibidos** lista los mensajes recibidos (todos o aquellos que pasan un [filtro](#filtro)) ordenados desde el más reciente al más antiguo y agrupados en páginas, con 10 mensajes por página.
