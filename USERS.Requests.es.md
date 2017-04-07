@@ -2,9 +2,9 @@
 
 # Solicitudes de inscripción
 
-Los [profesores](USERS.Teachers.es) y [administradores](USERS.Administrators) recibirán las [solicitudes de inscripción](USERS.SignUp.es) como [notificaciones](MESSAGES.Notifications).
+Los [profesores](USERS.Teachers.es) y [administradores](USERS.Administrators.es) recibirán las [solicitudes de inscripción](USERS.SignUp.es) como [notificaciones](MESSAGES.Notifications.es).
 
-Si su [rol actual](PROFILE.Session#role) es profesor o administrador, puede administrar dichas peticiones en **USUARIOS > Solicitudes**. Puede filtrar las solicitudes escogiendo:
+Si su [rol actual](PROFILE.Session.es#rol) es profesor o administrador, puede administrar dichas peticiones en **USUARIOS > Solicitudes**. Puede filtrar las solicitudes escogiendo:
 * El ámbito:
     * Plataforma
     * País
@@ -28,6 +28,6 @@ y dos botones:
 
 * **Inscribir**: botón verde, para aceptar la solicitud de inscripción
 
-    En este caso se mostrará la ficha del solicitante y un botón para confirmar la inscripción. Dependiendo de su [rol actual](PROFILE.Session#role) y del rol solicitado, usted tendrá permiso o no para cambiar el rol deseado.
+    En este caso se mostrará la ficha del solicitante y un botón para confirmar la inscripción. Dependiendo de su [rol actual](PROFILE.Session.es#rol) y del rol solicitado, usted tendrá permiso o no para cambiar el rol deseado.
 
 * **Rechazar**: botón rojo, para rechazar la inscripción
