@@ -1,3 +1,5 @@
+[English](ASSESSMENT.Tests.en) | [**Español**](ASSESSMENT.Tests.es)
+
 # Hacer un test
 
 La opción **EVALUACIÓN > Tests** genera y evalúa un examen de test con preguntas aleatorias tomadas de un banco de preguntas creado por los profesores de la asignatura. Este es uno de los servicios más valorado por los estudiantes, ya que les permite autoevaluarse y afrontar los exámenes con mayor confianza.
