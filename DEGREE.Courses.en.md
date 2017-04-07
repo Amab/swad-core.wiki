@@ -1,3 +1,5 @@
+[**English**](DEGREE.Courses.en) | [Español](DEGREE.Courses.es)
+
 # Courses in current degree
 
 ## List courses
