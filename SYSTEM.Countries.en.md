@@ -5,7 +5,7 @@ This option displays a list of all countries. By default, the list is sorted by 
 Each of the rows of the list contains the following columns:
 
 * **Country**: Map, name and [alphabetic code ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). By clicking on the header of this column ("Country") the list is sorted alphabetically by the name of the country.
-* **Users of the country**: users claiming to be from the country. You can select your country in [PROFILE > Record > Edit > Country](PROFILE.Record). By clicking on the header of this column ("Users of the country") the list is sorted by the number of users claiming to be from the country, from highest to lowest.
+* **Users of the country**: users claiming to be from the country. You can select your country in [PROFILE > Record > Edit > Country](PROFILE.Record.en). By clicking on the header of this column ("Users of the country") the list is sorted by the number of users claiming to be from the country, from highest to lowest.
 * **Institutions**: number of institutions in the country.
 * **Centres**: number of centres in the country (centres in the institutions of the country).
 * **Degrees**: number of degrees in the country (degrees in the centres of the country).
