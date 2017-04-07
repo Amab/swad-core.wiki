@@ -1,3 +1,5 @@
+[**English**](COURSE.FAQ.en) | [Español](COURSE.FAQ.es)
+
 # Course FAQ (Frequently Asked Questions)
 
 The **COURSE > FAQ** option displays a FAQ (Frequently Asked Questions) list for the selected course, editable by teachers. Teachers can force students to read this information by checking the _Force students to read this information_ checkbox.
