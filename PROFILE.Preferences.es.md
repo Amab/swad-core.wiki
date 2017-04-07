@@ -1,3 +1,5 @@
+[English](PROFILE.Preferences.en) | [**Español**](PROFILE.Preferences.es)
+
 # Preferencias
 
 En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes elementos:
