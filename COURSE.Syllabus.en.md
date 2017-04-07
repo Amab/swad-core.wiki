@@ -1,3 +1,5 @@
+[**English**](COURSE.Syllabus.en) | [Español](COURSE.Syllabus.es)
+
 # Syllabus
 
 The **COURSE > Syllabus** option displays information about the course program, both in terms of **lectures** (theoretical lessons) and **practicals** (lab), editable by teachers. Teachers can force students to read this information by checking the _Force students to read this information_ checkbox.
