@@ -1,3 +1,5 @@
+[**English**](CENTRE.Information.en) | [Español](CENTRE.Information.es)
+
 # Information about centre
 
 The **CENTRE > Information** option displays a table with basic information about the selected centre, automatically generated, with the following items:
