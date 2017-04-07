@@ -1,3 +1,5 @@
+[English](PROFILE.Record.en) | [**Español**](PROFILE.Record.es)
+
 # Ficha
 
 A user record card displays the main information about the user ([institution](PROFILE.Institution), name, nickname, [photo](PROFILE.Photo), [webs/social networks](PROFILE.Webs)...), and a series of editable fields such as country, date of birth or phone number.
