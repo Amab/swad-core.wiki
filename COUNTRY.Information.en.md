@@ -7,7 +7,7 @@ The **COUNTRY > Information** option displays a table with basic information abo
     * Recommended background: transparent.
     * Mandatory image resolution: 500x500 pixels.
 
-    It should be editable by system admins in future versions.
+    It should be editable by system administrators in future versions.
 * **Map attribution**. Text with image attribution for the map of the country. Editable by system administrators.
 * **Country**. Full name of the country in the selected language.
 * **Shortcut**. Direct link to the country inside SWAD. You can copy this link and put it in an external web page to enter directly to the country.
