@@ -1,3 +1,5 @@
+[English](STATS.Report.en) | [**Español**](STATS.Report.es)
+
 # Informe de uso
 
 En **ESTADÍSTICAS > Informe** puede generar un informe sobre el uso que usted ha hecho de la plataforma.
