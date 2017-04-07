@@ -1,3 +1,5 @@
+[**English**](PROFILE.Account.en) | [Español](PROFILE.Account.es)
+
 # User account
 
 If you are not logged in, the **PROFILE > Account** option allows you to [create a new account](PROFILE.SignUp.en).
