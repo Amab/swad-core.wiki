@@ -1,3 +1,5 @@
+[English](PROFILE.Briefcase.en) | [**Español**](PROFILE.Briefcase.es)
+
 # Maletín
 
 Cada estudiante o profesor tiene una zona de almacenamiento privado temporal o disco personal virtual en **PERFIL > Maletín**. Los invitados no pueden escribir en el maletín.
