@@ -1,3 +1,5 @@
+[English](USERS.Teachers.en) | [**Español**](USERS.Teachers.es)
+
 # Profesores
 
 La opción **USUARIOS > Profesores** muestra un listado de los profesores de la asignatura actual (o de otro ámbito si usted está [identificado/a como administrador/a](PROFILE.Session#role)).
