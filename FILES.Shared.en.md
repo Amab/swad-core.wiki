@@ -1,3 +1,5 @@
+[**English**](FILES.Shared.en) | [Español](FILES.Shared.es)
+
 # Shared files
 
 In some institutions, centres, degrees and courses there are documents and other files in **FILES > Shared**, a file zone where both teachers and students can upload files that will be visible by other users.
