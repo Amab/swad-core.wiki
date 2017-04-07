@@ -25,10 +25,10 @@ Estos son los eventos que pueden causar notificaciones:
     * Nueva [actividad](ASSESSMENT.Assignments.es)
     * Nueva [convocatoria de examen](ASSESSMENT.Announcements.es)
 * Pestaña [ARCHIVOS](UserGuide.es#archivos)
-    * Nuevo [documento](COURSE.Documents.es)
-    * Nuevo [archivo para profesores](COURSE.Private.es)
-    * Nuevo [archivo compartido](COURSE.Shared.es)
-    * Nuevo [archivo de calificaciones](ASSESSMENT.Marks.es)
+    * Nuevo [documento](FILES.Documents.es)
+    * Nuevo [archivo para profesores](FILES.Private.es)
+    * Nuevo [archivo compartido](FILES.Shared.es)
+    * Nuevo [archivo de calificaciones](FILES.Marks.es)
 * Pestaña [USUARIOS](UserGuide.es#usuarios)
     * Nueva [inscripción](USERS.SignUp.es) como estudiante
     * Nueva [inscripción](USERS.SignUp.es) como profesor
