@@ -1,3 +1,5 @@
+[English](FILES.Documents.en) | [**Español**](FILES.Documents.es)
+
 # Documentos
 
 Dependiendo del ámbito (institución, centro, titulación o asignatura), la opción **ARCHIVOS > Documentos** se usa para almacenar los siguientes documentos:
