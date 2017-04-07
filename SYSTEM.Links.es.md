@@ -1,3 +1,5 @@
+[English](SYSTEM.Links.en) | [**Español**](SYSTEM.Links.es)
+
 # Enlaces institucionales
 
 La opción **PLATAFORMA > Enlaces** proporciona una lista de enlaces institucionales o del sistema. 
