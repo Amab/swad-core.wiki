@@ -12,11 +12,11 @@ Para **crear** una nueva encuesta, pulse en el icono _Nueva encuesta_ (signo má
 
 * **Ámbito**. Usuarios que pueden ver la encuesta.
     * _Plataforma_. Cualquier usuario
-    * _País_. Usuarios de asignaturas del [país actual](COUNTRY.Information)
-    * _Institución_. Usuarios de asignaturas de la [institución actual](INSTITUTION.Information)
-    * _Centro_. Usuarios de asignaturas del [centro actual](CENTRE.Information)
-    * _Titulación_. Usuarios de asignaturas de la [titulación actual](DEGREE.Information)
-    * _Asignatura_. Usuarios de la [asignatura actual](COURSE.Information)
+    * _País_. Usuarios de asignaturas del [país actual](COUNTRY.Information.es)
+    * _Institución_. Usuarios de asignaturas de la [institución actual](INSTITUTION.Information.es)
+    * _Centro_. Usuarios de asignaturas del [centro actual](CENTRE.Information.es)
+    * _Titulación_. Usuarios de asignaturas de la [titulación actual](DEGREE.Information.es)
+    * _Asignatura_. Usuarios de la [asignatura actual](COURSE.Information.es)
 * **Título**. Un título para la encuesta.
 * **Fecha inicial**. Fecha y hora en la que la encuesta comienza a estar disponible.
 * **Fecha final**. Fecha y hora en la que la encuesta deja de estar disponible.
