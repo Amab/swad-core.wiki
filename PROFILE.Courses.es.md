@@ -1,6 +1,6 @@
 # Mis asignaturas
 
-La opción **PERFIL > Asignaturas** es una de las diversas vías de acceso a sus titulaciones y asignaturas. Muestra la [jerarquía](User-guide.es#organizaci%C3%B3n-jer%C3%A1rquica) de países, instituciones, centros y titulaciones que llevan a cada una de sus asignaturas:
+La opción **PERFIL > Asignaturas** es una de las diversas vías de acceso a sus titulaciones y asignaturas. Muestra la [jerarquía](UserGuide.es#organizaci%C3%B3n-jer%C3%A1rquica) de países, instituciones, centros y titulaciones que llevan a cada una de sus asignaturas:
 
 * Plataforma
     * `<país 1>`
