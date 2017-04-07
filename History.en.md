@@ -1,3 +1,5 @@
+[**English**](History.en) | [Español](History.es)
+
 # History
 
 The use of web applications to support learning, teaching and management of student data in an educational institution is interesting because it facilitates teachers performing some teaching and management tasks –for example the dissemination of documents or the query of students data–, and because it fosters student's autonomy and self-learning, who can access such services at any time and from anywhere.
