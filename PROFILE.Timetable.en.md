@@ -1,3 +1,5 @@
+[**English**](PROFILE.Timetable.en) | [Español](PROFILE.Timetable.es)
+
 # Timetable
 
 By means of **PROFILE > Timetable** option, you can see in a single table the **schedule of all the courses in which you are registered**. The table allows up to three simultaneous courses at the same time on the same day. If there are more than three simultaneous courses, it is not possible to display them all.
