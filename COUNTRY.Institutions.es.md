@@ -1,3 +1,5 @@
+[English](COUNTRY.Institutions.en) | [**Español**](COUNTRY.Institutions.es)
+
 # Listado de instituciones
 
 La opción **PAÍS > Instituciones** muestra un listado con todas las instituciones del país seleccionado. Una institución es una universidad, colegio, escuela, academia, organización o empresa. Por omisión, el listado se ordena por el número de usuarios que dicen pertenecer a cada institución, de mayor a menor, y también puede ordenarse por el nombre de la institución.
