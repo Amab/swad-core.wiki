@@ -2,7 +2,7 @@
 
 In **STATS > Surveys** teachers and administrators can create anonymous surveys for students or teachers.
 
-If you are inside a course, you can choose to list either the surveys for the [groups](USERS.Groups) to which you belong (_Only my groups_) or all the surveys for the course (_All groups_).
+If you are inside a course, you can choose to list either the surveys for the [groups](USERS.Groups.en) to which you belong (_Only my groups_) or all the surveys for the course (_All groups_).
 
 ## New survey
 
@@ -10,11 +10,11 @@ To **create** a new survey, you must click on the _New survey_ icon (plus sign) 
 
 * **Scope**. Users who will see the survey.
     * _System_. Any user
-    * _Country_. Users from courses in [current country](COUNTRY.Information)
-    * _Institution_. Users from courses in [current institution](INSTITUTION.Information)
-    * _Centre_. Users from courses in [current centre](CENTRE.Information)
-    * _Degree_. Users from courses in [current degree](DEGREE.Information)
-    * _Course_. Users from [current course](COURSE.Information)
+    * _Country_. Users from courses in [current country](COUNTRY.Information.en)
+    * _Institution_. Users from courses in [current institution](INSTITUTION.Information.en)
+    * _Centre_. Users from courses in [current centre](CENTRE.Information.en)
+    * _Degree_. Users from courses in [current degree](DEGREE.Information.en)
+    * _Course_. Users from [current course](COURSE.Information.en)
 * **Title**. A title for the survey.
 * **Start date**. Date and time when the survey will begin to be available.
 * **End date**. Date and time when the survey will be unavailable.
