@@ -1,3 +1,5 @@
+[**English**](MESSAGES.Received.en) | [Español](MESSAGES.Received.es)
+
 # Messages received
 
 The **MESSAGES > Received** option lists the received messages (all or those that pass un [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
