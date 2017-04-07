@@ -1,3 +1,5 @@
+[English](USERS.Requests.en) | [**Español**](USERS.Requests.es)
+
 # Solicitudes de inscripción
 
 Los [profesores](USERS.Teachers.es) y [administradores](USERS.Administrators) recibirán las [solicitudes de inscripción](USERS.SignUp.es) como [notificaciones](MESSAGES.Notifications).
