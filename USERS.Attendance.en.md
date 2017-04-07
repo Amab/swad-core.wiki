@@ -2,7 +2,7 @@
 
 In **USERS > Attendance** teachers can control attendance of students to classes by creating _attendance events_ (each event may correspond to a class or seminar on a specific date).
 
-If the course has [groups](USERS.Groups), you can choose to list either the attendance events for the groups to which you belong (_Only my groups_) or all the attendance events for the course (_All groups_).
+If the course has [groups](USERS.Groups.en), you can choose to list either the attendance events for the groups to which you belong (_Only my groups_) or all the attendance events for the course (_All groups_).
 
 ## How to control users' attendance using SWAD?
 
@@ -59,7 +59,7 @@ To **edit** an existing event, click on the _Edit_ icon. A form identical to the
 
 ## Attendance list
 
-To check the attendance list for all the events, click on **USERS > Attendance > Attendance list**. You can select the [groups](USERS.Groups) and students for which you want to consult the attendance. After selecting students, click on the _Show list_ button.
+To check the attendance list for all the events, click on **USERS > Attendance > Attendance list**. You can select the [groups](USERS.Groups.en) and students for which you want to consult the attendance. After selecting students, click on the _Show list_ button.
 
 The following information will be displayed for the selected students:
 * **Events**. List with all attendance events. By default all events attended by at least one student of the selected ones are marked as selected. You can select or deselect any event and click on _Update attendance_.
