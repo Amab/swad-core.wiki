@@ -1,3 +1,5 @@
+[**English**](COUNTRY.Institutions.en) | [Español](COUNTRY.Institutions.es)
+
 # List of institutions
 
 The option **COUNTRY > Institutions** displays a list of all institutions in the selected country. An institution is a university, college, school, academy, organization or company. By default, the list is sorted by the number of users claiming to belong to each institution, from highest to lowest, and may also be sorted by institution name.
