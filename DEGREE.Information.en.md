@@ -1,3 +1,5 @@
+[**English**](DEGREE.Information.en) | [Español](DEGREE.Information.es)
+
 # Information about degree
 
 The **DEGREE > Information** option displays a table with basic information about the selected degree, automatically generated, with the following items:
