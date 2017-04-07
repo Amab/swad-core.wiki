@@ -1,3 +1,5 @@
+[English](COURSE.Information.en) | [**Español**](COURSE.Information.es)
+
 # Información sobre la asignatura
 
 La opción **ASIGNATURA > Información** muestra información sobre la asignatura seleccionada distribuida en dos recuadros:
