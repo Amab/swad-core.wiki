@@ -1,3 +1,5 @@
+[**English**](SYSTEM.Links.en) | [Español](SYSTEM.Links.es)
+
 # System links
 
 The **SYSTEM > Links** option provides a list of institutional or system links. 
