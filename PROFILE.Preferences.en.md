@@ -1,3 +1,5 @@
+[**English**](PROFILE.Preferences.en) | [Español](PROFILE.Preferences.es)
+
 # Preferences
 
 In **PROFILE > Preferences** you can change your preferences on the following features:
