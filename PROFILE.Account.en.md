@@ -1,6 +1,6 @@
 # User account
 
-If you are not logged in, the **PROFILE > Account** option allows you to [create a new account](PROFILE.SignUp).
+If you are not logged in, the **PROFILE > Account** option allows you to [create a new account](PROFILE.SignUp.en).
 
 If you are logged in, the **PROFILE > Account** option displays and allows you to edit the basic information of your user's account:
 * Password
@@ -10,7 +10,7 @@ If you are logged in, the **PROFILE > Account** option displays and allows you t
 
 ## Password
 
-If you want to change your password, click on the link [_Change password_](PROFILE.Password) inside **PROFILE > Account**.
+If you want to change your password, click on the link [_Change password_](PROFILE.Password.en) inside **PROFILE > Account**.
 
 ## Nickname
 
@@ -56,9 +56,9 @@ The **PROFILE > Account** option displays a list with the following rows to edit
 
 Please fill in your IDs. It is an **optional** data, but it is recommended that you fill it because it facilitates:
 
-* [registration](USERS.SignUp) process of users in courses
+* [registration](USERS.SignUp.en) process of users in courses
     * Some teachers often enrol students in their courses using a list of IDs.
-* [consulting marks](ASSESSMENT.Marks)
-    * A student will only be able to check his/her individualized marks in [ASSESSMENT > Marks](ASSESSMENT.Marks) if he/she have filled in his/her ID and a teacher has confirmed that ID.
+* [consulting marks](ASSESSMENT.Marks.en)
+    * A student will only be able to check his/her individualized marks in [ASSESSMENT > Marks](ASSESSMENT.Marks.en) if he/she have filled in his/her ID and a teacher has confirmed that ID.
 
 If there are multiple versions of your ID (eg. with or without letter at the end), please write out all versions.
