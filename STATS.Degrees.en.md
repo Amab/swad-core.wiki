@@ -1,3 +1,5 @@
+[**English**](STATS.Degrees.en) | [Español](STATS.Degrees.es)
+
 # Statistics on degrees
 
 The **STATISTICS > Degrees** option displays information on the number of users in each of the platform [degrees](CENTRE.Degrees.en). Instead of representing the number of users of each degree with a bar graph, it is shown by an average photograph of all faces of the students of the degree, whose size (area) will be proportional to the number of students.
