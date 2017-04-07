@@ -1,3 +1,5 @@
+[**English**](TechnicalSpecifications.en) | [Español](TechnicalSpecifications.es)
+
 # Technical specifications
 
 ## Server
