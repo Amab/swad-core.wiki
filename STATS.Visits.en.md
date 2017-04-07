@@ -96,4 +96,4 @@ and then click on **Show hits** button.
 
 ## Last clicks
 
-It is also possible to see the [last clicks in real time](USERS.Connected#last-clicks) by clicking on **STATS > Visits > Last clicks** or **USERS > Connected > Last clicks**.
+It is also possible to see the [last clicks in real time](USERS.Connected.en#last-clicks) by clicking on **STATS > Visits > Last clicks** or **USERS > Connected > Last clicks**.
