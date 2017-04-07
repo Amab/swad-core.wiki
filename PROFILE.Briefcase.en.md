@@ -1,3 +1,5 @@
+[**English**](PROFILE.Briefcase.en) | [Español](PROFILE.Briefcase.es)
+
 # Briefcase
 
 Each student or teacher has a temporary private storage or virtual personal drive in **PROFILE > Briefcase**. The briefcase is not writable by guests.
