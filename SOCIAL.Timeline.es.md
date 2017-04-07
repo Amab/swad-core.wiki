@@ -3,7 +3,7 @@
 # Timeline
 
 Las opciones **SOCIAL > Timeline** y **SOCIAL > Perfiles** le permiten ver un _timeline_ (actividad pública ordenada cronológicamente desde la más reciente hasta la más antigua) al estilo de otras redes sociales (Twitter, Facebook...).
-* En la opción **SOCIAL > Timeline** verá el timeline de los usuarios a los que [sigue](SOCIAL.Follow.es) o de todos los usuarios.
+* En la opción **SOCIAL > Timeline** verá el timeline de los usuarios a los que [sigue](SOCIAL.Profiles.es#seguir-usuarios) o de todos los usuarios.
 * En la opción **SOCIAL > Perfiles** verá el timeline de un usuario seleccionado.
 
 En el **timeline**, usted verá:
