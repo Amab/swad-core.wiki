@@ -1,3 +1,5 @@
+[**English**](ASSESSMENT.Tests.en) | [Español](ASSESSMENT.Tests.es)
+
 # Taking an exam
 
 The **ASSESSMENT > Tests** option generates and evaluates a test exam with random questions drawn from the database of questions created by the teachers of the course. This is one of the services most valued by students, allowing them to self-assess and get to exams with more confidence.
