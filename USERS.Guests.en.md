@@ -1,6 +1,6 @@
 # Guests
 
-The **[USERS > Others](USERS.Others) > Guests** option displays the list of guests (users enrolled in the platform, but not enrolled in any course) in the current scope. Only system administrators can list the guests.
+The **[USERS > Others](USERS.Others.en) > Guests** option displays the list of guests (users enrolled in the platform, but not enrolled in any course) in the current scope. Only system administrators can list the guests.
 
 ## List of guests
 
@@ -26,12 +26,12 @@ After clicking on _Show records_, a list with the selected guests' record cards 
 
 In the upper left corner of each record card there are a series of icons for interacting with the guests:
 
-* View [public profile](SOCIAL.Profiles#view-public-profile)
-* View [public agenda](PROFILE.Agenda#public-agenda)
-* [Admin user](USERS.Administration#administer-one-user) (only if you are a system administrator)
-* View [QR code](USERS.Attendance) (only if you are the guest shown or a system administrator)
-* Write a [message](MESSAGES.Write)
-* [Follow or unfollow](SOCIAL.Profiles) (only if you are not the guest shown)
+* View [public profile](SOCIAL.Profiles.en#view-public-profile)
+* View [public agenda](PROFILE.Agenda.en#public-agenda)
+* [Admin user](USERS.Administration.en#administer-one-user) (only if you are a system administrator)
+* View [QR code](USERS.Attendance.en) (only if you are the guest shown or a system administrator)
+* Write a [message](MESSAGES.Write.en)
+* [Follow or unfollow](SOCIAL.Profiles.en) (only if you are not the guest shown)
 
 ## Print record cards
 
