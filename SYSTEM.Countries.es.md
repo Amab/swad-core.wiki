@@ -7,7 +7,7 @@ Esta opción muestra un listado de todos los países. Por omisión, el listado e
 Cada una de las filas del listado contiene las siguientes columnas:
 
 * **País**: Mapa, nombre y [código alfabético ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). Si pulsa sobre la cabecera de esta columna ("País") el listado se ordena alfabéticamente por el nombre del país.
-* **Usuarios del país**: usuarios que dicen ser de ese país. Usted puede indicar su país en [PERFIL > Ficha > Editar > País](PROFILE.Record). Si pulsa sobre la cabecera de esta columna ("Usuarios del país") el listado se ordena por el número de usuarios que dicen ser de cada país, de mayor a menor.
+* **Usuarios del país**: usuarios que dicen ser de ese país. Usted puede indicar su país en [PERFIL > Ficha > Editar > País](PROFILE.Record.es). Si pulsa sobre la cabecera de esta columna ("Usuarios del país") el listado se ordena por el número de usuarios que dicen ser de cada país, de mayor a menor.
 * **Instituciones**: número de instituciones del país.
 * **Centros**: número de centros del país (centros en las instituciones del país).
 * **Titulaciones**: número de titulaciones del país (titulaciones en los centros del país).
