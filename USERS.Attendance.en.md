@@ -1,3 +1,5 @@
+[**English**](USERS.Attendance.en) | [Español](USERS.Attendance.es)
+
 # Attendance
 
 In **USERS > Attendance** teachers can control attendance of students to classes by creating _attendance events_ (each event may correspond to a class or seminar on a specific date).
