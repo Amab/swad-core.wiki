@@ -1,6 +1,6 @@
 # Email domains allowed for notifications
 
-The **MESSAGES > Notifications > Domains** option lists the email domains allowed to send [notifications](MESSAGES.Notifications) by email. The option displays a list with three columns:
+The **MESSAGES > Notifications > Domains** option lists the email domains allowed to send [notifications](MESSAGES.Notifications.en) by email. The option displays a list with three columns:
 * **Email domain**
 * **Information** about the domain
 * **Number of users** whose email addresses belong to that domain
