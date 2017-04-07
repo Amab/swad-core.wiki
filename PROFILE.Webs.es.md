@@ -1,3 +1,5 @@
+[English](PROFILE.Webs.en) | [**Español**](PROFILE.Webs.es)
+
 # Webs / redes sociales
 
 Sus webs y redes sociales se muestran bajo su foto a todos los usuarios que puedan ver su [perfil público](SOCIAL.Profiles.es), dependiendo de sus [preferencias de privacidad](PROFILE.Preferences#privacy).
