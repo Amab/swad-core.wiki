@@ -47,7 +47,7 @@ En la esquina superior izquierda de cada ficha hay varios iconos para interactua
 * Ver [asistencia](USERS.Attendance.es)
 * Ver [código QR](USERS.Attendance.es) (sólo si usted es el estudiante mostrado, profesor de la asignatura o administrador)
 * Escribir un [mensaje](MESSAGES.Write.es)
-* [Seguir o dejar de seguir](SOCIAL.Profiles.es) (si usted no es el estudiante mostrado)
+* [Seguir o dejar de seguir](SOCIAL.Profiles.es#seguir-usuarios) (si usted no es el estudiante mostrado)
 
 ### Ficha de la asignatura
 
