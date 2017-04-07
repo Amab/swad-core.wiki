@@ -1,3 +1,5 @@
+[English](COURSE.Links.en) | [**Español**](COURSE.Links.es)
+
 # Enlaces de la asignatura
 
 La opción **ASIGNATURA > Enlaces** muestra una lista de enlaces relacionados con la asignatura seleccionada, editable por los profesores de la asignatura. Los profesores pueden forzar a los estudiantes a leer esta información activando el selector o _checkbox_ _Obligar a los estudiantes a leer esta información_.
