@@ -7,7 +7,7 @@ The **PROFILE > Agenda** option displays your agenda/calendar, a list of events 
 You can reach this option in 4 different ways:
 - by clicking on the PROFILE tab and then selecting the _Agenda_ option
 - directly by clicking on the day of the month on the current date shown in the upper left corner of the page
-- by clicking on the _Agenda_ icon of your [public profile](SOCIAL.Profiles#view-public-profile) or your record card
+- by clicking on the _Agenda_ icon of your [public profile](SOCIAL.Profiles.en#view-public-profile) or your record card
 - by scanning the QR code associated with your agenda
 
 ### Selection of events to show
@@ -57,7 +57,7 @@ Any user who shares courses with you can see your public agenda, and can reach i
 
 ## QR code
 
-If you click on the **QR code** icon in the upper left corner of **PROFILE > Agenda**, a QR code that contains a link to your public agenda is displayed. The image with the QR code can be printed and fixed on the door of your office. Students can scan the QR code with their smartphones to access the SWAD platform, log in and view the current and future events of your agenda that you have marked as public and visible events.
+If you click on the **QR code** icon in the upper left corner of **PROFILE > Agenda**, a QR code that contains a link to your public agenda is displayed. The image with the QR code can be printed and fixed on the door of your office. Students can scan the QR code with their smart phones to access the SWAD platform, log in and view the current and future events of your agenda that you have marked as public and visible events.
 
 ## New event
 
