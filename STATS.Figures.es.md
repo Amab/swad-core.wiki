@@ -1,3 +1,5 @@
+[English](STATS.Figures.en) | [**Español**](STATS.Figures.es)
+
 # Cifras (uso de la plataforma)
 
 Esta opción calcula y muestra algunas cifras sobre el uso actual de la plataforma.
