@@ -1,3 +1,5 @@
+[**English**](USERS.Duplicates.en) | [Español](USERS.Duplicates.es)
+
 # Duplicates
 
 Teachers and administrators can report that a user is possibly duplicated.
