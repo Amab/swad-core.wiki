@@ -57,6 +57,6 @@ If you do not receive any email, it may be due to several causes:
 
 If, after trying, you still do not receive an email with a new password, try **contacting an administrator**. For that:
 
-1. Go to one of your [courses](DEGREE.Courses.en) or [degrees](CENTRE.Degrees.en)
-2. Click on [USERS > Others > Administrators](USERS.Others.en)
+1. Go to one of your [courses](PROFILE.Courses.en) or [degrees](CENTRE.Degrees.en)
+2. Click on [USERS > Others > Administrators](USERS.Administrators.en)
 3. Try to contact one of the listed administrators and request a new password for your account
