@@ -1,3 +1,5 @@
+[English](SYSTEM.Countries.en) | [**Español**](SYSTEM.Countries.es)
+
 # Listado de países
 
 Esta opción muestra un listado de todos los países. Por omisión, el listado está ordenado por el número de usuarios que dicen ser de cada país, de mayor a menor, y también puede ordenarse alfabéticamente por el nombre del país.
