@@ -1,3 +1,5 @@
+[**English**](STATS.Report.en) | [Español](STATS.Report.es)
+
 # Report of use
 
 In **STATS > Report** you can generate a report of the use that you have made of the platform.
