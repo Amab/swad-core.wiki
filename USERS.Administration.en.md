@@ -49,7 +49,7 @@ You must choose one of the following actions:
 
 ### Step 3: Optionally, select groups
 
-Select the groups in/from which you want to register/remove users.You can only select those [groups to which you belong](USERS.Groups).
+Select the groups in/from which you want to register/remove users.You can only select those [groups to which you belong](USERS.Groups.en).
 
 * If you select any groups, users will be enrolled in the course and the selected groups, or removed from the selected groups but not from the course.
 * If you do not select any groups, users will be enrolled in the course but not in specific groups, or removed from the course and from all groups.
@@ -64,6 +64,6 @@ If you are a teacher of a course, you can eliminate all the students enrolled in
 
 You will be asked for confirmation. To confirm deletion, you must check "_I understand that this action can not be undone._", enter your password, and click on the **Remove all students** button.
 
-Please confirm the removal only if you are sure of what you want to do. Note that eliminating students assumes that, although students' data will not be removed in other courses, they will no longer enrolled in the current course, and also all the [homework](FILES.Homework) submitted by them in the course, their [record cards for the course](USERS.Students#course-record-card), their [attendance to classes](USERS.Attendance#attendance-list), and their [enrollment in groups](USERS.Groups) of the course will be removed.
+Please confirm the removal only if you are sure of what you want to do. Note that eliminating students assumes that, although students' data will not be removed in other courses, they will no longer enrolled in the current course, and also all the [homework](FILES.Homework.en) submitted by them in the course, their [record cards for the course](USERS.Students.en#course-record-card), their [attendance to classes](USERS.Attendance.en#attendance-list), and their [enrolment in groups](USERS.Groups.en) of the course will be removed.
 
 If you just want to update the student list, instead of deleting all students and then adding the updated list, it's probably a much better idea to go to [Administer multiple students](#administer-multiple-users) and select the **Update** action in step 2.
