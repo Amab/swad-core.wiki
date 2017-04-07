@@ -1,6 +1,6 @@
 # Announcements of exams
 
-In **ASSESSMENT > Announcements** teachers can create announcements of exams for the current course. The announcements are listed in descending order of date, from the most recent to the oldest. Each of the announcements is shown in the [calendar](Calendar) as an event in orange with a link to the announcement.
+In **ASSESSMENT > Announcements** teachers can create announcements of exams for the current course. The announcements are listed in descending order of date, from the most recent to the oldest. Each of the announcements is shown in the [calendar](Calendar.en) as an event in orange with a link to the announcement.
 
 ## New announcement
 
@@ -20,7 +20,7 @@ To **create** a new announcement, you must click on the _New announcement_ icon 
 * **Material allowed**. Notes, books, pen, pencil, calculator,... which can optionally be taken to the exam.
 * **Other information**. Any other information for the students that the teachers consider opportune to clarify.
 
-When you fill in the fields, you must press the button _Publish announcement_. The new announcement will be listed and a link to it will be created in the [calendar](Calendar).
+When you fill in the fields, you must press the button _Publish announcement_. The new announcement will be listed and a link to it will be created in the [calendar](Calendar.en).
 
 ## Edit announcement
 
@@ -32,4 +32,4 @@ To **edit** an existing announcement, click on the _Edit_ icon (pencil). A form 
 
 ## Print announcement
 
-To **print** an announcement, click on the _Print_ icon. The announcement of exam will be displayed ready to be printed on a new page. At the end of the announcement, a blank space is left in case the teachers want to sign. Below the call is a [QR code](https://en.wikipedia.org/wiki/QR_code), which students can scan with their smartphones to access the announcement in the platform.
+To **print** an announcement, click on the _Print_ icon. The announcement of exam will be displayed ready to be printed on a new page. At the end of the announcement, a blank space is left in case the teachers want to sign. Below the call is a [QR code](https://en.wikipedia.org/wiki/QR_code), which students can scan with their smart phones to access the announcement in the platform.
