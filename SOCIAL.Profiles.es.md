@@ -10,7 +10,7 @@ El perfil público de un usuario consiste en:
 * El número de usuarios seguidos por ese usuario (**Seguidos**) y el número de usuario que le siguen (**Seguidores**). Pulsando en _Seguidos_ o _Seguidores_ puede ver los usuarios respectivos
 * **Timeline** del usuario
 
-El perfil de un usuario se mostrará o no dependiendo del nivel de privacidad elegido por ese usuario en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences#privacy). Hay cuatro opciones de privacidad:
+El perfil de un usuario se mostrará o no dependiendo del nivel de privacidad elegido por ese usuario en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences.es#privacidad). Hay cuatro opciones de privacidad:
 
 * **Usuario**: visible por el usuario y sus profesores / sus estudiantes
 * **Asignatura**: visible por todos los usuarios con los que comparte asignaturas
@@ -19,7 +19,7 @@ El perfil de un usuario se mostrará o no dependiendo del nivel de privacidad el
 
 # Seguir usuarios
 
-Para **seguir** a un usuario particular tiene que acceder a su perfil público pulsando en la foto del usuario o escribiendo su @apodo en [SOCIAL > Perfiles](SOCIAL.Profiles.es), siempre que el usuario haya dado permiso para ver su perfil, de acuerdo con su nivel de privacidad elegido en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences.es#privacidad).
+Para **seguir** a un usuario particular tiene que acceder a su perfil público pulsando en la foto del usuario o escribiendo su @apodo en **SOCIAL > Perfiles**, siempre que el usuario haya dado permiso para ver su perfil, de acuerdo con su nivel de privacidad elegido en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences.es#privacidad).
 
 Si un usuario quiere que cualquier otro usuario de la plataforma pueda seguirle, debería establecer como nivel de privacidad unas de las dos últimas opciones: _plataforma_ o _mundo_.
 
