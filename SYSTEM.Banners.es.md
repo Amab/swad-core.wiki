@@ -1,3 +1,5 @@
+[English](SYSTEM.Banners.en) | [**Español**](SYSTEM.Banners.es)
+
 # Banners
 
 La opción **PLATAFORMA > Enlaces > Banners** lista los banners publicitarios mostrados en la columna derecha de la página. Estos banners cambian aleatoriamente cada pocos minutos.
