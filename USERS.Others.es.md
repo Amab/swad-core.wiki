@@ -1,3 +1,5 @@
+[English](USERS.Others.en) | [**Español**](USERS.Others.es)
+
 # Otros
 
 **USUARIOS > Otros** incluye varias opciones:
