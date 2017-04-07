@@ -3,5 +3,5 @@
 * [Introduction](Introduction)
 * [History](History)
 * [Goals](Goals)
-* [Technical specifications](Technical-specifications) / [Especificaciones técnicas](Technical-specifications.es)
+* [Technical specifications](TechnicalSpecifications.en) / [Especificaciones técnicas](TechnicalSpecifications.es)
 * [**User guide**](User-guide) / [**Guía del usuario**](User-guide.es)
