@@ -62,9 +62,9 @@ Esta opción muestra una tabla con los 100 primeros usuarios (una fila por usuar
 * Clics: número total de clics
 * Clics por día: número medio de clics por día
 * Descargas: número total de descargas de archivos
-* [Foros](SOCIAL.Forums): número total de mensajes (posts) en foros
-* [Mensajes](MESSAGES.Sent): número total de mensajes a usuarios
-* [Seguidores](SOCIAL.Profiles): número de usuarios que siguen a ese usuario
+* [Foros](SOCIAL.Forums.es): número total de mensajes (posts) en foros
+* [Mensajes](MESSAGES.Sent.es): número total de mensajes a usuarios
+* [Seguidores](SOCIAL.Profiles.es): número de usuarios que siguen a ese usuario
 
 ## Jerarquía
 
@@ -104,7 +104,7 @@ Puede elegir el formato de los listados entre:
 
 ## Tipos de titulación
 
-Lista de tipos de titulación](CENTRE.DegreeTypes) y número de titulaciones de cada tipo, ordenadas de acuerdo a dos criterios:
+Lista de tipos de titulación](CENTRE.DegreeTypes.es) y número de titulaciones de cada tipo, ordenadas de acuerdo a dos criterios:
 
 * por tipo de titulación
 * por número de titulaciones
@@ -113,16 +113,16 @@ Lista de tipos de titulación](CENTRE.DegreeTypes) y número de titulaciones de 
 
 Esta opción muestra una tabla con información sobre carpetas y archivos para cada tipo de zona de archivos. La tabla contiene una fila por cada zona de archivos:
 
-* [Documentos](COURSE.Documents) (asignaturas)
-* [Documentos](COURSE.Documents) (grupos)
-* [Privados](COURSE.Private) (asignaturas)
-* [Privados](COURSE.Private) (grupos)
-* [Compartidos](COURSE.Shared) (asignaturas)
-* [Compartidos](COURSE.Shared) (grupos)
-* [Calificaciones](ASSESSMENT.Marks) (asignaturas)
-* [Calificaciones](ASSESSMENT.Marks) (groups)
-* [Actividades](ASSESSMENT.Homework)
-* [Trabajos](ASSESSMENT.Homework)
+* [Documentos](FILES.Documents.es) (asignaturas)
+* [Documentos](FILES.Documents.es) (grupos)
+* [Privados](FILES.Private.es) (asignaturas)
+* [Privados](FILES.Private.es) (grupos)
+* [Compartidos](FILES.Shared.es) (asignaturas)
+* [Compartidos](FILES.Shared.es) (grupos)
+* [Calificaciones](FILES.Marks.es) (asignaturas)
+* [Calificaciones](FILES.Marks.es) (groups)
+* [Actividades](FILES.Homework.es)
+* [Trabajos](FILES.Homework.es)
 * Tamaño total para asignaturas
 
 y finalmente una fila para las zona de archivos privadas:
@@ -156,7 +156,7 @@ Los [Recursos Educativos Abiertos (OER)](https://es.wikipedia.org/wiki/Recursos_
 
 ## Actividades
 
-Las actividades son tareas y trabajos asignados por los profesores a estudiantes en [EVALUACIÓN > Actividades](ASSESSMENT.Assignments). Esta estadística muestra la siguiente información sobre actividades:
+Las actividades son tareas y trabajos asignados por los profesores a estudiantes en [EVALUACIÓN > Actividades](ASSESSMENT.Assignments.es). Esta estadística muestra la siguiente información sobre actividades:
 
 * Número total de actividades
 * Número de asignaturas con actividades
@@ -165,7 +165,7 @@ Las actividades son tareas y trabajos asignados por los profesores a estudiantes
 
 ## Tests
 
-Esta opción muestra una tabla con información sobre [preguntas de test](ASSESSMENT.Tests) para cada tipo de respuestas. La tabla contiene una fila por cada tipo de respuestas:
+Esta opción muestra una tabla con información sobre [preguntas de test](ASSESSMENT.Tests.es) para cada tipo de respuestas. La tabla contiene una fila por cada tipo de respuestas:
 
 * Número entero
 * Número real
@@ -190,7 +190,7 @@ Para cada tipo de respuestas la información se distribuye en las siguientes col
 
 ## Timeline
 
-Esta estadística muestra una tabla con información sobre el [_timeline_ de la red social](SOCIAL.Timeline), distribuida en las siguientes columnas:
+Esta estadística muestra una tabla con información sobre el [_timeline_ de la red social](SOCIAL.Timeline.es), distribuida en las siguientes columnas:
 
 * Tipo de evento
 * Número de publicaciones sociales
@@ -217,7 +217,7 @@ y una fila para cada tipo de evento publicado en el timeline social:
 
 ## Seguidos / Seguidores
 
-Esta estadística muestra una tabla con información sobre [usuarios que siguen a otros usuarios](SOCIAL.Profiles), distribuida en cuatro filas:
+Esta estadística muestra una tabla con información sobre [usuarios que siguen a otros usuarios](SOCIAL.Profiles.es), distribuida en cuatro filas:
 
 * Seguidos
 * Seguidores
@@ -232,7 +232,7 @@ y tres columnas:
 
 ## Foros
 
-Esta estadística muestra una tabla con información sobre [foros](SOCIAL.Forums), distribuida en las siguientes columnas:
+Esta estadística muestra una tabla con información sobre [foros](SOCIAL.Forums.es), distribuida en las siguientes columnas:
 
 * Foros
 * Número de foros
@@ -261,19 +261,19 @@ y una fila por cada tipo de foro:
 
 ## Notificaciones
 
-Esta opción muestra una tabla con información sobre [notificaciones](MESSAGES.Notifications) enviadas por correo. La tabla contiene una fila por cada uno de los tipos de eventos que provocan notificaciones y una última fila para el total de notificaciones.
+Esta opción muestra una tabla con información sobre [notificaciones](MESSAGES.Notifications.es) enviadas por correo. La tabla contiene una fila por cada uno de los tipos de eventos que provocan notificaciones y una última fila para el total de notificaciones.
 
 La información de cada evento se distribuye en las siguientes columnas:
 
 * Tipo de evento
-* Número de usuarios [que quieren recibir notificaciones por correo](PROFILE.Preferences)
+* Número de usuarios [que quieren recibir notificaciones por correo](PROFILE.Preferences.es)
 * Porcentaje de usuarios que quieren recibir notificaciones por correo
 * Número de eventos enviados en notificaciones por correo
 * Número de correos enviados
 
 ## Avisos
 
-Los [avisos](MESSAGES.Notices) son notas públicas que los profesores publican en sus asignaturas con información de interés para estudiantes o para cualquiera que visite la asignatura. Esta estadística muestra la siguiente información sobre los avisos:
+Los [avisos](MESSAGES.Notices.es) son notas públicas que los profesores publican en sus asignaturas con información de interés para estudiantes o para cualquiera que visite la asignatura. Esta estadística muestra la siguiente información sobre los avisos:
 
 * Número de avisos activos
 * Número de avisos obsoletos
@@ -285,8 +285,8 @@ Los [avisos](MESSAGES.Notices) son notas públicas que los profesores publican e
 
 Esta estadística muestra una tabla con dos filas:
 
-* la primera fila para los [mensajes enviados](MESSAGES.Sent)
-* la segunda fila para los [mensajes recibidos](MESSAGES.Received)
+* la primera fila para los [mensajes enviados](MESSAGES.Sent.es)
+* la segunda fila para los [mensajes recibidos](MESSAGES.Received.es)
 
 Se muestra la siguiente información en las cinco columnas de la tabla:
 
@@ -316,7 +316,7 @@ Esta estadística muestra una tabla con una fila por cada web / red social y las
 
 ## Idioma
 
-Para cada [idioma](PROFILE.Preferences#language), esta estadística muestra información sobre:
+Para cada [idioma](PROFILE.Preferences.es#idioma), esta estadística muestra información sobre:
 
 * Idioma
 * Número de usuarios que han elegido ese idioma
@@ -324,7 +324,7 @@ Para cada [idioma](PROFILE.Preferences#language), esta estadística muestra info
 
 ## Iconos
 
-Para cada [conjunto de iconos](PROFILE.Preferences#icons), esta estadística muestra información sobre:
+Para cada [conjunto de iconos](PROFILE.Preferences.es#iconos), esta estadística muestra información sobre:
 
 * Conjunto de iconos
 * Número de usuarios que han elegido ese conjunto de iconos
@@ -332,7 +332,7 @@ Para cada [conjunto de iconos](PROFILE.Preferences#icons), esta estadística mue
 
 ## Menú
 
-Para cada [diseño de menú](PROFILE.Preferences#menu), esta estadística muestra información sobre:
+Para cada [diseño de menú](PROFILE.Preferences#men%C3%BA), esta estadística muestra información sobre:
 
 * Diseño de menú (horizontal / vertical)
 * Número de usuarios que han elegido ese diseño de menú
@@ -340,7 +340,7 @@ Para cada [diseño de menú](PROFILE.Preferences#menu), esta estadística muestr
 
 ## Calendario
 
-Para cada una de las dos opciones del [primer día de la semana (lunes o domingo)](PROFILE.Preferences#calendar), se muestra información sobre:
+Para cada una de las dos opciones del [primer día de la semana (lunes o domingo)](PROFILE.Preferences.es#calendario), se muestra información sobre:
 
 * Calendario (primer día de la semana: lunes / martes)
 * Número de usuarios que han elegido esa opción
@@ -348,7 +348,7 @@ Para cada una de las dos opciones del [primer día de la semana (lunes o domingo
 
 ## Tema
 
-Para cada [tema (colores)](PROFILE.Preferences#theme), esta estadística muestra información sobre:
+Para cada [tema (colores)](PROFILE.Preferences.es#tema), esta estadística muestra información sobre:
 
 * Tema
 * Número de usuarios que han elegido ese tema
@@ -356,7 +356,7 @@ Para cada [tema (colores)](PROFILE.Preferences#theme), esta estadística muestra
 
 ## Columnas
 
-Para uno de los cuatro [diseños de columnas](PROFILE.Preferences#columns), esta estadística muestra información sobre:
+Para uno de los cuatro [diseños de columnas](PROFILE.Preferences.es#columnas), esta estadística muestra información sobre:
 
 * Diseño de columnas
 * Número de usuarios que han elegido ese diseño de columnas
@@ -366,10 +366,10 @@ Para uno de los cuatro [diseños de columnas](PROFILE.Preferences#columns), esta
 
 Esta estadística muestra dos tablas con la privacidad de:
 
-* [Foto del usuario](PROFILE.Photo)
-* [Perfil público](SOCIAL.Profiles)
+* [Foto del usuario](PROFILE.Photo.es)
+* [Perfil público](SOCIAL.Profiles.es)
 
-Para cada una de las [opciones de privacidad](PROFILE.Preferences#privacy), cada tabla muestra información sobre:
+Para cada una de las [opciones de privacidad](PROFILE.Preferences.es#privacidad), cada tabla muestra información sobre:
 
 * Número de usuarios que han elegido esa opción de privacidad
 * Porcentaje de usuarios que han elegido esa opción de privacidad
