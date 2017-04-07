@@ -1,3 +1,5 @@
+[English](PROFILE.SignUp.en) | [**Español**](PROFILE.SignUp.es)
+
 # Cómo crear una nueva cuenta
 
 Si usted no dispone de una cuenta de usuario, puede crear una nueva yendo a [PERFIL > Cuenta](PROFILE.Account) y pulsando en el botón verde **_Crear cuenta_**.
