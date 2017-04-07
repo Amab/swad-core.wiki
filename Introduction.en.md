@@ -1,3 +1,5 @@
+[**English**](Introduction.en) | [Español](Introduction.es)
+
 # Introduction
 
 [SWAD](https://openswad.org/) (Shared Workspace At a Distance) is a [free](http://openswad.org/source/) platform for [blended learning](https://en.wikipedia.org/wiki/Blended_learning) and teaching management. It has been developed and used at the [University of Granada (UGR)](http://www.ugr.es/) since 1999 and since 2012 it is used in other universities.
