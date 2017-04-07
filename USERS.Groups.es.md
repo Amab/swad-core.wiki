@@ -12,7 +12,7 @@ Las opciones en las que puede cambiar la selección de grupos son:
 * [USUARIOS > Asistencia > Lista de asistencia](USERS.Attendance.es#lista-de-asistencia)
 * [MENSAJES > Redactar](MESSAGES.Write.es)
 * [MENSAJES > Correo](MESSAGES.Email.es)
-* [ESTADÍSTICAS > Accesos > Accesos asignatura](STATS.Visits.es#visitas-a-la-asignatura)
+* [ESTADÍSTICAS > Accesos > Accesos asignatura](STATS.Visits.es#accesos-a-la-asignatura)
 
 ## Unirse a grupos
 
