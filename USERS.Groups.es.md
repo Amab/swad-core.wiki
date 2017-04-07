@@ -1,3 +1,5 @@
+[English](USERS.Groups.en) | [**Español**](USERS.Groups.es)
+
 # Grupos
 
 ## Seleccionar grupos
