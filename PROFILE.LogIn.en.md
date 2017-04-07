@@ -1,3 +1,5 @@
+[**English**](PROFILE.LogIn.en) | [Español](PROFILE.LogIn.es)
+
 # Log in
 
 Access to platform SWAD can be performed:
