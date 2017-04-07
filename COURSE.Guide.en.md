@@ -1,3 +1,5 @@
+[**English**](COURSE.Guide.en) | [Español](COURSE.Guide.es)
+
 # Teaching guide
 
 The **COURSE > Guide** option displays information about the teaching guide, editable by teachers. Teachers can force students to read this information by checking the _Force students to read this information_ checkbox.
