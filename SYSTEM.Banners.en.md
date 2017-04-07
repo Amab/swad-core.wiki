@@ -1,3 +1,5 @@
+[**English**](SYSTEM.Banners.en) | [Español](SYSTEM.Banners.es)
+
 # Banners
 
 The **SYSTEM > Links > Banners** option lists the advertising banners that are displayed in the right column of the page. These banners change randomly every few minutes.
