@@ -1,3 +1,5 @@
+[English](STATS.Frequent.en) | [**Español**](STATS.Frequent.es)
+
 # Acciones frecuentes
 
 La opción **ESTADÍSTICAS > Frecuentes** muestra sus **10 acciones más frecuentes**, ordenadas desde la frecuencia de uso mayor a la menor.
