@@ -1,3 +1,5 @@
+[**English**](PROFILE.Webs.en) | [Español](PROFILE.Webs.es)
+
 # Webs / social networks
 
 Your webs and social networks will be displayed under your photo to all users who can view your [public profile](SOCIAL.Profiles.en), depending on your [privacy preferences](PROFILE.Preferences.en#privacy).
