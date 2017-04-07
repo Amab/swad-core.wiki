@@ -1,10 +1,10 @@
 # Students
 
-The **USERS > Students** option displays the list of students in the current course (or another scope if you are [logged in as administrator](PROFILE.Session#role)).
+The **USERS > Students** option displays the list of students in the current course (or another scope if you are [logged in as administrator](PROFILE.Session.en#role)).
 
 ## Select groups
 
-If [**groups**](COURSE.Groups) have been created in the current course, a box is displayed to select the groups of students you want to see. By default the groups to which you belong are selected. If you change this selection, you have to click on the link _Update students_ to update the list of students to be shown below.
+If [**groups**](COURSE.Groups.en) have been created in the current course, a box is displayed to select the groups of students you want to see. By default the groups to which you belong are selected. If you change this selection, you have to click on the link _Update students_ to update the list of students to be shown below.
 
 ## List of students
 
@@ -35,17 +35,17 @@ After clicking on _Show records_, a list with the selected students' record card
 
 In the upper left corner of each record card there are a series of icons for interacting with the student:
 
-* Edit [personal data](PROFILE.Record) (only if you are the student shown)
-* View [public profile](SOCIAL.Profiles#view-public-profile)
+* Edit [personal data](PROFILE.Record.en) (only if you are the student shown)
+* View [public profile](SOCIAL.Profiles.en#view-public-profile)
 * View shared record and custom record for this course
-* View [public agenda](PROFILE.Agenda#public-agenda)
-* [Admin user](USERS.Administration#administer-one-user) (only if you are teacher in the current course or administrator)
-* View [assigments and homework](FILES.Homework#assignments-and-homework-area)
-* View [tests](ASSESSMENT.Tests)
-* View [attendance](USERS.Attendance)
-* View [QR code](USERS.Attendance) (only if you are the student shown, teacher in the current course or administrator)
-* Write a [message](MESSAGES.Write)
-* [Follow or unfollow](SOCIAL.Profiles) (only if you are not the student shown)
+* View [public agenda](PROFILE.Agenda.en#public-agenda)
+* [Admin user](USERS.Administration.en#administer-one-user) (only if you are teacher in the current course or administrator)
+* View [assigments and homework](FILES.Homework.en#assignments-and-homework-area)
+* View [tests](ASSESSMENT.Tests.en)
+* View [attendance](USERS.Attendance.en)
+* View [QR code](USERS.Attendance.en) (only if you are the student shown, teacher in the current course or administrator)
+* Write a [message](MESSAGES.Write.en)
+* [Follow or unfollow](SOCIAL.Profiles.en) (only if you are not the student shown)
 
 ### Course record card
 
