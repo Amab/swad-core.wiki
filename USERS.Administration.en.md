@@ -1,3 +1,5 @@
+[**English**](USERS.Administration.en) | [Español](USERS.Administration.es)
+
 # User administration
 
 ## Administer one user
