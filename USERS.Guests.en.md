@@ -33,7 +33,7 @@ In the upper left corner of each record card there are a series of icons for int
 * [Admin user](USERS.Administration.en#administer-one-user) (only if you are a system administrator)
 * View [QR code](USERS.Attendance.en) (only if you are the guest shown or a system administrator)
 * Write a [message](MESSAGES.Write.en)
-* [Follow or unfollow](SOCIAL.Profiles.en) (only if you are not the guest shown)
+* [Follow or unfollow](SOCIAL.Profiles.en#follow-users) (only if you are not the guest shown)
 
 ## Print record cards
 
