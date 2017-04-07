@@ -1,3 +1,5 @@
+[**English**](SOCIAL.Timeline.en) | [Español](SOCIAL.Timeline.es)
+
 # Timeline
 
 The **SOCIAL > Timeline** and **SOCIAL > Profiles** options allow you to see a _timeline_ (public activity chronologically ordered from the most recent to the oldest) in the style of other social networks (Twitter, Facebook...).
