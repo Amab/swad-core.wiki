@@ -66,7 +66,7 @@ Esta opción muestra una tabla con los 100 primeros usuarios (una fila por usuar
 * Descargas: número total de descargas de archivos
 * [Foros](SOCIAL.Forums.es): número total de mensajes (posts) en foros
 * [Mensajes](MESSAGES.Sent.es): número total de mensajes a usuarios
-* [Seguidores](SOCIAL.Profiles.es): número de usuarios que siguen a ese usuario
+* [Seguidores](SOCIAL.Profiles.es#seguir-usuarios): número de usuarios que siguen a ese usuario
 
 ## Jerarquía
 
