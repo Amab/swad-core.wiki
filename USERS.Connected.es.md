@@ -12,8 +12,8 @@ Un primer recuadro muestra la siguiente información:
     * Número de invitados
 
 Un segundo recuadro muestra una lista de los usuarios conectados en el ámbito actual.
-* Si su [rol actual](PROFILE.Session) es administrador puede seleccionar el ámbito.
-* Si su [rol actual](PROFILE.Session) es estudiante o profesor en una asignatura (ámbito = _asignatura actual_) no podrá seleccionar el ámbito y sólo se mostrará una lista detallada de los usuarios conectados que pertenecen a la asignatura actual.
+* Si su [rol actual](PROFILE.Session.es#rol) es administrador puede seleccionar el ámbito.
+* Si su [rol actual](PROFILE.Session.es#rol) es estudiante o profesor en una asignatura (ámbito = _asignatura actual_) no podrá seleccionar el ámbito y sólo se mostrará una lista detallada de los usuarios conectados que pertenecen a la asignatura actual.
 
 Para actualizar la lista de usuarios conectados puede pulsar el icono _Actualizar_ de la esquina superior izquierda del recuadro.
 
