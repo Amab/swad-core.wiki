@@ -1,3 +1,5 @@
+[**English**](STATS.Surveys.en) | [Español](STATS.Surveys.es)
+
 # Surveys
 
 In **STATS > Surveys** teachers and administrators can create anonymous surveys for students or teachers.
