@@ -1,3 +1,5 @@
+[English](USERS.Duplicates.en) | [**Español**](USERS.Duplicates.es)
+
 # Duplicados
 
 Los profesores y administradores pueden indicar que un usuario está posiblemente duplicado.
