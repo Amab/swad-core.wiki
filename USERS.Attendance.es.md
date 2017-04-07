@@ -1,3 +1,5 @@
+[English](USERS.Attendance.en) | [**Español**](USERS.Attendance.es)
+
 # Asistencia
 
 En **USUARIOS > Asistencia** los profesores pueden llevar un control de asistencia de los estudiantes a las clases creando _eventos de asistencia_ (cada evento puede corresponder a una clase o seminario en una fecha específica).
