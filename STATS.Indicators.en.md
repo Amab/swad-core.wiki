@@ -1,6 +1,6 @@
 # Indicators of courses
 
-The **STATS > Indicators** option displays information on the degree of compliance with certain quality indicators by the courses that are hosted on the platform. In [COURSE > Information](COURSE.Information) there is a link to the indicators fulfilled by the current course.
+The **STATS > Indicators** option displays information on the degree of compliance with certain quality indicators by the courses that are hosted on the platform. In [COURSE > Information](COURSE.Information.en) there is a link to the indicators fulfilled by the current course.
 
 ## Course selection
 
@@ -25,7 +25,7 @@ This option displays a row for each course and the following columns:
 * Degree
 * Course
 * Institutional code
-* Web page of the course (a [direct link to the course](COURSE.Information) inside the platform)
+* Web page of the course (a [direct link to the course](COURSE.Information.en) inside the platform)
 * Indicators
     * (A) Syllabus of the course
         * YES
@@ -50,7 +50,7 @@ If you click on the **Show more details** button, a new window opens with a deta
 * Degree
 * Course
 * Institutional code
-* Web page of the course (a [direct link to the course](COURSE.Information) inside the platform)
+* Web page of the course (a [direct link to the course](COURSE.Information.en) inside the platform)
 * Number of teachers
 * Number of students
 * Number of indicators met
@@ -58,28 +58,28 @@ If you click on the **Show more details** button, a new window opens with a deta
     * (A) Syllabus of the course
         * YES
         * NO
-        * [Syllabus](COURSE.Syllabus) (lectures)
-        * [Syllabus](COURSE.Syllabus) (practicals)
-        * [Teaching guide](COURSE.Guide)
+        * [Syllabus](COURSE.Syllabus.en) (lectures)
+        * [Syllabus](COURSE.Syllabus.en) (practicals)
+        * [Teaching guide](COURSE.Guide.en)
     * (B) Guided academic assignments
         * YES
         * NO
-        * Number of [assignments](ASSESSMENT.Assignments)
-        * Number of [assignments files](FILES.Homework) uploaded by students
-        * Number of [homework files](FILES.Homework) uploaded by students
+        * Number of [assignments](ASSESSMENT.Assignments.en)
+        * Number of [assignments files](FILES.Homework.en) uploaded by students
+        * Number of [homework files](FILES.Homework.en) uploaded by students
     * (C) Online tutoring
         * YES
         * NO
-        * Number of [forum](SOCIAL.Forums) threads
-        * Number of [forum](SOCIAL.Forums) posts
-        * Number of [messages sent](MESSAGES.Sent) by teachers
+        * Number of [forum](SOCIAL.Forums.en) threads
+        * Number of [forum](SOCIAL.Forums.en) posts
+        * Number of [messages sent](MESSAGES.Sent.en) by teachers
     * (D) Materials
         * YES
         * NO
-        * Number of [files in documents area](FILES.Documents)
-        * Number of [shared files](FILES.Shared)
+        * Number of [files in documents area](FILES.Documents.en)
+        * Number of [shared files](FILES.Shared.en)
     * (E) Assessment criteria
         * YES
         * NO
-        * [Assessment system](ASSESSMENT.System)
-        * [Teaching guide](COURSE.Guide)
+        * [Assessment system](ASSESSMENT.System.en)
+        * [Teaching guide](COURSE.Guide.en)
