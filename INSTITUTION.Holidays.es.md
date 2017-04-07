@@ -3,8 +3,8 @@
 # Festivos
 
 El icono **Días festivos** situado en la esquina superior izquierda del calendario de la institución ([**INSTITUCIÓN > Calendario**](Calendar.es)) permite ver las festividades de la [institución](INSTITUTION.Information.es) seleccionada. Una festividad puede ser:
-* **Día festivo**: Un único día. Mostrado en rojo en el [calendario](Calendar).
-* **Período no lectivo**: Un período vacacional de uno o más días. Mostrado en morado en el [calendario](Calendar).
+* **Día festivo**: Un único día. Mostrado en rojo en el [calendario](Calendar.es).
+* **Período no lectivo**: Un período vacacional de uno o más días. Mostrado en morado en el [calendario](Calendar.es).
 
 Puede ordenar la lista de festividades por el nombre del lugar o por la fecha de inicio (opción por omisión). Para cambiar el criterio de ordenación, pulse en el encabezamiento de una de las dos columnas.
 
