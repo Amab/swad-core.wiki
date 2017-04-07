@@ -1,3 +1,5 @@
+[English](PROFILE.Password.en) | [**Español**](PROFILE.Password.es)
+
 # Contraseña de usuario
 
 Aunque hay muchas funciones de SWAD a las que es posible acceder sin identificarse, para acceder a todas las funciones debe [entrar](PROFILE.LogIn.es) con usuario y contraseña.
