@@ -2,7 +2,7 @@
 
 Each student or teacher has a temporary private storage or virtual personal drive in **PROFILE > Briefcase**. The briefcase is not writable by guests.
 
-Depending on your [role](User-guide.en#roles), you could copy-paste to/from:
+Depending on your [role](PROFILE.Session.en#role), you could copy-paste to/from:
 * [FILES > Documents](FILES.Documents.en) (institution)
 * [FILES > Shared](FILES.Shared.en) (institution)
 * [FILES > Documents](FILES.Documents.en) (centre)
