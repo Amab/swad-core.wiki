@@ -8,7 +8,7 @@ Si la asignatura actual tiene grupos, en todas las opciones en las que se listan
 
 Las opciones en las que puede cambiar la selección de grupos son:
 * [EVALUACIÓN > Tests > Resultados de tests](ASSESSMENT.Tests.es#resultados-de-tests)
-* [ARCHIVOS > Trabajos](FILES.Homework.es)
+* [ARCHIVOS > Trabajos](FILES.Homework.es#para-profesores)
 * [USUARIOS > Estudiantes](USERS.Students.es)
 * [USUARIOS > Asistencia](USERS.Attendance.es) > Mostrar un evento
 * [USUARIOS > Asistencia > Lista de asistencia](USERS.Attendance.es#lista-de-asistencia)
