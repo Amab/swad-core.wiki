@@ -2,7 +2,7 @@
 
 # Indicadores de asignaturas
 
-La opción **ESTADÍSTICAS > Indicadores** muestra información sobre el grado de cumplimiento de ciertos indicadores de calidad por parte de las asignaturas alojadas en la plataforma. En [ASIGNATURA > Información](COURSE.Information) hay un enlace a los indicadores que cumple la asignatura actual.
+La opción **ESTADÍSTICAS > Indicadores** muestra información sobre el grado de cumplimiento de ciertos indicadores de calidad por parte de las asignaturas alojadas en la plataforma. En [ASIGNATURA > Información](COURSE.Information.es) hay un enlace a los indicadores que cumple la asignatura actual.
 
 ## Selección de asignaturas
 
@@ -27,7 +27,7 @@ Esta opción muestra una fila por cada asignatura y las siguientes columnas:
 * Titulación
 * Asignatura
 * Código institucional
-* Página web de la asignatura (un [enlace directo a la asignatura](COURSE.Information) dentro de la plataforma)
+* Página web de la asignatura (un [enlace directo a la asignatura](COURSE.Information.es) dentro de la plataforma)
 * Indicadores
     * (A) Programa de la asignatura
         * SÍ
@@ -60,28 +60,28 @@ Si pulsa en el botón **Mostrar más detalles**, se abre una nueva pestaña con 
     * (A) Programa de la asignatura
         * SÍ
         * NO
-        * [Programa](COURSE.Syllabus) (teoría)
-        * [Programa](COURSE.Syllabus) (prácticas)
-        * [Guía docente](COURSE.Guide)
+        * [Programa](COURSE.Syllabus.es) (teoría)
+        * [Programa](COURSE.Syllabus.es) (prácticas)
+        * [Guía docente](COURSE.Guide.es)
     * (B) Actividades académicas dirigidas
         * SÍ
         * NO
-        * Número de [actividades](ASSESSMENT.Assignments)
-        * Número de [archivos de actividades](FILES.Homework) subidos por estudiantes
-        * Número de [archivos de trabajos](FILES.Homework) subidos por estudiantes
+        * Número de [actividades](ASSESSMENT.Assignments.es)
+        * Número de [archivos de actividades](FILES.Homework.es) subidos por estudiantes
+        * Número de [archivos de trabajos](FILES.Homework.es) subidos por estudiantes
     * (C) Tutorías virtuales
         * SÍ
         * NO
-        * Número de discusiones en [foros](SOCIAL.Forums)
-        * Número de mensajes en [foros](SOCIAL.Forums)
-        * Número de [mensajes enviados](MESSAGES.Sent) por profesores
+        * Número de discusiones en [foros](SOCIAL.Forums.es)
+        * Número de mensajes en [foros](SOCIAL.Forums.es)
+        * Número de [mensajes enviados](MESSAGES.Sent.es) por profesores
     * (D) Materiales
         * SÍ
         * NO
-        * Número de [archivos en la zona de documentos](FILES.Documents)
-        * Número de [archivos compartidos](FILES.Shared)
+        * Número de [archivos en la zona de documentos](FILES.Documents.es)
+        * Número de [archivos compartidos](FILES.Shared.es)
     * (E) Criterios de evaluación
         * SÍ
         * NO
-        * [Sistema de evaluación](ASSESSMENT.System)
-        * [Guía docente](COURSE.Guide)
+        * [Sistema de evaluación](ASSESSMENT.System.es)
+        * [Guía docente](COURSE.Guide.es)
