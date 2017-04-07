@@ -1,3 +1,5 @@
+[**English**](USERS.SignUp.en) | [Español](USERS.SignUp.es)
+
 # Sign up in a course
 
 If you already have an [account](PROFILE.SignUp.en) in the platform and you are [logged in](PROFILE.LogIn.en), but you are not enrolled in a given course (you [appear as a visitor](PROFILE.Session.en#role) in that course), you can apply for enrolment in it. For that:
