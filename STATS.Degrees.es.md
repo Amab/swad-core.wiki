@@ -1,3 +1,5 @@
+[English](STATS.Degrees.en) | [**Español**](STATS.Degrees.es)
+
 # Estadísticas de titulaciones
 
 La opción **ESTADÍSTICAS > Titulaciones** muestra información sobre el número de usuarios en cada una de las [titulaciones](CENTRE.Degrees.es) de la plataforma. En lugar de representar el número de usuarios de cada titulación con una barra en una gráfica, éste se muestra mediante la fotografía promedio de todas las caras de los estudiantes de la titulación, con un tamaño (área) proporcional al número de estudiantes.
