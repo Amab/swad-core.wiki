@@ -1,3 +1,5 @@
+[**English**](CENTRE.Degrees.en) | [Español](CENTRE.Degrees.es)
+
 # List of degrees
 
 The **CENTRE > Degrees** option displays a list of all degrees in the selected centre. A degree is a career, diploma, degree, postgraduate, master, cycle or level. The list is sorted alphabetically by degree name.
