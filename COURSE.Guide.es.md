@@ -1,3 +1,5 @@
+[English](COURSE.Guide.en) | [**Español**](COURSE.Guide.es)
+
 # Guía docente
 
 La opción **ASIGNATURA > Guía** muestra información sobre la guía docente de la asignatura seleccionada, editable por los profesores de la asignatura. Los profesores pueden forzar a los estudiantes a leer esta información activando el selector o _checkbox_ _Obligar a los estudiantes a leer esta información_.
