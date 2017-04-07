@@ -1,3 +1,5 @@
+[English](PROFILE.Institution.en) | [**Español**](PROFILE.Institution.es)
+
 # Editar su institución
 
 Para editar su institución, centro, departamento, despacho y teléfono del despacho, pulse en [PERFIL > Ficha](PROFILE.Record.es) > _Editar mi institución_.
