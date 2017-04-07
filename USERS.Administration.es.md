@@ -1,3 +1,5 @@
+[English](USERS.Administration.en) | [**Español**](USERS.Administration.es)
+
 # Administración de usuarios
 
 ## Administrar un usuario
