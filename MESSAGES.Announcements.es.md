@@ -1,3 +1,5 @@
+[English](MESSAGES.Announcements.en) | [**Español**](MESSAGES.Announcements.es)
+
 # Anuncios
 
 La opción **MENSAJES > Anuncios** permite a los administradores del sistema publicar anuncios globales, que se mostrarán:
