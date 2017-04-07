@@ -2,7 +2,7 @@
 
 In **ASSESSMENT > Assignments** teachers can create assignments for students.
 
-If the course has [groups](USERS.Groups), you can choose to list either the assignments for the groups to which you belong (_Only my groups_) or all the assignments for the course (_All groups_).
+If the course has [groups](USERS.Groups.en), you can choose to list either the assignments for the groups to which you belong (_Only my groups_) or all the assignments for the course (_All groups_).
 
 ## New assignment
 
