@@ -1,3 +1,5 @@
+[English](USERS.Connected.en) | [**Español**](USERS.Connected.es)
+
 # Usuarios conectados
 
 La opción **USUARIOS > Conectados** muestra información sobre las sesiones abiertas y los usuarios conectados actualmente.
