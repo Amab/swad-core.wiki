@@ -39,10 +39,10 @@ Tras pulsar en el enlace aparecerá un formulario en el cual debe introducir:
 Lo primero es intentar **recibir una nueva contraseña por correo electrónico**. Para ello, vaya a la opción [PERFIL > Entrar](PROFILE.LogIn.es) y pulse en el enlace **_¿Contraseña olvidada?_**. Aparecerá un formulario en el que debe escribir uno de estos tres identificadores:
 
 * su apodo (precedido por una @)
-* la dirección de correo electrónico que usted indicó en [su cuenta](PROFILE.Account)
+* la dirección de correo electrónico que usted indicó en [su cuenta](PROFILE.Account.es)
 * su ID (número de identidad/DNI/cédula/pasaporte...)
 
-y después pulsar en el botón _Recibir una nueva contraseña_. Si el identificador que introdujo (@apodo, correo o ID) es correcto, se generará una nueva contraseña aleatoria y se le enviará a la dirección de correo electrónico que usted indicó en [su cuenta](PROFILE.Account).
+y después pulsar en el botón _Recibir una nueva contraseña_. Si el identificador que introdujo (@apodo, correo o ID) es correcto, se generará una nueva contraseña aleatoria y se le enviará a la dirección de correo electrónico que usted indicó en [su cuenta](PROFILE.Account.es).
 
 Si no recibe ningún correo, puede deberse a varios motivos:
 
@@ -57,6 +57,6 @@ Si no recibe ningún correo, puede deberse a varios motivos:
 
 Si, tras intentarlo, sigue sin recibir un correo con una nueva contraseña, intente **contactar con un administrador/a**. Para ello:
 
-1. Vaya a una de sus [asignaturas](DEGREE.Courses) o [titulaciones](CENTRE.Degrees)
-2. Pulse en [USUARIOS > Otros > Administradores](USERS.Others)
+1. Vaya a una de sus [asignaturas](PROFILE.Courses.es) o [titulaciones](CENTRE.Degrees.es)
+2. Pulse en [USUARIOS > Otros > Administradores](USERS.Administrators.es)
 3. Intente contactar con uno de los administradores listados y pídale una nueva contraseña para su cuenta
