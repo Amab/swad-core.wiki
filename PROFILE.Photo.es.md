@@ -19,7 +19,7 @@ Aparecerá un formulario para subir o eliminar su foto.
 ## Privacidad de su foto
 
 Para cambiar la privacidad de su foto, vaya a una de estas opciones:
-* [PERFIL > Ficha > _Subir/Cambiar foto_](PROFILE.Photo.es) > Privacidad]
+* [PERFIL > Ficha](PROFILE.Record.es) > _Subir/Cambiar foto_ > Privacidad
 * [PERFIL > Preferencias > Privacidad](PROFILE.Preferences.es#privacidad)
 
 Puede seleccionar una de las siguientes opciones de privacidad:
