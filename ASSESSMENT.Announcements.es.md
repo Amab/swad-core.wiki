@@ -1,3 +1,5 @@
+[English](ASSESSMENT.Announcements.en) | [**Español**](ASSESSMENT.Announcements.es)
+
 # Convocatorias de examen
 
 En **EVALUACIÓN > Convocatorias** los profesores pueden crear convocatorias de examen para la asignatura actual. Las convocatorias se listan ordenadas por fecha, desde la más reciente a la más antigua. Cada una de las convocatorias se muestra en el [calendario](Calendar.es) como un evento marcado en color naranja con un enlace a la convocatoria.
