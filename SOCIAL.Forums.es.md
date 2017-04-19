@@ -39,7 +39,7 @@ Para cada una de las discusiones se muestran las siguientes columnas:
     * Si usted ha escrito algún comentario en la discusión se muestra su foto.
     * Icono que representa si la discusión tiene o no comentarios sin leer.
     * Icono para eliminar la hebra (aspa roja) (sólo si usted es [administrador o profesor](UserGuide.es#roles), dependiendo del foro).
-    * Icono para mover la discusión a otra hebra (tijeras) (sólo si usted es [administrador del sistema](UserGuide.es#roles)).
+    * Icono para mover la discusión a otro foro (tijeras) (sólo si usted es [administrador del sistema](UserGuide.es#roles)).
 * **Asunto**. Título de la discusión escrito por el autor del primer comentario.
 * **Primer comentario**. Fecha y hora del primer comentario de la discusión. Pulse sobre _Primer comentario_ para ordenar las discusiones según la fecha y hora del primer comentario, desde la fecha más reciente a la más antigua.
 * **Último comentario**. Fecha y hora del último comentario de la discusión. Pulse sobre _Último comentario_ para ordenar las discusiones según la fecha y hora del último comentario, desde la fecha más reciente a la más antigua.
@@ -50,3 +50,18 @@ Para cada una de las discusiones se muestran las siguientes columnas:
 
 ## Comentarios
 
+En el recuadro **Discusión: `<título de la discusión>`** se listan todos los comentarios de la discusión seleccionada agrupados en páginas, con 10 comentarios por página. Los comentarios aparecen ordenados desde el más antiguo al más reciente.
+
+Para cada uno de los comentarios se muestra la siguiente información:
+* Encabezado
+    * **Estado** del comentario. Icono que representa si usted había leído el comentario anteriormente o no.
+    * **Número de orden** del comentario dentro de la discusión.
+    * **Fecha y hora de publicación** del comentario.
+    * **Asunto**. Título del comentario. Normalmente todos los comentarios de una discusión tienen el mismo título, pero opcionalmente los usuarios pueden cambiar el asunto cuando envían un comentario. En todo caso el titulo de una discusión será siempre el asunto de su primer comentario.
+* Contenido
+    * Icono que indica si el **comentario está permitido o no**. Los [administradores y profesores](UserGuide.es#roles), dependiendo del foro, pueden censurar comentarios si estos incumplen las normas básicas de cortesía de foros ([_netiqueta_](https://es.wikipedia.org/wiki/Netiqueta)) pulsando en el icono _Censurar_ (ojo), o pueden volver a permitirlos pulsando en el icono _Permitir_ (ojo tachado).
+    * **Autor** del comentario.
+        * Fotografía.
+        * Nombre y apellidos.
+        * Número de comentarios totales en foros.
+    * **Contenido** del comentario.
