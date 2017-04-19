@@ -30,7 +30,7 @@ Next to the name of each forum two numbers are shown related to that forum (if t
 
 ## Threads
 
-In the box **Forum: `<forum name>`** all the threads of the selected forum are listed, grouped in pages, with 10 threads per page. The threads appear ordered from the most recent to the oldest, according to the date of:
+In the box **Forum: `<forum name>`** all the threads of the selected forum are listed grouped in pages, with 10 threads per page. The threads appear ordered from the most recent to the oldest, according to the date of:
 * The first post
 * The last post (default)
 
@@ -50,3 +50,18 @@ For each of the threads the following columns are shown:
 
 ## Posts
 
+In the box **Thread: `<thread title>`** all the posts of the selected thread are listed grouped in pages, with 10 posts per page. Posts are sorted from the oldest to the most recent.
+
+For each of the posts the following information is displayed:
+* Header
+    * **Status** of the post. Icon representing whether you had previously read the post or not.
+    * **Order number** of post within thread.
+    * **Date and time of publication** of the post.
+    * **Subject**. Title of post. Normally all posts in a thread have the same title, but users can optionally change the subject when they submit a post. In any case the title of a thread will always be the subject of its first comment.
+* Content
+    * Icon indicating whether **the post is allowed or not**. The [administrators and teachers](UserGuide.en#roles), depending on the forum, can ban posts if they violate the basic rules of courtesy of forums ([_netiquette_](https://en.wikipedia.org/wiki/Etiquette_in_technology)) by clicking on the icon _Ban_ (eye), or you can unban them by clicking on the icon _Unban_ (striked eye).
+    * **Author** of the comment.
+        * Photography.
+        * Name and surname.
+        * Number of total posts in forums.
+    * Full **text** of the post.
