@@ -22,13 +22,31 @@ Debajo del selector anterior puede elegir uno de los foros pulsando sobre el nom
 * **Titulación**: asuntos de la titulación
 * **Asignatura**: asuntos específicos sobre la asignatura
 
+La fila del foro seleccionado se muestra destacada con el fondo en color azul claro.
+
 Junto al nombre de cada foro se muestran dos números relacionados con ese foro (si no son 0):
 * **Número de discusiones totales**.
-* **Número de discusiones que tienen comentarios nuevos**. Se entiende por comentarios nuevos aquellos que son más recientes que el comentario más reciente que usted haya visto en ese foro.
-
-Si en un foro hay al menos una discusión con comentarios nuevos, ese foro se muestra en negrita.
+* **Número de discusiones que tienen comentarios nuevos**. Se entiende por comentarios nuevos aquellos que son más recientes que el comentario más reciente que usted haya visto en ese foro. Si en un foro hay al menos una discusión con comentarios nuevos, ese foro se muestra en negrita.
 
 ## Discusiones
+
+En el recuadro **Foro: `<nombre del foro>`** se listan todas las discusiones del foro seleccionado agrupadas en páginas, con 10 discusiones por página. Las discusiones aparecen ordenadas desde la más reciente a la más antigua, según la fecha de:
+* el primer comentario
+* el último comentario (opción por omisión)
+
+Para cada una de las discusiones se muestran las siguientes columnas:
+* **Estado** de la discusión.
+    * Si usted ha escrito algún comentario en la discusión se muestra su foto.
+    * Icono que representa si la discusión tiene o no comentarios sin leer.
+    * Icono para eliminar la hebra (aspa roja) (sólo si usted es [administrador o profesor](UserGuide.es#roles), dependiendo del foro).
+    * Icono para mover la discusión a otra hebra (tijeras) (sólo si usted es [administrador del sistema](UserGuide.es#roles)).
+* **Asunto**. Título de la discusión escrito por el autor del primer comentario.
+* **Primer comentario**. Fecha y hora del primer comentario de la discusión. Pulse sobre _Primer comentario_ para ordenar las discusiones según la fecha y hora del primer comentario, desde la fecha más reciente a la más antigua.
+* **Último comentario**. Fecha y hora del último comentario de la discusión. Pulse sobre _Último comentario_ para ordenar las discusiones según la fecha y hora del último comentario, desde la fecha más reciente a la más antigua.
+* **Número total de comentarios** en la discusión.
+* **Número de comentarios no leídos** por usted en la discusión.
+* **Número de escritores**. Usuarios distintos que han escrito al menos un comentario en la discusión.
+* **Número de lectores**. Usuarios distintos que han leído al menos un comentario en la discusión.
 
 ## Comentarios
 
