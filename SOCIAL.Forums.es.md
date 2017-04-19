@@ -48,6 +48,14 @@ Para cada una de las discusiones se muestran las siguientes columnas:
 * **Número de escritores**. Usuarios distintos que han escrito al menos un comentario en la discusión.
 * **Número de lectores**. Usuarios distintos que han leído al menos un comentario en la discusión.
 
+### Nueva discusión
+
+Para añadir una nueva discusión al foro seleccionado, vaya al formulario **Nueva discusión** situado bajo el listado de discusiones de dicho foro y rellene el **asunto** (título de la discusión) y el **contenido** del primer comentario. El contenido del comentario debe ser texto plano, pero puede incluir ecuaciones o fórmulas en LaTeX. Para escribir una fórmula matemática dentro de la línea de texto debe usar `\(LaTeX\)`, y para escribir una ecuación en LaTeX use `$$LaTeX$$` o `\[LaTeX\]`.
+
+Pulsando en el icono **Imagen** (cámara), puede adjuntar una imagen. La imagen puede ir acompañada opcionalmente por un título o atribución y por un enlace externo.
+
+Cuando finalice la edición del primer comentario de la nueva discusión, pulse el botón **Enviar** para publicarlo. La nueva discusión aparecerá al principio del listado de discusiones del foro actual, y el contenido del comentario se mostrará como único comentario de la discusión actual. Usted podrá eliminarlo pulsando el icono **Eliminar** (aspa roja) siempre que no haya respuestas (comentarios más recientes en la misma discusión).
+
 ## Comentarios
 
 En el recuadro **Discusión: `<título de la discusión>`** se listan todos los comentarios de la discusión seleccionada agrupados en páginas, con 10 comentarios por página. Los comentarios aparecen ordenados desde el más antiguo al más reciente.
@@ -64,4 +72,12 @@ Para cada uno de los comentarios se muestra la siguiente información:
         * Fotografía.
         * Nombre y apellidos.
         * Número de comentarios totales en foros.
-    * **Contenido** del comentario.
+    * **Texto** completo del comentario.
+
+### Nuevo comentario
+
+Para añadir un nuevo comentario a la discusión seleccionada, vaya al formulario **Nuevo comentario** situado bajo el listado de comentarios de dicha discusión y rellene el **asunto** y el **contenido** del comentario (el asunto aparece relleno y normalmente no tiene por qué cambiarlo). El contenido del comentario debe ser texto plano, pero puede incluir ecuaciones o fórmulas en LaTeX. Para escribir una fórmula matemática dentro de la línea de texto debe usar `\(LaTeX\)`, y para escribir una ecuación en LaTeX use `$$LaTeX$$` o `\[LaTeX\]`.
+
+Pulsando en el icono **Imagen** (cámara), puede adjuntar una imagen. La imagen puede ir acompañada opcionalmente por un título o atribución y por un enlace externo.
+
+Cuando finalice la edición del comentario, pulse el botón **Enviar** para publicarlo. El comentario se mostrará al final de la discusión actual. Usted podrá eliminarlo pulsando el icono **Eliminar** (aspa roja) siempre que no haya respuestas (comentarios más recientes en la misma discusión).
