@@ -22,13 +22,31 @@ Under the previous selector you can choose one of the forums by clicking on the 
 * **Degree**: degree issues
 * **Course**: specific issues about the course
 
+The selected forum row is highlighted with the background in light blue.
+
 Next to the name of each forum two numbers are shown related to that forum (if they are not 0):
 * **Number of total threads**.
-* **Number of threads that have new posts**. New posts are understood to be those that are more recent than the most recent post you have seen in that forum.
-
-If in a forum there is at least one thread with new posts, that forum is shown in bold.
+* **Number of threads that have new posts**. New posts are understood to be those that are more recent than the most recent post you have seen in that forum. If in a forum there is at least one thread with new posts, that forum is shown in bold.
 
 ## Threads
+
+In the box **Forum: `<forum name>`** all the threads of the selected forum are listed, grouped in pages, with 10 threads per page. The threads appear ordered from the most recent to the oldest, according to the date of:
+* The first post
+* The last post (default)
+
+For each of the threads the following columns are shown:
+* **Status** of the thread.
+    * If you have written any posts in the thread, your photo is displayed.
+    * Icon representing whether or not the thread has unread posts.
+    * Icon to remove the thread (red cross) (only if you are [administrator or teacher](UserGuide.en#roles), depending on the forum).
+    * Icon to move the thread to another forum (scissors) (only if you are [system administrator](UserGuide.en#roles)).
+* **Subject**. Title of the thread written by the author of the first post.
+* **First post**. Date and time of the first thread post. Click on _First post_ to sort the threads according to the date and time of the first post, from the most recent date to the oldest date.
+* **Last post**. Date and time of the last thread post. Click on _Last post_ to sort the threads according to the date and time of the last post, from the most recent date to the oldest date.
+* **Total number of posts** in the thread.
+* **Number of unread posts** by you in the thread.
+* **Number of writers**. Distinct users who have written at least one post in the thread.
+* **Number of readers**. Distinct users who have read at least one post in the thread.
 
 ## Posts
 
