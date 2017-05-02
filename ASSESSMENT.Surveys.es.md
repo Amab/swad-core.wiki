@@ -1,8 +1,8 @@
-[English](STATS.Surveys.en) | [**Español**](STATS.Surveys.es)
+[English](ASSESSMENT.Surveys.en) | [**Español**](ASSESSMENT.Surveys.es)
 
 # Encuestas
 
-En **ESTADÍSTICAS > Encuestas** los profesores y administradores pueden crear encuestas anónimas para estudiantes o profesores.
+En **EVALUACIÓN > Encuestas** los profesores y administradores pueden crear encuestas anónimas para estudiantes o profesores.
 
 Si hay una asignatura seleccionada, puede escoger entre listar las encuestas de los [grupos](USERS.Groups.es) a los que usted pertenece (_Sólo mis grupos_) o todas las encuestas de la asignatura (_Todos los grupos_).
 
