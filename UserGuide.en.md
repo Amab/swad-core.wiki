@@ -139,6 +139,7 @@ Evaluation of students in the selected course:
 * information on the [assessment system](ASSESSMENT.System.en)
 * [assignments](ASSESSMENT.Assignments.en)
 * [self-assessment tests](ASSESSMENT.Tests.en)
+* [surveys](ASSESSMENT.Surveys.en)
 * [exam announcements](ASSESSMENT.Announcements.en)
 * [student record card in the course](USERS.Students.en#course-record-card)
 
@@ -201,7 +202,6 @@ Communication between users:
 
 Statistics and monitoring of visits:
 
-* [surveys](STATS.Surveys.en)
 * big [figures](STATS.Figures.en) (system utilization)
 * [stats on degrees](STATS.Degrees.en)
 * [course indicators](STATS.Indicators.en)
