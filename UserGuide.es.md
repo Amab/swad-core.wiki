@@ -139,6 +139,7 @@ Evaluación de estudiantes de la asignatura seleccionada:
 * información del [sistema de evaluación](ASSESSMENT.System.es)
 * [actividades](ASSESSMENT.Assignments.es)
 * [tests de autoevaluación](ASSESSMENT.Tests.es)
+* [encuestas](ASSESSMENT.Surveys.es)
 * [convocatorias de examen](ASSESSMENT.Announcements.es)
 * [ficha del estudiante en la asignatura](USERS.Students.es#ficha-de-la-asignatura)
 
@@ -201,7 +202,6 @@ Comunicación entre usuarios:
 
 Estadísticas y monitorización de accesos:
 
-* [encuestas](STATS.Surveys.es)
 * grandes [cifras](STATS.Figures.es) (utilización del sistema)
 * [estadísticas de titulaciones](STATS.Degrees.es)
 * [indicadores de asignaturas](STATS.Indicators.es)
