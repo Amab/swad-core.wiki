@@ -18,7 +18,7 @@ Si la asignatura no tenía profesores, la [notificación](MESSAGES.Notifications
 
 Los profesores o administradores revisarán su solicitud y la aceptarán o denegarán usando la opción [USUARIOS > Solicitudes](USERS.Requests.es).
 
-Cuando un profesor o administrador acepte su inscripción, usted recibirá una [notification](MESSAGES.Notifications.es) de aceptación que le llevará a **USUARIOS > Estudiantes > Inscripción** o a **USUARIOS > Profesores > Inscripción**, dependiendo del rol solicitado. Allí se le formulará la siguiente pregunta:
+Cuando un profesor o administrador acepte su inscripción, usted recibirá una [notificación](MESSAGES.Notifications.es) de aceptación que le llevará a **USUARIOS > Estudiantes > Inscripción** o a **USUARIOS > Profesores > Inscripción**, dependiendo del rol solicitado. Allí se le formulará la siguiente pregunta:
 
 > Un profesor/a o un administrador/a le ha inscrito como estudiante en la asignatura `X`. ¿Confirma la inscripción o prefiere ser eliminado/a de la asignatura?
 
