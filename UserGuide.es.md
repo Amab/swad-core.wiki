@@ -19,7 +19,7 @@ El elemento centro de esta jerarquía es la asignatura, en la que se pueden insc
 
 ## Roles
 
-Cada usuario tiene un rol de estudiante o profesor en cada una de las asignatura en las que está inscrito. Además, algunos usuario puede ser administradores.
+Cada usuario tiene un rol de estudiante o profesor en cada una de las asignatura en las que está inscrito. Además, algunos usuarios puede ser administradores.
 
 Estos son todos los roles disponibles:
 
@@ -115,7 +115,7 @@ Gestión de asignaturas de la titulación seleccionada:
 
 * [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](DEGREE.Information.es) sobre la titulación seleccionada
-* listado y edición de [courses](DEGREE.Courses.es) de la titulación seleccionada
+* listado y edición de [asignaturas](DEGREE.Courses.es) de la titulación seleccionada
 * [calendario](Calendar.es) académico
 
 ## ASIGNATURA
