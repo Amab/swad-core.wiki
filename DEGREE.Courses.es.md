@@ -45,4 +45,4 @@ Debajo del recuadro para crear una nueva asignatura se muestra un segundo recuad
     * **editar** código, año/semestre y nombres
     * **eliminar** la asignatura (si no tiene ningún usuario) pulsando en el icono _Eliminar_ (aspa roja)
 
-    Como medida de seguridad, para eliminar una asignatura es obligatorio que no hay ningún usuario inscrito en ella, es decir, que la asignatura no tenga ni estudiantes ni profesores. Si usted está identificado como profesor o administrador, puede eliminar los usuarios de la asignatura en [USUARIOS > Estudiantes](Users.Students.es) y [USUARIOS > Profesores](Users.Teachers.es).
+    Como medida de seguridad, para eliminar una asignatura es obligatorio que no haya ningún usuario inscrito en ella, es decir, que la asignatura no tenga ni estudiantes ni profesores. Si usted está identificado como profesor o administrador, puede eliminar los usuarios de la asignatura en [USUARIOS > Estudiantes](Users.Students.es) y [USUARIOS > Profesores](Users.Teachers.es).
