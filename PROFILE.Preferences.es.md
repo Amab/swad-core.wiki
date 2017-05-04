@@ -5,9 +5,10 @@
 En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes elementos:
 
 * [Idioma](#idioma)
+* [Calendario](#calendario)
+* [Fechas](#fechas)
 * [Iconos](#iconos)
 * [Menú](#men%C3%BA)
-* [Calendario](#calendario)
 * [Tema](#tema) (colores)
 * [Columnas](#columnas)
 * [Privacidad](#privacidad)
@@ -25,6 +26,17 @@ En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes
 * Polski
 * Português
 
+## Calendario
+
+* Primer día de la semana: lunes (opción por omisión)
+* Primer día de la semana: domingo
+
+## Fechas
+
+* AAAA-MM-DD
+* DD mmm AAAA
+* mmm DD, AAAA
+
 ## Iconos
 
 * [Awesome](http://fontawesome.io/icons/) (opción por omisión)
@@ -34,11 +46,6 @@ En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes
 
 * Horizontal (opción por omisión)
 * Vertical
-
-## Calendario
-
-* Primer día de la semana: lunes (opción por omisión)
-* Primer día de la semana: domingo
 
 ## Tema
 
