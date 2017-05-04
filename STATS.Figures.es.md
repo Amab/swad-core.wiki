@@ -32,9 +32,10 @@ Se muestra un formulario con dos menús desplegables:
     * [Encuestas](#encuestas)
     * [Webs / redes sociales](#webs--redes-sociales)
     * [Idioma](#idioma)
+    * [Calendario](#calendario)
+    * [Formato de fechas](#fechas)
     * [Iconos](#iconos)
     * [Menú](#men%C3%BA)
-    * [Calendario](#calendario)
     * [Tema](#tema)
     * [Columnas](#columnas)
     * [Privacidad](#privacidad)
@@ -324,6 +325,22 @@ Para cada [idioma](PROFILE.Preferences.es#idioma), esta estadística muestra inf
 * Número de usuarios que han elegido ese idioma
 * Porcentaje de usuarios que han elegido ese idioma
 
+## Calendario
+
+Para cada una de las dos opciones del [primer día de la semana (lunes o domingo)](PROFILE.Preferences.es#calendario), se muestra información sobre:
+
+* Calendario (primer día de la semana: lunes / martes)
+* Número de usuarios que han elegido esa opción
+* Porcentaje de usuarios que han elegido esa opción
+
+## Fechas
+
+Para cada uno de los [formatos de fechas](PROFILE.Preferences.es#fechas), se muestra información sobre:
+
+* Formato de fechas
+* Número de usuarios que han elegido esa opción
+* Porcentaje de usuarios que han elegido esa opción
+
 ## Iconos
 
 Para cada [conjunto de iconos](PROFILE.Preferences.es#iconos), esta estadística muestra información sobre:
@@ -339,14 +356,6 @@ Para cada [diseño de menú](PROFILE.Preferences#men%C3%BA), esta estadística m
 * Diseño de menú (horizontal / vertical)
 * Número de usuarios que han elegido ese diseño de menú
 * Porcentaje de usuarios que han elegido ese diseño de menú
-
-## Calendario
-
-Para cada una de las dos opciones del [primer día de la semana (lunes o domingo)](PROFILE.Preferences.es#calendario), se muestra información sobre:
-
-* Calendario (primer día de la semana: lunes / martes)
-* Número de usuarios que han elegido esa opción
-* Porcentaje de usuarios que han elegido esa opción
 
 ## Tema
 
