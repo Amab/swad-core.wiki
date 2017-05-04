@@ -32,9 +32,10 @@ A form is shown with two drop-down menus:
     * [Surveys](#surveys)
     * [Webs / social networks](#webs--social-networks)
     * [Language](#language)
+    * [Calendar](#calendar)
+    * [Date format](#dates)
     * [Icons](#icons)
     * [Menu](#menu)
-    * [Calendar](#calendar)
     * [Theme](#theme)
     * [Columns](#columns)
     * [Privacy](#privacy)
@@ -324,6 +325,22 @@ For each [language](PROFILE.Preferences.en#language), this statistic displays in
 * Number of users who have chosen that language
 * Percentage of users who have chosen that language
 
+## Calendar
+
+For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences.en#calendar), information is displayed about:
+
+* Calendar (first day of the week: Monday / Sunday)
+* Number of users who have chosen that option
+* Percentage of users who have chosen that option
+
+## Dates
+
+For each of the date formats, information is displayed about:
+
+* Date format
+* Number of users who have chosen that option
+* Percentage of users who have chosen that option
+
 ## Icons
 
 For each [icon set](PROFILE.Preferences.en#icons), this statistic displays information about:
@@ -339,14 +356,6 @@ For each [menu layout](PROFILE.Preferences.en#menu), this statistic displays inf
 * Menu layout (horizontal / vertical)
 * Number of users who have chosen that menu layout
 * Percentage of users who have chosen that menu layout
-
-## Calendar
-
-For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences.en#calendar), information is displayed about:
-
-* Calendar (first day of the week: Monday / Sunday)
-* Number of users who have chosen that option
-* Percentage of users who have chosen that option
 
 ## Theme
 
