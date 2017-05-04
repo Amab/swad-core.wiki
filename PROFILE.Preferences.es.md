@@ -33,7 +33,7 @@ En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes
 
 ## Fechas
 
-* AAAA-MM-DD
+* AAAA-MM-DD (opción por omisión)
 * DD mmm AAAA
 * mmm DD, AAAA
 
