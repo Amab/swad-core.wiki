@@ -33,7 +33,7 @@ In **PROFILE > Preferences** you can change your preferences on the following fe
 
 ## Dates
 
-* YYYY-MM-DD
+* YYYY-MM-DD (default)
 * DD Mmm YYYY
 * Mmm DD, YYYY
 
