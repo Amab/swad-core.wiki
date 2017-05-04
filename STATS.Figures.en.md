@@ -335,7 +335,7 @@ For each of the two options on the [first day of the week (Monday or Sunday)](PR
 
 ## Dates
 
-For each of the date formats, information is displayed about:
+For each of the [date formats](PROFILE.Preferences.en#dates), information is displayed about:
 
 * Date format
 * Number of users who have chosen that option
