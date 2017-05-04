@@ -5,9 +5,10 @@
 In **PROFILE > Preferences** you can change your preferences on the following features:
 
 * [Language](#language)
+* [Calendar](#calendar)
+* [Dates](#dates)
 * [Icons](#icons)
 * [Menu](#menu)
-* [Calendar](#calendar)
 * [Theme](#theme) (colors)
 * [Columns](#columns)
 * [Privacy](#privacy)
@@ -25,6 +26,17 @@ In **PROFILE > Preferences** you can change your preferences on the following fe
 * Polski
 * Português
 
+## Calendar
+
+* First day of the week: Monday (default)
+* First day of the week: Sunday
+
+## Dates
+
+* YYYY-MM-DD
+* DD Mmm YYYY
+* Mmm DD, YYYY
+
 ## Icons
 
 * [Awesome](http://fontawesome.io/icons/) (default)
@@ -34,11 +46,6 @@ In **PROFILE > Preferences** you can change your preferences on the following fe
 
 * Horizontal (default)
 * Vertical
-
-## Calendar
-
-* First day of the week: Monday (default)
-* First day of the week: Sunday
 
 ## Theme
 
