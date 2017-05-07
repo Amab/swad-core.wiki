@@ -4,17 +4,21 @@
 
 In **PROFILE > Preferences** you can change your preferences on the following features:
 
-* [Language](#language)
-* [Calendar](#calendar)
-* [Dates](#dates)
-* [Icons](#icons)
-* [Menu](#menu)
-* [Theme](#theme) (colors)
-* [Columns](#columns)
+* [Internationalization](#internationalization)
+    * [Language](#language)
+    * [Calendar](#calendar)
+    * [Dates](#dates)
+* [Design](#design)
+    * [Icons](#icons)
+    * [Menu](#menu)
+    * [Theme](#theme) (colors)
+    * [Columns](#columns)
 * [Privacy](#privacy)
 * [Notifications](#notifications)
 
-## Language
+## Internationalization
+
+### Language
 
 * Català
 * Deutsch
@@ -26,35 +30,37 @@ In **PROFILE > Preferences** you can change your preferences on the following fe
 * Polski
 * Português
 
-## Calendar
+### Calendar
 
 * First day of the week: Monday (default)
 * First day of the week: Sunday
 
-## Dates
+### Dates
 
 * YYYY-MM-DD (default)
 * DD Mmm YYYY
 * Mmm DD, YYYY
 
-## Icons
+## Design
+
+### Icons
 
 * [Awesome](http://fontawesome.io/icons/) (default)
 * [Nuvola](http://www.icon-king.com/projects/nuvola/)
 
-## Menu
+### Menu
 
 * Horizontal (default)
 * Vertical
 
-## Theme
+### Theme
 
 * _White_ (default)
 * _Grey_
 * _Blue_
 * _Yellow_
 
-## Columns
+### Columns
 
 * Display central area only
 * Display right column
