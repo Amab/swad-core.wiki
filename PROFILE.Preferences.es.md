@@ -4,17 +4,21 @@
 
 En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes elementos:
 
-* [Idioma](#idioma)
-* [Calendario](#calendario)
-* [Fechas](#fechas)
-* [Iconos](#iconos)
-* [Menú](#men%C3%BA)
-* [Tema](#tema) (colores)
-* [Columnas](#columnas)
+* [Internacionalización](#internacionalizaci%C3%B3n)
+    * [Idioma](#idioma)
+    * [Calendario](#calendario)
+    * [Fechas](#fechas)
+* [Diseño](#dise%C3%B1o)
+    * [Iconos](#iconos)
+    * [Menú](#men%C3%BA)
+    * [Tema](#tema) (colores)
+    * [Columnas](#columnas)
 * [Privacidad](#privacidad)
 * [Notificaciones](#notificaciones)
 
-## Idioma
+## Internacionalización
+
+### Idioma
 
 * Català
 * Deutsch
@@ -26,35 +30,37 @@ En **PERFIL > Preferencias** puede cambiar sus preferencias sobre los siguientes
 * Polski
 * Português
 
-## Calendario
+### Calendario
 
 * Primer día de la semana: lunes (opción por omisión)
 * Primer día de la semana: domingo
 
-## Fechas
+### Fechas
 
 * AAAA-MM-DD (opción por omisión)
 * DD mmm AAAA
 * mmm DD, AAAA
 
-## Iconos
+## Diseño
+
+### Iconos
 
 * [Awesome](http://fontawesome.io/icons/) (opción por omisión)
 * [Nuvola](http://www.icon-king.com/projects/nuvola/)
 
-## Menú
+### Menú
 
 * Horizontal (opción por omisión)
 * Vertical
 
-## Tema
+### Tema
 
 * _White_ (opción por omisión)
 * _Grey_
 * _Blue_
 * _Yellow_
 
-## Columnas
+### Columnas
 
 * Mostrar sólo el área central
 * Mostrar la columna derecha
