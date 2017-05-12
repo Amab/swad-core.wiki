@@ -33,7 +33,7 @@ Finalmente se muestra el **listado de fotografías promedio de las titulaciones*
     * Con fotos
     * Sin fotos
 
-    En este caso los estudiantes están agrupoados por sexo, en las siguientes columnas:
+    En este caso los estudiantes están agrupados por sexo, en las siguientes columnas:
 
     * Desconocido
     * Mujeres
