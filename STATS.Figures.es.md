@@ -54,9 +54,10 @@ Esta opción muestra una tabla con las siguientes columnas:
 y las siguientes filas:
 
 * Estudiantes
+* Profesores no editores
 * Profesores
-* Total	(estudiantes y profesores)
-* Invitados
+* Total	(usuarios únicos inscritos en asignaturas: estudiantes, profesores no editores y profesores)
+* Invitados (usuarios no inscritos en ninguna asignatura)
 
 ## Ranking
 
