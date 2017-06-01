@@ -25,7 +25,7 @@ These are all available roles:
 
 0. _Unknown_: User not logged in
 1. _Guest_: User not belonging to any course
-2. _Visitor_: Student or teacher in other courses but not belonging to the current course
+2. _User_: Student or teacher outside of her/his courses
 3. _Student_: Student in current course
 4. _Non-editing teacher_: Teacher in current course without permission to edit 
 5. _Teacher_: Teacher in current course with permission to edit 
