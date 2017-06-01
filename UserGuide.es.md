@@ -25,7 +25,7 @@ Estos son todos los roles disponibles:
 
 0. _Desconocido_: Usuario no identificado (que no ha iniciado sesión)
 1. _Invitado_: Usuario que no pertenece a ninguna asignatura
-2. _Visitante_: Estudiante o profesor en otras asignaturas pero que no pertenece a la asignatura actual
+2. _Usuario_: Estudiante o profesor fuera de sus asignaturas
 3. _Estudiante_: Estudiante en la asignatura actual
 4. _Profesor no editor_: Profesor de la asignatura actual sin permiso para editar
 5. _Profesor_: Profesor de la asignatura actual con permiso para editar
