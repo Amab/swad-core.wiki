@@ -54,9 +54,10 @@ This option displays a table with the following columns:
 and the following rows:
 
 * Students
+* Non-editing teachers
 * Teachers
-* Total	(students and teachers)
-* Guests
+* Total	(unique users registered in courses: students, non-editing teachers and teachers)
+* Guests (user not registered in courses)
 
 ## Ranking
 
