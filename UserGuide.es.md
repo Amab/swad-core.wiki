@@ -33,11 +33,11 @@ Cuando haya creado su cuenta, la plataforma le solicitará algunos datos mínimo
 * El primer dato que la plataforma le pedirá nada más crear su cuenta, en [PERFIL > Cuenta](PROFILE.Account.es), es su número de identificación (DNI, cédula, pasaporte...). Este dato es opcional, pero es recomendable que lo rellene porque facilita el proceso de [inscripción](USERS.SignUp.es) de usuarios en asignaturas y la [consulta de calificaciones](FILES.Marks.es).
 * A continuación, debe rellenar obligatoriamente los datos marcados con * en [PERFIL > Ficha](PROFILE.Record.es).
 * Finalmente, debe rellenar obligatoriamente su institución en [PERFIL > Ficha > Editar mi institución](PROFILE.Institution.es).
-Con esto, ya ha finalizado el proceso de creación de su cuenta de usuario. A continuación, usted podrá crear asignaturas o solicitar su inscripción en asignaturas existentes.
+Con esto, ya ha finalizado el proceso de creación de su cuenta de usuario.
 
 ### 4. Enviar su fotografía
 
-Le recomendamos que vaya a [PERFIL > Ficha > Subir foto] y envíe un archivo JPG con su fotografía de tipo carné, en la que su rostro aparezca bien iluminado, en posición frontal, y el fondo tras su cabeza sea blanco o muy claro.
+Le recomendamos que vaya a [PERFIL > Ficha > Subir foto](PROFILE.Photo.es) y envíe un archivo [JPG](https://es.wikipedia.org/wiki/Joint_Photographic_Experts_Group) con su fotografía de tipo carné, en la que su rostro aparezca bien iluminado en posición frontal y el fondo tras su cabeza sea blanco o muy claro.
 
 ### 5. Cambiar sus preferencias
 
@@ -57,13 +57,16 @@ Si no encuentra su institución, centro, titulación o asignatura, puede crearlo
 
 ### 7. Inscribirse en asignaturas
 
-Cuando haya encontrado o creado una asignatura, sitúese en esa asignatura. Sabrá que está en la asignatura cuando vea el nombre de la asignatura en grande en la parte superior central de la página y la primera pestaña de navegación sea "ASIGNATURA". Entonces pulse en la pestaña "USUARIOS" y en la opción ["Inscribirme"]. Elija el rol deseado (estudiante, profesor no editor o profesor) y confirme su petición. Su petición será revisada por un profesor o un administrador en un plazo que puede variar entre pocos minutos y unas horas. Usted recibirá una notificación cuando se acepte su inscripción. Si ha transcurrido aproximadamente un día sin que nadie revise su solicitud de inscripción, repita la solicitud o póngase en contacto con el profesor o administrador [escribiéndole un mensaje](MESSAGES.Write.es).
+Cuando haya encontrado o creado una asignatura, sitúese en esa asignatura. Sabrá que está en la asignatura cuando vea el nombre de la asignatura en grande en la parte superior central de la página y la primera pestaña de navegación sea _ASIGNATURA_. Entonces pulse en la pestaña _USUARIOS_ y dentro de ella en la opción [_Inscribirme_](USERS.SignUp.en). Elija el rol deseado (estudiante, profesor no editor o profesor) y confirme su petición. Su solicitud será revisada por un profesor o un administrador en un plazo que puede variar entre pocos minutos y unas horas. Usted recibirá una notificación cuando se acepte su inscripción. Si ha transcurrido aproximadamente un día sin que nadie revise su solicitud de inscripción, repita la solicitud o póngase en contacto con el profesor o administrador [escribiéndole un mensaje](MESSAGES.Write.es).
 
 ### 8. Aceptar su inscripción
 
-Cuando un profesor o administrador haya revisado su solicitud de inscripción y la haya confirmado, usted recibirá normalmente una [notificación de inscripción](MESSAGES.Notifications.es), siempre que no haya desactivado este tipo de notificación en [PERFIL > Preferencias > Notificaciones](PROFILE.Preferences.es#notificaciones). Para ir a la asignatura:
+Cuando un profesor o administrador haya revisado su solicitud de inscripción y la haya confirmado, usted recibirá normalmente una [notificación de inscripción](MESSAGES.Notifications.es), siempre que no haya desactivado este tipo de notificación en [PERFIL > Preferencias > Notificaciones](PROFILE.Preferences.es#notificaciones).
+
+Para ir a la asignatura en la que usted solicitó su inscripción:
 * Puede pulsar en la [notificación de inscripción](MESSAGES.Notifications.es).
-* Puede seleccionar la asignatura en el menú desplegable "Asignatura" de la parte superior central.
+* Puede seleccionar la asignatura en el menú desplegable de la parte superior central.
+
 Al entrar en la asignatura, le aparecerá un [mensaje preguntando si acepta la inscripción, con dos botones](USERS.SignUp.es#confirmar-inscripci%C3%B3n):
 * Confirmar mi inscripción (verde)
 * Eliminarme de esta asignatura (rojo)
