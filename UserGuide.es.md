@@ -70,9 +70,17 @@ Al entrar en la asignatura, le aparecerá un [mensaje preguntando si acepta la i
 
 Pulse el botón verde para confirmar su inscripción. En la parte superior derecha, delante de su foto y su nombre, verá su rol en la asignatura.
 
-A partir de este momento, usted debería estar situado en la asignatura y comenzar a usarla con normalidad. Consulte la sección [Pestañas y opciones dentro de las pestañas](#pesta%C3%B1as-y-opciones-dentro-de-las-pesta%C3%B1as) para saber más sobre todo lo que puede hacer.
+### 9. Inscribir estudiantes
 
 Si usted es profesor en la asignatura, una de las tareas más importantes a realizar es [inscribir a sus estudiantes en la asignatura](USERS.Administration.es) o pedirles que [soliciten su inscripción en la asignatura](USERS.SignUp.en), ya que sin estudiantes las asignaturas serían espacios sin utilidad en la mayoría de los casos.
+
+### 10. Trabajo habitual en la asignatura
+
+A partir de este momento, usted debería estar situado en la asignatura y comenzar a usarla con normalidad.
+
+Si en algún momento desea cambiar de asignatura, lo más cómodo es usar el menú desplegable "Asignatura" de la parte superior central. También puede hacerlo en [PERFIL > Asignaturas](PROFILE.Courses.es)
+
+Consulte la sección [Pestañas y opciones dentro de las pestañas](#pesta%C3%B1as-y-opciones-dentro-de-las-pesta%C3%B1as) para saber más sobre todo lo que puede hacer.
 
 ## Organización jerárquica
 
