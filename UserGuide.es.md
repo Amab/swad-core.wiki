@@ -117,9 +117,14 @@ Una vez confirmada su inscripción en la asignatura, usted podrá:
     * Escribir [mensajes privados](MESSAGES.Write.es)
     * Leer sus [mensajes recibidos (bandeja de entrada)](MESSAGES.Received.es)
     * Leer sus [mensajes enviados](MESSAGES.Sent.es)
-    * Crear un mensaje de [correo electrónico para sus estudiantes](MESSAGES.Sent.es)
+    * Crear un mensaje de [correo electrónico para sus estudiantes](MESSAGES.Email.es)
 * En la pestaña ESTADÍSTICAS:
- 
+    * Consultar [cifras de uso de la plataforma](STATS.Figures.es)
+    * Consultar [estadísticas de titulaciones](STATS.Degrees.es)
+    * Consultar [indicadores de asignaturas](STATS.Indicators.es)
+    * Consultar [accesos globales y accesos a la asignatura](STATS.Visits.es)
+    * Generar su [informe de uso de la plataforma](STATS.Report.es)
+    * Listar sus [acciones más frecuentes](STATS.Frequent.es)
 ### 10. Si es usted estudiante...
 
 Una vez confirmada su inscripción en la asignatura, puede:
