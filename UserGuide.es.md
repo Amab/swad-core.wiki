@@ -78,9 +78,9 @@ Si usted es profesor en la asignatura, una de las tareas más importantes a real
 
 A partir de este momento, usted debería estar situado en la asignatura y comenzar a usarla con normalidad.
 
-Si en algún momento desea cambiar de asignatura, lo más cómodo es usar el menú desplegable "Asignatura" de la parte superior central. También puede hacerlo en [PERFIL > Asignaturas](PROFILE.Courses.es)
+Si en algún momento desea cambiar de asignatura, lo más cómodo es usar el menú desplegable de la parte superior central, donde se listan todas sus asignaturas. También puede usar [PERFIL > Asignaturas](PROFILE.Courses.es) para el mismo fin.
 
-Consulte la sección [Pestañas y opciones dentro de las pestañas](#pesta%C3%B1as-y-opciones-dentro-de-las-pesta%C3%B1as) para saber más sobre todo lo que puede hacer.
+Para saber más sobre todo lo que puede hacer una vez confirmada su inscripción, consulte la sección [Pestañas y opciones dentro de las pestañas](#pesta%C3%B1as-y-opciones-dentro-de-las-pesta%C3%B1as).
 
 ## Organización jerárquica
 
