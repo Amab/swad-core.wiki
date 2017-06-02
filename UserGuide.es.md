@@ -10,7 +10,7 @@ SWAD integra en una herramienta web diversas funciones para apoyar el aprendizaj
 
 ## ¿Cómo empezar?
 
-Si usted nunca ha utilizado SWAD, puede crear una nueva cuenta gratuitamente y comenzar a utilizar la plataforma de forma inmediata, siguiendo estos 10 pasos:
+Si usted nunca ha utilizado SWAD, puede crear una nueva cuenta gratuitamente y comenzar a utilizar la plataforma de forma inmediata siguiendo estos 10 pasos:
 
 ### 1. Elegir el portal web
 
