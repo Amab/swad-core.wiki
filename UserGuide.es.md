@@ -107,7 +107,7 @@ Una vez confirmada su inscripción en la asignatura, usted podrá:
     * Administrar las [solicitudes de inscripción](USERS.Requests.es)
     * Ver los [usuarios conectados](USERS.Connected.es)
 * En la pestaña SOCIAL:
-    * Ver el [timeline social](SOCIAL.Timeline.es)
+    * Leer y escribir en el [timeline social](SOCIAL.Timeline.es)
     * Ver [perfiles de usuarios a los que seguir](SOCIAL.Profiles.es)
     * Participar en [foros de discusión](SOCIAL.Forums.es)
 * En la pestaña MENSAJES:
@@ -125,10 +125,106 @@ Una vez confirmada su inscripción en la asignatura, usted podrá:
     * Consultar [accesos globales y accesos a la asignatura](STATS.Visits.es)
     * Generar su [informe de uso de la plataforma](STATS.Report.es)
     * Listar sus [acciones más frecuentes](STATS.Frequent.es)
-### 10. Si es usted estudiante...
+
+### 10. Si es usted profesor no editor...
+
+Una vez confirmada su inscripción en la asignatura, usted podrá:
+
+* En la pestaña ASIGNATURA:
+    * Ver [información sobre la asignatura](COURSE.Information.es)
+    * Ver la [guía docente de la asignatura](COURSE.Guide.es)
+    * Ver el [programa de la asignatura](COURSE.Syllabus.es)
+    * Ver la [bibliografía de la asignatura](COURSE.Bibliography.es)
+    * Ver las [preguntas frecuentes sobre la asignatura](COURSE.FAQ.es)
+    * Ver [enlaces relacionados con la asignatura](COURSE.Links.es)
+    * Ver el [horario de clases de la asignatura](COURSE.Timetable.es)
+* En la pestaña EVALUACIÓN:
+    * Ver el [sistema de evaluación de la asignatura](ASSESSMENT.System.es)
+    * Ver [actividades para los estudiantes](ASSESSMENT.Assignments.es)
+    * Realizar [exámenes de tipo test](ASSESSMENT.Tests.es)
+    * Contestar [encuestas](ASSESSMENT.Surveys.es)
+    * Ver [convocatorias de exámenes](ASSESSMENT.Announcements.es)
+* En la pestaña ARCHIVOS:
+    * Ver [documentos para los estudiantes de la asignatura](FILES.Documents.es)
+    * Subir [documentos privados para los profesores de la asignatura](FILES.Private.es)
+    * Ver y editar [documentos compartidos por todos los usuarios de la asignatura](FILES.Shared.es)
+    * Ver los [trabajos enviados por los estudiantes](FILES.Homework.es)
+    * Ver [archivos de calificaciones](FILES.Marks.es)
+* En la pestaña USUARIOS:
+    * Consultar sus [grupos](USERS.Groups.es)
+    * [Listar estudiantes](USERS.Students.es)
+    * [Listar profesores](USERS.Teachers.es)
+    * [Listar administradores](USERS.Administrators.es)
+    * Consultar la [asistencia de los estudiantes a clase](USERS.Attendance.es)
+    * Ver los [usuarios conectados](USERS.Connected.es)
+* En la pestaña SOCIAL:
+    * Leer y escribir en el [timeline social](SOCIAL.Timeline.es)
+    * Ver [perfiles de usuarios a los que seguir](SOCIAL.Profiles.es)
+    * Participar en [foros de discusión](SOCIAL.Forums.es)
+* En la pestaña MENSAJES:
+    * Leer sus [notificaciones](MESSAGES.Notifications.es)
+    * Leer [anuncios globales](MESSAGES.Announcements.es)
+    * Ver [avisos públicos relacionados con la asignatura (notas amarillas)](MESSAGES.Notices.es)
+    * Escribir [mensajes privados](MESSAGES.Write.es)
+    * Leer sus [mensajes recibidos (bandeja de entrada)](MESSAGES.Received.es)
+    * Leer sus [mensajes enviados](MESSAGES.Sent.es)
+    * Crear un mensaje de [correo electrónico para sus estudiantes](MESSAGES.Email.es)
+* En la pestaña ESTADÍSTICAS:
+    * Consultar [cifras de uso de la plataforma](STATS.Figures.es)
+    * Consultar [estadísticas de titulaciones](STATS.Degrees.es)
+    * Consultar [indicadores de asignaturas](STATS.Indicators.es)
+    * Consultar [accesos globales y accesos a la asignatura](STATS.Visits.es)
+    * Generar su [informe de uso de la plataforma](STATS.Report.es)
+    * Listar sus [acciones más frecuentes](STATS.Frequent.es)
+
+### 11. Si es usted estudiante...
 
 Una vez confirmada su inscripción en la asignatura, puede:
 
+* En la pestaña ASIGNATURA:
+    * Ver [información sobre la asignatura](COURSE.Information.es)
+    * Ver la [guía docente de la asignatura](COURSE.Guide.es)
+    * Ver el [programa de la asignatura](COURSE.Syllabus.es)
+    * Ver la [bibliografía de la asignatura](COURSE.Bibliography.es)
+    * Ver las [preguntas frecuentes sobre la asignatura](COURSE.FAQ.es)
+    * Ver [enlaces relacionados con la asignatura](COURSE.Links.es)
+    * Ver el [horario de clases de la asignatura](COURSE.Timetable.es)
+* En la pestaña EVALUACIÓN:
+    * Ver el [sistema de evaluación de la asignatura](ASSESSMENT.System.es)
+    * Ver [actividades para los estudiantes](ASSESSMENT.Assignments.es)
+    * Realizar [exámenes de tipo test](ASSESSMENT.Tests.es)
+    * Contestar [encuestas](ASSESSMENT.Surveys.es)
+    * Ver [convocatorias de exámenes](ASSESSMENT.Announcements.es)
+* En la pestaña ARCHIVOS:
+    * Descargar [documentos para los estudiantes de la asignatura](FILES.Documents.es)
+    * Ver y editar [documentos compartidos por todos los usuarios de la asignatura](FILES.Shared.es)
+    * Enviar [trabajos](FILES.Homework.es)
+    * Consultar [sus calificaciones](FILES.Marks.es)
+* En la pestaña USUARIOS:
+    * Inscribirse en [grupos](USERS.Groups.es)
+    * [Listar estudiantes](USERS.Students.es)
+    * [Listar profesores](USERS.Teachers.es)
+    * [Listar administradores](USERS.Administrators.es)
+    * Consultar su [asistencia a clase](USERS.Attendance.es)
+    * Ver los [usuarios conectados](USERS.Connected.es)
+* En la pestaña SOCIAL:
+    * Leer y escribir en el [timeline social](SOCIAL.Timeline.es)
+    * Ver [perfiles de usuarios a los que seguir](SOCIAL.Profiles.es)
+    * Participar en [foros de discusión](SOCIAL.Forums.es)
+* En la pestaña MENSAJES:
+    * Leer sus [notificaciones](MESSAGES.Notifications.es)
+    * Leer [anuncios globales](MESSAGES.Announcements.es)
+    * Leer [avisos públicos relacionados con la asignatura (notas amarillas)](MESSAGES.Notices.es)
+    * Escribir [mensajes privados](MESSAGES.Write.es)
+    * Leer sus [mensajes recibidos (bandeja de entrada)](MESSAGES.Received.es)
+    * Leer sus [mensajes enviados](MESSAGES.Sent.es)
+* En la pestaña ESTADÍSTICAS:
+    * Consultar [cifras de uso de la plataforma](STATS.Figures.es)
+    * Consultar [estadísticas de titulaciones](STATS.Degrees.es)
+    * Consultar [indicadores de asignaturas](STATS.Indicators.es)
+    * Consultar [accesos globales y accesos a la asignatura](STATS.Visits.es)
+    * Generar su [informe de uso de la plataforma](STATS.Report.es)
+    * Listar sus [acciones más frecuentes](STATS.Frequent.es)
 
 ## Organización jerárquica
 
