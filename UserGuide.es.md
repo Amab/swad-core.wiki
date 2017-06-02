@@ -12,7 +12,7 @@ SWAD integra en una herramienta web diversas funciones para apoyar el aprendizaj
 
 Si usted nunca ha utilizado SWAD, puede crear una nueva cuenta gratuitamente y comenzar a utilizar la plataforma de forma inmediata.
 
-### 1. Elegir del portal web
+### 1. Elegir el portal web
 
 Lo primero que tiene que hacer es elegir la web adecuada:
 
@@ -23,11 +23,23 @@ La plataforma se mostrará en el idioma preestablecido en la configuración de s
 
 ### 2. Crear una nueva cuenta de usuario
 
-En la parte inferior de la página de entrada verá un recuadro con el título "¿No tiene cuenta...? Regístrese" y un botón verde con el rótulo "Crear cuenta". Si aún no dispone de una cuenta pulse el botón verde y siga las [instrucciones para crear una nueva cuenta](PROFILE.SignUp.es). Si ya tiene cuenta pero ha olvidado su contraseña, en lugar de crear una nueva cuenta, siga las [instrucciones para obtener una nueva contraseña](PROFILE.Password.es).
+En la parte inferior de la página de entrada verá un recuadro con el título "¿No tiene cuenta...? Regístrese" y un botón verde con el rótulo "Crear cuenta".
+* Si aún no dispone de una cuenta pulse el botón verde y siga las [instrucciones para crear una nueva cuenta](PROFILE.SignUp.es). No olvide comprobar antes de crear la nueva cuenta [si ya existe una cuenta sin usar creada para usted](PROFILE.SignUp.es).
+* Si ya tiene cuenta pero ha olvidado su contraseña, en lugar de crear una nueva cuenta, siga las [instrucciones para obtener una nueva contraseña](PROFILE.Password.es).
 
 ### 3. Rellenar algunos datos obligatorios
 
-Cuando haya creado su cuenta, la plataforma le obligará a rellenar algunos datos antes de continuar.
+Cuando haya creado su cuenta, la plataforma le solicitará algunos datos mínimos para completar su perfil. Rellenarlos le llevará sólo un minuto.
+* El primer dato que la plataforma le pedirá nada más crear su cuenta, en [PERFIL > Cuenta](PROFILE.Account.es), es su número de identificación (DNI, cédula, pasaporte...). Este dato es opcional, pero es recomendable que lo rellene porque facilita el proceso de [inscripción](USERS.SignUp.es) de usuarios en asignaturas y la [consulta de calificaciones](FILES.Marks.es).
+* A continuación, debe rellenar obligatoriamente los datos marcados con * en [PERFIL > Ficha]
+* Finalmente, debe rellenar obligatoriamente su institución en [PERFIL > Ficha > Editar mi institución](PROFILE.Institution.es)
+Con esto, ya ha finalizado el proceso de creación de su cuenta de usuario. A continuación, usted podrá crear asignaturas o solicitar su inscripción en asignaturas existentes.
+
+### 4. Crear nuevas asignaturas
+
+Antes de crear una asignatura, compruebe si existe.
+
+### 5. Inscribirse en asignaturas
 
 ## Organización jerárquica
 
