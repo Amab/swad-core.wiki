@@ -45,7 +45,7 @@ In [PROFILE > Preferences](PROFILE.Preferences.en) you can change your preferenc
 
 ### 6. Create new courses
 
-Before creating a courses, check if it already exists:
+Before creating a course, check if it already exists:
 * You can [search](Search.en) the name of the course.
 * You can navigate the hierarchy by clicking on the links at the top center: Platform > [Country](SYSTEM.Countries.en) > [Institution](COUNTRY.Institutions.en) > [Centre](INSTITUTION.Centres.en) > [Degree](CENTRE.Degrees.en) > [Course](DEGREE.Courses.en).
 
