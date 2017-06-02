@@ -35,14 +35,88 @@ Cuando haya creado su cuenta, la plataforma le solicitará algunos datos mínimo
 * Finalmente, debe rellenar obligatoriamente su institución en [PERFIL > Ficha > Editar mi institución](PROFILE.Institution.es).
 Con esto, ya ha finalizado el proceso de creación de su cuenta de usuario. A continuación, usted podrá crear asignaturas o solicitar su inscripción en asignaturas existentes.
 
-### 4. Crear nuevas asignaturas
+### 4. Enviar su fotografía
 
-Antes de crear una asignatura, compruebe si existe:
-* Puede [buscar](Search.es) el nombre de la asignatura
-* O puede navegar por la jerarquía pulsando en los enlaces de la parte superior central: Plataforma > [País](SYSTEM.Countries.es) > [Institución](COUNTRY.Institutions.es) > [Centro](INSTITUTION.Centres.es) > [Titulación](CENTRE.Degrees.es) > [Asignatura](DEGREE.Courses.es).
-Si no encuentra su institución, centro, titulación o asignatura, puede crearlos.
+Le recomendamos que vaya a [PERFIL > Ficha > Subir foto] y envíe un archivo JPG con su fotografía de tipo carné, en la que su rostro aparezca bien iluminado, en posición frontal, y el fondo tras su cabeza sea blanco o muy claro.
 
-### 5. Inscribirse en asignaturas
+### 5. Cambiar sus preferencias
+
+En [PERFIL > Preferencias](PROFILE.Preferences.es) puede cambiar sus preferencias sobre idioma, formato de calendario y fechas, diseño, privacidad y notificaciones.
+
+### 6. Crear nuevas asignaturas
+
+Antes de crear una asignatura, compruebe si ya existe:
+* Puede [buscar](Search.es) el nombre de la asignatura.
+* Puede navegar por la jerarquía pulsando en los enlaces de la parte superior central: Plataforma > [País](SYSTEM.Countries.es) > [Institución](COUNTRY.Institutions.es) > [Centro](INSTITUTION.Centres.es) > [Titulación](CENTRE.Degrees.es) > [Asignatura](DEGREE.Courses.es).
+
+Si no encuentra su institución, centro, titulación o asignatura, puede crearlos:
+* Para crear una nueva institución, [vaya al país de la institución](SYSTEM.Countries.es) y pulse en [PAÍS > Instituciones > Editar](COUNTRY.Institutions.es#editar-instituciones).
+* Para crear un nuevo centro, [vaya a la institución a la que pertenezca ese centro](COUNTRY.Institutions.es) y pulse en [INSTITUCIÓN > Centros > Editar](INSTITUTION.Centres.es#editar-centros).
+* Para crear una nueva titulación, [vaya al centro al que pertenezca esa institución](INSTITUTION.Centres.es) y pulse en [CENTRO > Titulaciones > Editar](CENTRE.Degrees.es#editar-titulaciones).
+* Para crear una nueva asignatura, [vaya a la titulación a la que pertenezca esa asignatura](CENTRE.Degrees.es) y pulse en [TITULACIÓN > Asignaturas > Editar](DEGREE.Courses.es#editar-asignaturas).
+
+### 7. Inscribirse en asignaturas
+
+Cuando haya encontrado o creado una asignatura, sitúese en esa asignatura. Sabrá que está en la asignatura cuando vea el nombre de la asignatura en grande en la parte superior central de la página y la primera pestaña de navegación sea "ASIGNATURA". Entonces pulse en la pestaña "USUARIOS" y en la opción ["Inscribirme"]. Elija el rol deseado (estudiante, profesor no editor o profesor) y confirme su petición. Su petición será revisada por un profesor o un administrador en un plazo que puede variar entre pocos minutos y unas horas. Usted recibirá una notificación cuando se acepte su inscripción. Si ha transcurrido aproximadamente un día sin que nadie revise su solicitud de inscripción, repita la solicitud o póngase en contacto con el profesor o administrador [escribiéndole un mensaje](MESSAGES.Write.es).
+
+### 8. Aceptar su inscripción
+
+Cuando un profesor o administrador haya revisado su solicitud de inscripción y la haya confirmado, usted recibirá normalmente una [notificación de inscripción](MESSAGES.Notifications.es), siempre que no haya desactivado este tipo de notificación en [PERFIL > Preferencias > Notificaciones](PROFILE.Preferences.es#notificaciones). Para ir a la asignatura:
+* Puede pulsar en la [notificación de inscripción](MESSAGES.Notifications.es).
+* Puede seleccionar la asignatura en el menú desplegable "Asignatura" de la parte superior central.
+Al entrar en la asignatura, le aparecerá un [mensaje preguntando si acepta la inscripción, con dos botones](USERS.SignUp.es#confirmar-inscripci%C3%B3n):
+* Confirmar mi inscripción (verde)
+* Eliminarme de esta asignatura (rojo)
+
+Pulse el botón verde para confirmar su inscripción. En la parte superior derecha, delante de su foto y su nombre, verá su rol en la asignatura.
+
+A partir de este momento, usted debería estar situado en la asignatura y comenzar a usarla con normalidad.
+
+### 9. Si es usted profesor...
+
+Una vez confirmada su inscripción en la asignatura, puede:
+
+* En la pestaña ASIGNATURA:
+    * Editar [información sobre la asignatura](COURSE.Information.es)
+    * Editar la [guía docente de la asignatura](COURSE.Guide.es)
+    * Editar el [programa de la asignatura](COURSE.Syllabus.es)
+    * Editar la [bibliografía de la asignatura](COURSE.Bibliography.es)
+    * Editar las [preguntas frecuentes sobre la asignatura](COURSE.FAQ.es)
+    * Editar [enlaces relacionados con la asignatura](COURSE.Links.es)
+    * Editar el [horario de clases de la asignatura](COURSE.Timetable.es)
+* En la pestaña EVALUACIÓN:
+    * Editar el [sistema de evaluación de la asignatura](ASSESSMENT.System.es)
+    * Crear [actividades para los estudiantes](ASSESSMENT.Assignments.es)
+    * Editar [preguntas de test para los estudiantes](ASSESSMENT.Tests.es)
+    * Crear [encuestas](ASSESSMENT.Surveys.es)
+    * Crear [convocatorias de exámenes](ASSESSMENT.Announcements.es)
+* En la pestaña ARCHIVOS:
+    * Subir [documentos para los estudiantes de la asignatura](FILES.Documents.es)
+    * Subir [documentos privados para los profesores de la asignatura](FILES.Private.es)
+    * Ver y editar [documentos compartidos por todos los usuarios de la asignatura](FILES.Shared.es)
+    * Ver y editar los [trabajos enviados por los estudiantes](FILES.Homework.es)
+    * Subir [archivos de calificaciones](FILES.Marks.es)
+* En la pestaña USUARIOS:
+    * Crear [grupos](USERS.Groups.es)
+    * [Listar estudiantes](USERS.Students.es)
+    * [**Administrar estudiantes**](USERS.Administration.es)
+    * [Listar profesores](USERS.Teachers.es)
+    * [Administrar profesores](USERS.Administration.es)
+    * [Listar administradores](USERS.Administrators.es)
+    * Controlar la [asistencia de los estudiantes a clase](USERS.Attendance.es)
+    * Administrar las [solicitudes de inscripción](USERS.Requests.es)
+    * Ver los [usuarios conectados](USERS.Connected.es)
+* En la pestaña SOCIAL:
+    * Ver el [timeline social](SOCIAL.Timeline.es)
+    * Ver [perfiles de usuarios a los que seguir](SOCIAL.Profiles.es)
+    * Participar en [foros de discusión](SOCIAL.Forums.es)
+* En la pestaña MENSAJES:
+* En la pestaña ESTADÍSTICAS:
+ 
+### 10. Si es usted estudiante...
+
+Una vez confirmada su inscripción en la asignatura, puede:
+
 
 ## Organización jerárquica
 
