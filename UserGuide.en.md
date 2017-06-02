@@ -30,7 +30,7 @@ At the bottom of the page you will see a box with the title "New on...? Sign up"
 ### 3. Fill in some mandatory data
 
 Once you have created your account, the platform will ask you for some minimal data to complete your profile. Filling them will take only a minute.
-* The first data that the platform will ask just after creating your account, in [PROFILE > Account](PROFILE.Account.en), is your identification number (ID, passport...). This information is optional, but it is advisable to fill it in because it facilitates the enrolment process (USERS.SignUp.en) of users in courses and the [consultation of grades/marks](FILES.Marks.en).
+* The first data that the platform will ask just after creating your account, in [PROFILE > Account](PROFILE.Account.en), is your identification number (ID, passport...). This information is optional, but it is advisable to fill it in because it facilitates the [enrolment](USERS.SignUp.en) process of users in courses and the [consultation of grades/marks](FILES.Marks.en).
 * You must then fill in the data marked with * in [PROFILE > Record] (PROFILE.Record.en).
 * Finally, you must fill in your institution in [PROFILE > Record > Edit my institution] (PROFILE.Institution.en).
 With this, you have completed the process of creating your user account.
