@@ -53,7 +53,7 @@ If you can not find your institution, centre, degree or course, you can create t
 * To create a new institution, [go to the country of the institution](SYSTEM.Countries.en) and click on [COUNTRY > Institutions > Edit](COUNTRY.Institutions.en#editing-institutions).
 * To create a new centre, [go to the institution to which that centre belongs](COUNTRY.Institutions.en) and click on [INSTITUTION > Centres > Edit](INSTITUTION.Centres.en#editing-centres).
 * To create a new degree, [go to the centre to which that institution belongs](INSTITUTION.Centres.en) and click on [CENTRE > Degrees > Edit](CENTRE.Degrees.en#editing-degrees).
-* To create a new course, [go to the degree to which that course belongs](CENTRE.Degrees.en) and click on [DEGREE.Courses.en#edit-courses].
+* To create a new course, [go to the degree to which that course belongs](CENTRE.Degrees.en) and click on [DEGREE > Courses > Edit](DEGREE.Courses.en#edit-courses).
 
 ### 7. Enrol in courses
 
