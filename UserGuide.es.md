@@ -31,13 +31,16 @@ En la parte inferior de la página de entrada verá un recuadro con el título "
 
 Cuando haya creado su cuenta, la plataforma le solicitará algunos datos mínimos para completar su perfil. Rellenarlos le llevará sólo un minuto.
 * El primer dato que la plataforma le pedirá nada más crear su cuenta, en [PERFIL > Cuenta](PROFILE.Account.es), es su número de identificación (DNI, cédula, pasaporte...). Este dato es opcional, pero es recomendable que lo rellene porque facilita el proceso de [inscripción](USERS.SignUp.es) de usuarios en asignaturas y la [consulta de calificaciones](FILES.Marks.es).
-* A continuación, debe rellenar obligatoriamente los datos marcados con * en [PERFIL > Ficha]
-* Finalmente, debe rellenar obligatoriamente su institución en [PERFIL > Ficha > Editar mi institución](PROFILE.Institution.es)
+* A continuación, debe rellenar obligatoriamente los datos marcados con * en [PERFIL > Ficha](PROFILE.Record.es).
+* Finalmente, debe rellenar obligatoriamente su institución en [PERFIL > Ficha > Editar mi institución](PROFILE.Institution.es).
 Con esto, ya ha finalizado el proceso de creación de su cuenta de usuario. A continuación, usted podrá crear asignaturas o solicitar su inscripción en asignaturas existentes.
 
 ### 4. Crear nuevas asignaturas
 
-Antes de crear una asignatura, compruebe si existe.
+Antes de crear una asignatura, compruebe si existe:
+* Puede [buscar](Search.es) el nombre de la asignatura
+* O puede navegar por la jerarquía pulsando en los enlaces de la parte superior central: Plataforma > [País](SYSTEM.Countries.es) > [Institución](COUNTRY.Institutions.es) > [Centro](INSTITUTION.Centres.es) > [Titulación](CENTRE.Degrees.es) > [Asignatura](DEGREE.Courses.es).
+Si no encuentra su institución, centro, titulación o asignatura, puede crearlos.
 
 ### 5. Inscribirse en asignaturas
 
