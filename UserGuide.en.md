@@ -17,13 +17,13 @@ If you have never used SWAD, you can create a new account for free and start usi
 The first thing to do is choose the right website:
 
 * If you are a teacher, student or administrative staff of any educational institution in the world, you can use the **OpenSWAD** portal: https://openswad.org/
-* If you are a teacher, student or administrative staff of the [University of Granada (Spain)](http://www.ugr.es/), in addition to OpenSWAD, you can use the **SWAD - UGR** portal: ttps://swad.ugr.es/
+* If you are a teacher, student or administrative staff of the [University of Granada (Spain)](http://www.ugr.es/), in addition to OpenSWAD, you can use the **SWAD - UGR** portal: https://swad.ugr.es/
 
 The platform will be displayed in the language selected in the configuration of your browser, as long as it is between one of the [9 languages available](PROFILE.Preferences.en#language). If you want to choose another language, you can do it in the upper right corner of the home page or in [PROFILE > Preferences](PROFILE.Preferences.en).
 
 ### 2. Create a new user account
 
-At the bottom of the page you will see a box with the title "New on...? Sign up" and a green button labeled _Create account_.
+At the bottom of the page you will see a box with the title "New on...? Sign up" and a green button labelled _Create account_.
 * If you do not have an account, press the green button and follow the [instructions to create a new account](PROFILE.SignUp.en). Do not forget to check before creating the new account [if there is already an unused account created for you](PROFILE.SignUp.en).
 * If you already have an account but have forgotten your password, instead of creating a new account, follow the [instructions to obtain a new password](PROFILE.Password.en).
 
