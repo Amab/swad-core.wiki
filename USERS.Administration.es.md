@@ -49,7 +49,7 @@ Debe elegir una de las siguientes acciones:
 * Actualizar (inscribir los usuarios indicados en el paso 1 y eliminar los **no** indicados)
 * Eliminar completamente de la plataforma los usuarios indicados en el paso 1 (sólo para administradores del sistema)
 
-### Paso 3: Opcionalmente, selecciones grupos
+### Paso 3: Opcionalmente, seleccione grupos
 
 Seleccione los grupos en/de los cuales desea inscribir/eliminar usuarios. Sólo puede seleccionar aquellos [grupos a los que usted pertenezca](USERS.Groups.es).
 
