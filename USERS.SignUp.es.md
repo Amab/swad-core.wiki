@@ -2,7 +2,7 @@
 
 # Inscripción en una asignatura
 
-Si usted ya tiene una [cuenta](PROFILE.SignUp.es) en la plataforma y ha [iniciado sesión](PROFILE.LogIn.es), pero no está inscrito en una determinada asignatura ([aparece como visitante](PROFILE.Session.es#rol) en esa asignatura), puede solicitar su inscripción en ella. Para ello:
+Si usted ya tiene una [cuenta](PROFILE.SignUp.es) en la plataforma y ha [iniciado sesión](PROFILE.LogIn.es), pero no está inscrito en una determinada asignatura ([aparece como usuario](PROFILE.Session.es#rol) en esa asignatura), puede solicitar su inscripción en ella. Para ello:
 
 1. Vaya a la [asignatura](DEGREE.Courses.es) en la que desee inscribirse
 2. Vaya a **USUARIOS > Inscribirme**
