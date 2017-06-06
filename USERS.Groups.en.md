@@ -18,7 +18,11 @@ The options where you can change the group selection are:
 
 ## Join groups
 
-You can join (or delete from) groups by selecting them in **USERS > Groups** and then clicking on _Change my groups_. If you are a student in the course, you can only register in (or delete from) open groups, marked with an open green padlock.
+You can join (or delete from) groups by selecting them in **USERS > Groups** and then clicking the button under the group list labelled as:
+* _Enrol in groups_, if you are not already enrolled in any group
+* _Change of groups_, if you are already enrolled in a group
+
+If you are a student in the course, you can only register in (or delete from) open groups, marked with an open green padlock.
 
 ## Create groups
 
