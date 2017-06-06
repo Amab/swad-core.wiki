@@ -10,7 +10,7 @@ SWAD ofrece a los profesores un espacio para que alojen los materiales de sus as
 
 Entre otras funcionalidades, SWAD incluye acceso a la información sobre las asignaturas (guía docente, horarios, bibliografía,...), almacenamiento de documentos (apuntes, presentaciones, problemas, guiones de prácticas...), listas y fichas de estudiantes y profesores, red social, foros de discusión, actividades, autoevaluación del estudiante a través de pruebas interactivas y consulta individual de calificaciones. Algunas de estas funcionalidades también están disponibles como una [aplicación para Android](https://openswad.org/swadroid/) y estarán disponibles en una futura [app para iOS](https://twitter.com/iswad_ugr).
 
-La plataforma ha sido desarrollada y [utilizada en la Universidad de Granada (UGR)](https://swad.ugr.es/) desde 1999, y desde 2012 se ofrece gratuitamente a otras instituciones educativas a través del portal [OpenSWAD.org](https://openswad.org/).
+La plataforma ha sido desarrollada y [utilizada en la Universidad de Granada (España)](https://swad.ugr.es/) desde 1999, y desde 2012 se ofrece gratuitamente a otras instituciones educativas a través del portal [OpenSWAD.org](https://openswad.org/).
 
 ## Cómo empezar
 
