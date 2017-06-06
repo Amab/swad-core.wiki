@@ -19,8 +19,8 @@ Las opciones en las que puede cambiar la selección de grupos son:
 ## Unirse a grupos
 
 Usted puede unirse o borrarse de grupos seleccionándolos en **USUARIOS > Grupos** y pulsando después en el botón situado bajo la lista de grupos y etiquetado como:
-* _Inscribirme en grupos_ (si aún no estaba inscrito en ningún grupo)
-* _Cambiar de grupos_ (si ya estaba inscrito en algún grupo)ç
+* _Inscribirme en grupos_, si aún no estaba inscrito en ningún grupo
+* _Cambiar de grupos_, si ya estaba inscrito en algún grupo
 
 Si usted es estudiante en la asignatura, sólo puede inscribirse en (o borrarse de) los grupos que estén abiertos, señalados con un candado verde abierto.
 
