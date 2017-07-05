@@ -87,7 +87,7 @@ Por omisión, las preguntas se listan en ordenadas alfabéticamente por el enunc
 
 Cuando el profesor está editando una o más preguntas, puede exportarlas a un archivo [XML](https://es.wikipedia.org/wiki/Extensible_Markup_Language) pulsando en el enlace _Exportar preguntas_. Para importar preguntas de un archivo XML, puede pulsar en el enlace _Importar preguntas_. Esto permite al profesor copiar preguntas de una asignatura a otra. Actualmente las imágenes asociadas al enunciado y a las respuestas no se pueden exportar ni importar.
 
-**Nota importante**: En el futuro SWAD usará codificación UTF-8, pero actualmente utiliza codificación Windows-1252. Si usted editar manualmente el archivo XML con un editor de texto, es necesario que lo guarde con formato Windows-1252 o ISO-8859-1. 
+**Nota importante**: En el futuro SWAD usará codificación UTF-8, pero actualmente utiliza codificación Windows-1252. Si usted edita manualmente el archivo XML con un editor de texto, es necesario que lo guarde con formato Windows-1252 o ISO-8859-1. 
 
 El siguiente es un ejemplo de archivo XML con varias preguntas:
 
