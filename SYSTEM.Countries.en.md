@@ -2,7 +2,7 @@
 
 # List of countries
 
-This option displays a list of all countries. By default, the list is sorted by the number of users claiming to be from each country, from highest to lowest, and may also be sorted alphabetically by country name.
+The **SYSTEM > Countries** option displays a list of all countries. By default, the list is sorted by the number of users claiming to be from each country, from highest to lowest, and may also be sorted alphabetically by country name.
 
 Each of the rows of the list contains the following columns:
 
