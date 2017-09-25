@@ -34,3 +34,13 @@ Para **ocultar** un proyecto existente, pulse en el icono _Ocultar_ (ojo). Para 
 Para **editar** un proyecto existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al usado para [crear un nuevo proyecto](#nuevo-proyecto). Cuando finalice la edición, pulse en el botón _Guardar_.
 
 Para **imprimir** un proyecto existente, pulse en el icono _Imprimir_ (impresora).
+
+Para **añadir miembros** a un proyecto existente, pulse en uno de los siguiente iconos (signos más):
+* _Añadir estudiante_
+* _Añadir tutor_
+* _Añadir evaluador_
+
+Para **eliminar miembros** de un proyecto existente, pulse en uno de los siguiente iconos (aspas rojas):
+* _Eliminar estudiante_
+* _Eliminar tutor_
+* _Eliminar evaluador_
