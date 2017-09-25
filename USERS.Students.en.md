@@ -16,7 +16,7 @@ Under the group selection box, the **list** of students of the selected groups (
     * in the upper left corner a _Print_ icon is displayed, which allows you to see a print view of the class photo
 * **list**, with one student in each row
     * with photos (default) or without photos
-    * in the upper left corner a _Show all data_ icon is displayed, which allows you to see a detailed view of the list
+    * in the upper left corner a _Show all data in a table_ icon is displayed, which allows you to see a detailed view of the list
         * with more columns, including the custom fields of the record card for the current course
         * ready to be printed or copied-pasted in another program (eg to a spreadsheet)
 
