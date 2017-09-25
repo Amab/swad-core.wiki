@@ -226,6 +226,7 @@ Evaluación de estudiantes de la asignatura seleccionada:
 
 * información del [sistema de evaluación](ASSESSMENT.System.es)
 * [actividades](ASSESSMENT.Assignments.es)
+* [proyectos](ASSESSMENT.Projects.es)
 * [tests de autoevaluación](ASSESSMENT.Tests.es)
 * [encuestas](ASSESSMENT.Surveys.es)
 * [convocatorias de examen](ASSESSMENT.Announcements.es)
