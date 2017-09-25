@@ -9,6 +9,8 @@ Los miembros de un proyecto pueden ser:
 * tutores
 * evaluadores
 
+En la esquina superior izquierda se muestra un icono _Mostrar todos los datos en una tabla_, que le permite ver un listado detallado de los proyectos lista para imprimir o copiar-pegar en otro programa (por ejemplo una hoja de cálculo).
+
 ## Nuevo proyecto
 
 Para **crear** un nuevo proyecto, pulse en el icono _Nuevo proyecto_ (signo más) de la esquina superior izquierda de la caja o en el botón _Nuevo proyecto_. Aparecerá un formulario con los siguientes campos:
