@@ -226,6 +226,7 @@ Evaluation of students in the selected course:
 
 * information on the [assessment system](ASSESSMENT.System.en)
 * [assignments](ASSESSMENT.Assignments.en)
+* [projects](ASSESSMENT.Projects.en)
 * [self-assessment tests](ASSESSMENT.Tests.en)
 * [surveys](ASSESSMENT.Surveys.en)
 * [exam announcements](ASSESSMENT.Announcements.en)
