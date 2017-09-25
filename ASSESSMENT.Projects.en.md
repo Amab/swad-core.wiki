@@ -1,0 +1,36 @@
+[**English**](ASSESSMENT.Projects.en) | [Español](ASSESSMENT.Projects.es)
+
+# Projects
+
+In **ASSESSMENT > Projects** teachers and non-editing teachers can create projects for students. A project can be an end-of-degree project, a master's degree project, an end-of-course project, a thesis, etc.
+
+The members of a project can be:
+* students
+* tutors
+* evaluators
+
+## New project
+
+To **create** a new project, you must click on the _New project_ icon (plus sign) at the top left of the box or the button _New project_. A form appears with the following fields:
+
+* **Title**. A title for the project.
+* **Start date**. Date and time when the project will begin.
+* **End date**. Date and time when the project will finish.
+* **Department**. You can indicate a department where the project will be carried out.
+* **Description**. Description about the project.
+* **Required knowledge**. Required knowledge to carry out the project.
+* **Required materials**. Required materials to carry out the project.
+* **URL**. Optional web with additional information about the project.
+* **Preassigned?**. Whether or not the project is assigned to one or more students.
+
+When you fill in the fields, you must press the button _Create project_. The new project will be listed.
+
+## Edit project
+
+To **remove** an existing project, click on the _Remove_ icon (red cross). To effectively remove the project you will have to confirm the deletion by clicking on the _Remove project_ button.
+
+To **hide** an existing project, click on the _Hide_ icon (eye). To **unhide** a hidden project, click the _Unhide_ icon (strikethrough eye).
+
+To **edit** an existing project, click on the _Edit_ icon (pencil). A form identical to the one for [creating a new project](#new-project) will appear. When the editing is finished, click on the _Save_ button.
+
+To **print** an existing project, click on the _Print_ icon (printer).
