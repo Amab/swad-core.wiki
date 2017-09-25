@@ -34,3 +34,13 @@ To **hide** an existing project, click on the _Hide_ icon (eye). To **unhide** a
 To **edit** an existing project, click on the _Edit_ icon (pencil). A form identical to the one for [creating a new project](#new-project) will appear. When the editing is finished, click on the _Save_ button.
 
 To **print** an existing project, click on the _Print_ icon (printer).
+
+To **add members** to an existing project, click on one of the following icons (plus signs):
+* _Add student_
+* _Add tutor_
+* _Add evaluator_
+
+To **remove members** from an existing project, click on one of the following icons (red crosses):
+* _Remove student_
+* _Remove tutor_
+* _Remove evaluator_
