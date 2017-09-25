@@ -28,3 +28,5 @@ Para **eliminar** una actividad existente, pulse en el icono _Eliminar_ (aspa ro
 Para **ocultar** una actividad existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** una actividad oculta, pulse en el icono _Mostrar_ (ojo tachado).
 
 Para **editar** una actividad existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al usado para [crear una nueva actividad](#nueva-actividad). Cuando finalice la edición, pulse en el botón _Guardar_.
+
+Para **imprimir** una actividad existente, pulse en el icono _Imprimir_ (impresora).
