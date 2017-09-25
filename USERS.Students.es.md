@@ -16,7 +16,7 @@ Bajo el recuadro de selección de grupos se muestra el **listado** de estudiante
     * en la esquina superior izquierda se muestra un icono _Imprimir_ que ofrece una vista de la orla lista para imprimir
 * **lista**, con un profesor en cada fila
     * con fotos (opción por omisión) o sin fotos
-    * en la esquina superior izquierda se muestra un icono _Mostrar todos los datos_, que le permite ver una versión detallada de la lista
+    * en la esquina superior izquierda se muestra un icono _Mostrar todos los datos en una tabla_, que le permite ver una versión detallada de la lista
         * con más columnas, incluyendo los campos de la ficha personalizados para la asignatura actual
         * lista para imprimir o copiar-pegar en otro programa (por ejemplo una hoja de cálculo)
 
