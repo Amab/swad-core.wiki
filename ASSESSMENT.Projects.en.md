@@ -9,6 +9,8 @@ The members of a project can be:
 * tutors
 * evaluators
 
+In the upper left corner a _Show all data in a table_ icon is displayed, which allows you to see a detailed list of projects ready to print or copy-paste to another program (for example, a spreadsheet).
+
 ## New project
 
 To **create** a new project, you must click on the _New project_ icon (plus sign) at the top left of the box or the button _New project_. A form appears with the following fields:
