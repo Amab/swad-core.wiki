@@ -28,3 +28,5 @@ To **remove** an existing assignment, click on the _Remove_ icon (red cross). To
 To **hide** an existing assignment, click on the _Hide_ icon (eye). To **unhide** a hidden assignment, click the _Unhide_ icon (strikethrough eye).
 
 To **edit** an existing assignment, click on the _Edit_ icon (pencil). A form identical to the one for [creating a new assignment](#new-assignment) will appear. When the editing is finished, click on the _Save_ button.
+
+To **print** an existing assignment, click on the _Print_ icon (printer).
