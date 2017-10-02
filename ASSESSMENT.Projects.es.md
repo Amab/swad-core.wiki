@@ -23,9 +23,10 @@ Para **crear** un nuevo proyecto, pulse en el icono _Nuevo proyecto_ (signo más
 * **Departamento**. Puede indicar un departamento en el que se desarrollará el proyecto.
 * **¿Preasignado?**. Si el proyecto está o no asignado a uno o más estudiantes.
 * **Número de estudiantes**. El número de estudiantes para los que está pensado el proyecto. Por omisión 1.
-* **Status**. Tiene que elegir entre estas dos opciones:
-    * Proyecto nuevo, propuesto por primera vez (opción por omisión).
-    * Proyecto ya propuesto en convocatorias anteriores.
+* **Propuesta**. Tiene que elegir entre estas tres opciones:
+    * _Proyecto nuevo_: se trata de un proyecto propuesto por primera vez (opción por omisión).
+    * _Proyecto propuesto en convocatorias anteriores, con modificaciones_: este proyecto ya fue propuesto en alguna convocatoria anterior, pero se ha realizado alguna modificación significativa en su contenido.
+    * _Proyecto propuesto en convocatorias anteriores, sin modificaciones_: este proyecto ya fue propuesto en alguna convocatoria anterior, y no se ha realizado ninguna modificación en su contenido digna de mención.
 * **Descripción**. Descripción del proyecto.
 * **Conocimientos necesarios**. Conocimientos necesarios para poder llevar a cabo del proyecto.
 * **Materiales necesarios**. Materiales necesarios para poder llevar a cabo del proyecto.
