@@ -44,11 +44,11 @@ To **edit** an existing project, click on the _Edit_ icon (pencil). A form ident
 To **print** an existing project, click on the _Print_ icon (printer).
 
 To **add members** to an existing project, click on one of the following icons (plus signs):
-* _Add student_
 * _Add tutor_
+* _Add student_
 * _Add evaluator_
 
 To **remove members** from an existing project, click on one of the following icons (red crosses):
-* _Remove student_
 * _Remove tutor_
+* _Remove student_
 * _Remove evaluator_
