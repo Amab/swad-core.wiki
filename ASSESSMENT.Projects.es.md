@@ -44,11 +44,11 @@ Para **editar** un proyecto existente, pulse en el icono _Editar_ (lápiz). Apar
 Para **imprimir** un proyecto existente, pulse en el icono _Imprimir_ (impresora).
 
 Para **añadir miembros** a un proyecto existente, pulse en uno de los siguiente iconos (signos más):
-* _Añadir estudiante_
 * _Añadir tutor_
+* _Añadir estudiante_
 * _Añadir evaluador_
 
 Para **eliminar miembros** de un proyecto existente, pulse en uno de los siguiente iconos (aspas rojas):
-* _Eliminar estudiante_
 * _Eliminar tutor_
+* _Eliminar estudiante_
 * _Eliminar evaluador_
