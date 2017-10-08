@@ -18,8 +18,6 @@ El botón _Mostrar estadística_ de la esquina superior izquierda le llevará a 
 Para **crear** un nuevo proyecto, pulse en el icono _Nuevo proyecto_ (signo más) de la esquina superior izquierda de la caja o en el botón _Nuevo proyecto_. Aparecerá un formulario con los siguientes campos:
 
 * **Título**. Un título para el proyecto.
-* **Inicio**. Fecha y hora de comienzo del proyecto.
-* **Final**. Fecha y hora de finalización del proyecto.
 * **Departamento**. Puede indicar un departamento en el que se desarrollará el proyecto.
 * **¿Preasignado?**. Si el proyecto está o no asignado a uno o más estudiantes.
 * **Número de estudiantes**. El número de estudiantes para los que está pensado el proyecto. Por omisión 1.
