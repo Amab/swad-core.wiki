@@ -18,8 +18,6 @@ The _Show statistic_ icon in the upper left corner will take you to the statisti
 To **create** a new project, you must click on the _New project_ icon (plus sign) at the top left of the box or the button _New project_. A form appears with the following fields:
 
 * **Title**. A title for the project.
-* **Start date**. Date and time when the project will begin.
-* **End date**. Date and time when the project will finish.
 * **Department**. You can indicate a department where the project will be carried out.
 * **Preassigned?**. Whether or not the project is assigned to one or more students.
 * **Number of students**. The number of students for whom the project is intended. By default 1.
