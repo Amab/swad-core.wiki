@@ -242,6 +242,7 @@ Subida/descarga y gestión de archivos:
 * [subida de actividades y otros trabajos](FILES.Homework.es#para-estudiantes)
 * [revisión de actividades y otros trabajos](FILES.Homework.es#para-profesores) enviados por estudiantes
 * [calificaciones](FILES.Marks.es) individualizadas
+* [maletín](FILES.Briefcase.es) (disco virtual personal)
 
 ## USUARIOS
 
@@ -319,4 +320,3 @@ Información personal del usuario identificado:
 * [webs y redes sociales](PROFILE.Webs.es)
 * [foto](PROFILE.Photo.es)
 * [preferencias](PROFILE.Preferences.es) personales
-* [maletín](PROFILE.Briefcase.es) (disco virtual personal)
