@@ -1,8 +1,8 @@
-[**English**](PROFILE.Briefcase.en) | [Español](PROFILE.Briefcase.es)
+[**English**](FILES.Briefcase.en) | [Español](FILES.Briefcase.es)
 
 # Briefcase
 
-Each student or teacher has a temporary private storage or virtual personal drive in **PROFILE > Briefcase**. The briefcase is not writable by guests.
+Each student, non editing teacher or teacher has a temporary private storage or virtual personal drive in **FILES > Briefcase**. The briefcase is not writable by guests.
 
 Depending on your [role](PROFILE.Session.en#role), you could copy-paste to/from:
 * [FILES > Documents](FILES.Documents.en) (institution)
