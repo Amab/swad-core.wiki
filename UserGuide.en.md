@@ -242,6 +242,7 @@ Uploading/downloading and management of files:
 * [uploading assignments and other works](FILES.Homework.en#for-students)
 * [review of assignments and other works](FILES.Homework.en#for-teachers) submitted by students
 * individualized [marks](FILES.Marks.en)
+* [briefcase](FILES.Briefcase.en) (personal virtual drive)
 
 ## USERS
 
@@ -319,4 +320,3 @@ Personal information of the user identified:
 * [webs and social networks](PROFILE.Webs.en)
 * [photo](PROFILE.Photo.en)
 * personal [preferences](PROFILE.Preferences.en)
-* [briefcase](PROFILE.Briefcase.en) (personal virtual drive)
