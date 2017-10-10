@@ -4,7 +4,7 @@
 
 In **ASSESSMENT > Projects** teachers and non-editing teachers can create projects for students. A project can be an end-of-degree project, a master's degree project, an end-of-course project, a thesis, etc.
 
-The members of a project can be:
+The **members** of a project can be:
 * students
 * tutors
 * evaluators
@@ -12,6 +12,12 @@ The members of a project can be:
 In the upper left corner a _Show all data in a table_ icon is displayed, which allows you to see a detailed list of projects ready to print or copy-paste to another program (for example, a spreadsheet).
 
 The _Show statistic_ icon in the upper left corner will take you to the statistics of the number of projects on the platform or in the desired scope.
+
+It is possible to **filter** the list of projects according to the following criteria:
+* Only the projects of which the **logged user** is a member / **All** projects.
+* Projects **preassigned** / Projects **not preassigned**.
+* **Hidden** projects (not visible by students) / **Visible** projects
+* Projects associated to **any department** / Projects associated to **a specific department** selectable from all of the current institution
 
 ## New project
 
