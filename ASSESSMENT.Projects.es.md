@@ -4,7 +4,7 @@
 
 En **EVALUACIÓN > Proyectos** los profesores y los profesores no editores pueden crear proyectos para los estudiantes. Un proyecto puede ser un trabajo fin de grado, un trabajo fin de máster, un proyecto fin de carrera, una tesis, etc.
 
-Los miembros de un proyecto pueden ser:
+Los **miembros** de un proyecto pueden ser:
 * estudiantes
 * tutores
 * evaluadores
@@ -12,6 +12,12 @@ Los miembros de un proyecto pueden ser:
 En la esquina superior izquierda se muestra un icono _Mostrar todos los datos en una tabla_, que le permite ver un listado detallado de los proyectos lista para imprimir o copiar-pegar en otro programa (por ejemplo una hoja de cálculo).
 
 El botón _Mostrar estadística_ de la esquina superior izquierda le llevará a la estadística del número de proyectos en la plataforma o en el ámbito deseado.
+
+Es posible **filtrar** el listado de proyectos atendiendo a los siguientes criterios:
+* Sólo los proyectos de los que es miembro el **usuario identificado** / **Todos** los proyectos.
+* Proyectos **preasignados** / Proyectos **no preasignados**.
+* Proyectos **ocultos** (no visibles por los estudiantes) / Proyectos **visibles**
+* Proyectos asociados a **cualquier departamento** / Proyectos asociados a **un departamento concreto** seleccionable entre todos los de la institución actual
 
 ## Nuevo proyecto
 
