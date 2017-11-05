@@ -108,7 +108,7 @@ Puede elegir el formato de los listados entre:
 
 ## Tipos de titulación
 
-Lista de tipos de titulación](CENTRE.DegreeTypes.es) y número de titulaciones de cada tipo, ordenadas de acuerdo a dos criterios:
+[Lista de tipos de titulación](CENTRE.DegreeTypes.es) y número de titulaciones de cada tipo, ordenadas de acuerdo a dos criterios:
 
 * por tipo de titulación
 * por número de titulaciones
