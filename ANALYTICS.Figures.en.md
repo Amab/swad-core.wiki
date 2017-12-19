@@ -302,7 +302,7 @@ The following information is shown in the five columns of the table:
 
 ## Surveys
 
-This statistic displays the following information about [surveys](STATS.Surveys.en):
+This statistic displays the following information about [surveys](ASSESSMENT.Surveys.en):
 
 * Number of surveys
 * Number of courses with surveys
