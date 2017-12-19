@@ -147,7 +147,7 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
 * Sexta pestaña:
     * [**MENSAJES**](#mensajes): Comunicación entre usuarios
 * Séptima pestaña:
-    * [**ESTADÍSTICAS**](#estad%C3%8Dsticas): Estadísticas y monitorización de accesos
+    * [**ANALYTICS**](#analisis): Estadísticas y monitorización de accesos
 * Octava pestaña:
     * [**PERFIL**](#perfil): Información personal del usuario identificado
 
@@ -288,7 +288,7 @@ Comunicación entre usuarios:
     * [mensajes enviados](MESSAGES.Sent.es)
 * [correo electrónico](MESSAGES.Email.es) a estudiantes
 
-## ESTADÍSTICAS
+## ANÁLISIS
 
 Estadísticas y monitorización de accesos:
 
