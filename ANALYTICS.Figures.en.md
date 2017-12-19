@@ -1,4 +1,4 @@
-[**English**](STATS.Figures.en) | [Español](STATS.Figures.es)
+[**English**](ANALYTICS.Figures.en) | [Español](ANALYTICS.Figures.es)
 
 # Figures (system utilization)
 
