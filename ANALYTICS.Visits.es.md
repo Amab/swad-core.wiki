@@ -2,7 +2,7 @@
 
 # Accesos
 
-La opción **ESTADÍSTICAS > Accesos** permite visualizar estadísticas de los [accesos globales](#accesos-globales) o los [accesos a la asignatura actual](#accesos-a-la-asignatura).
+La opción **ANÁLISIS > Accesos** permite visualizar estadísticas de los [accesos globales](#accesos-globales) o los [accesos a la asignatura actual](#accesos-a-la-asignatura).
 
 ## Accesos globales
 
@@ -63,7 +63,7 @@ y después pulsar en el botón **Ver accesos**.
 
 ## Accesos a la asignatura
 
-Para ver estadísticas de acceso a la asignatura, pulse en **ESTADÍSTICAS > Accesos > Accesos asignatura**. Puede seleccionar los usuarios de la asignatura actual para los que se mostrarán las estadísticas de acceso, y cualquier combinación de los siguientes parámetros:
+Para ver estadísticas de acceso a la asignatura, pulse en **ANÁLISIS > Accesos > Accesos asignatura**. Puede seleccionar los usuarios de la asignatura actual para los que se mostrarán las estadísticas de acceso, y cualquier combinación de los siguientes parámetros:
 
 * Fecha y hora inicial.
 * Fecha y hora final.
@@ -98,4 +98,4 @@ y después pulse en el botón **Ver accesos**.
 
 ## Últimos clics
 
-También es posible ver los [últimos clics en tiempo real](USERS.Connected.es#%C3%9Altimos-clics) pulsando en **ESTADÍSTICAS > Accesos > Últimos clics** o **USUARIOS > Conectados > Últimos clics**.
+También es posible ver los [últimos clics en tiempo real](USERS.Connected.es#%C3%9Altimos-clics) pulsando en **ANÁLISIS > Accesos > Últimos clics** o **USUARIOS > Conectados > Últimos clics**.
