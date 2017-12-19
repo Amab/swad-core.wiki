@@ -1,8 +1,8 @@
-[**English**](STATS.Report.en) | [Español](STATS.Report.es)
+[**English**](ANALYTICS.Report.en) | [Español](ANALYTICS.Report.es)
 
 # Report of use
 
-In **STATS > Report** you can generate a report of the use that you have made of the platform.
+In **ANALYTICS > Report** you can generate a report of the use that you have made of the platform.
 
 By clicking on _Generate report_, you will get an updated report of the use you have made of SWAD. The report may take several seconds to generate, depending on your use of the platform.
 
