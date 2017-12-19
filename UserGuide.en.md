@@ -147,7 +147,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
 * Sixth tab:
     * [**MESSAGES**](#messages): Communication between users
 * Seventh tab:
-    * [**ANALYSIS**](#analysis): Statistics and monitoring of visits
+    * [**ANALYTICS**](#analytics): Statistics and monitoring of visits
 * Eighth tab:
     * [**PROFILE**](#profile): Personal information of the user identified
 
@@ -288,7 +288,7 @@ Communication between users:
     * [messages sent](MESSAGES.Sent.en)
 * [email](MESSAGES.Email.en) to students
 
-## ANALYSIS
+## ANALYTICS
 
 Statistics and monitoring of visits:
 
