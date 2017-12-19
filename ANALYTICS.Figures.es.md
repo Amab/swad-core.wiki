@@ -1,4 +1,4 @@
-[English](STATS.Figures.en) | [**Español**](STATS.Figures.es)
+[English](ANALYTICS.Figures.en) | [**Español**](ANALYTICS.Figures.es)
 
 # Cifras (uso de la plataforma)
 
@@ -302,7 +302,7 @@ Se muestra la siguiente información en las cinco columnas de la tabla:
 
 ## Encuestas
 
-Esta estadística muestra la siguiente información sobre [encuestas](STATS.Surveys.es):
+Esta estadística muestra la siguiente información sobre [encuestas](ANALYTICS.Surveys.es):
 
 * Número de encuestas
 * Número de asignaturas con encuestas
