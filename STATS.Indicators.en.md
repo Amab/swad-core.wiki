@@ -1,8 +1,8 @@
-[**English**](STATS.Indicators.en) | [Español](STATS.Indicators.es)
+[**English**](ANALYTICS.Indicators.en) | [Español](ANALYTICS.Indicators.es)
 
 # Indicators of courses
 
-The **STATS > Indicators** option displays information on the degree of compliance with certain quality indicators by the courses that are hosted on the platform. In [COURSE > Information](COURSE.Information.en) there is a link to the indicators fulfilled by the current course.
+The **ANALYTICS > Indicators** option displays information on the degree of compliance with certain quality indicators by the courses that are hosted on the platform. In [COURSE > Information](COURSE.Information.en) there is a link to the indicators fulfilled by the current course.
 
 ## Course selection
 
