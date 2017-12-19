@@ -147,7 +147,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
 * Sixth tab:
     * [**MESSAGES**](#messages): Communication between users
 * Seventh tab:
-    * [**STATS**](#stats): Statistics and monitoring of visits
+    * [**ANALYSIS**](#analysis): Statistics and monitoring of visits
 * Eighth tab:
     * [**PROFILE**](#profile): Personal information of the user identified
 
@@ -288,21 +288,21 @@ Communication between users:
     * [messages sent](MESSAGES.Sent.en)
 * [email](MESSAGES.Email.en) to students
 
-## STATS
+## ANALYSIS
 
 Statistics and monitoring of visits:
 
-* big [figures](STATS.Figures.en) (system utilization)
-* [stats on degrees](STATS.Degrees.en)
-* [course indicators](STATS.Indicators.en)
-* [course access statistics](STATS.Visits.en#visits-to-course)
+* big [figures](ANALYTICS.Figures.en) (system utilization)
+* [stats on degrees](ANALYTICS.Degrees.en)
+* [course indicators](ANALYTICS.Indicators.en)
+* [course access statistics](ANALYTICS.Visits.en#visits-to-course)
     * query by user, date, time, action,...
     * detailed list of access
-* [global access statistics](STATS.Visits.en#global-visits)
+* [global access statistics](ANALYTICS.Visits.en#global-visits)
     * query by user, date, time, action, degree, course,...
     * [last clicks in real time](USERS.Connected.en#last-clicks)
-* [report of use](STATS.Report.en)
-* [frequent actions](STATS.Frequent.en)
+* [report of use](ANALYTICS.Report.en)
+* [frequent actions](ANALYTICS.Frequent.en)
 
 ## PROFILE
 
