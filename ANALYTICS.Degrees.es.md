@@ -1,4 +1,4 @@
-[English](ANALYSIS.Degrees.en) | [**Español**](ANALYSIS.Degrees.es)
+[English](ANALYTICS.Degrees.en) | [**Español**](ANALYTICS.Degrees.es)
 
 # Estadísticas de titulaciones
 
