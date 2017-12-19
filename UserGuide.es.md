@@ -147,7 +147,7 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
 * Sexta pestaña:
     * [**MENSAJES**](#mensajes): Comunicación entre usuarios
 * Séptima pestaña:
-    * [**ANALYTICS**](#analisis): Estadísticas y monitorización de accesos
+    * [**ANÁLISIS**](#an%C3%81lisis): Estadísticas y monitorización de accesos
 * Octava pestaña:
     * [**PERFIL**](#perfil): Información personal del usuario identificado
 
