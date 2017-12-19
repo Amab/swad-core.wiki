@@ -1,4 +1,4 @@
-[English](STATS.Visits.en) | [**Español**](STATS.Visits.es)
+[English](ANALYTICS.Visits.en) | [**Español**](ANALYTICS.Visits.es)
 
 # Accesos
 
