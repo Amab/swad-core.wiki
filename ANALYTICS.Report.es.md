@@ -1,8 +1,8 @@
-[English](STATS.Report.en) | [**Español**](STATS.Report.es)
+[English](ANALYTICS.Report.en) | [**Español**](ANALYTICS.Report.es)
 
 # Informe de uso
 
-En **ESTADÍSTICAS > Informe** puede generar un informe sobre el uso que usted ha hecho de la plataforma.
+En **ANÁLISIS > Informe** puede generar un informe sobre el uso que usted ha hecho de la plataforma.
 
 Pulsando en _Generar informe_ conseguirá un informe actualizado del uso que usted ha hecho de SWAD. El informe podría tardar varios segundos en generarse, dependiendo de su grado de uso de la plataforma.
 
