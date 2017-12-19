@@ -302,7 +302,7 @@ Se muestra la siguiente información en las cinco columnas de la tabla:
 
 ## Encuestas
 
-Esta estadística muestra la siguiente información sobre [encuestas](ANALYTICS.Surveys.es):
+Esta estadística muestra la siguiente información sobre [encuestas](ASSESSMENT.Surveys.es):
 
 * Número de encuestas
 * Número de asignaturas con encuestas
