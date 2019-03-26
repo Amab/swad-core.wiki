@@ -43,9 +43,9 @@ With this, you have completed the process of creating your user account.
 
 We recommend that you go to [PROFILE > Record > Upload photo](PROFILE.Photo.en) and send a [JPG](https://en.wikipedia.org/wiki/JPEG) file with your photograph, in that your face appear well illuminated in front position and the background behind your head is white or very clear.
 
-### 5. Change your preferences
+### 5. Change your settings
 
-In [PROFILE > Settings](PROFILE.Settings.en) you can change your preferences on language, calendar and dates format, layout, privacy and notifications.
+In [PROFILE > Settings](PROFILE.Settings.en) you can change your settings on language, calendar and dates format, layout, privacy and notifications.
 
 ### 6. Create new courses
 
@@ -129,88 +129,90 @@ Each of the tabs contains several functionalities or **options**, described belo
 
 To reach an option, you must click on the corresponding tab and then on the option.
 
-* First tab, one of the following 6:
+* First tab:
+    * [**START**](#start): Search, social network timeline, public profiles, calendar, notifications
+* Second tab, one of the following 6:
     * [**SYSTEM**](#system): Global configuration and administration of countries
     * [**COUNTRY**](#country): Management of institutions of the selected country
     * [**INSTITUTION**](#institution): Management of centres of the selected institution
     * [**CENTRE**](#centre): Management of degrees of the selected centre
     * [**DEGREE**](#degree): Management of courses of the selected degree
     * [**COURSE**](#course): Information and documentation of the selected course
-* Second tab:
-    * [**ASSESSMENT**](#assessment): Evaluation of students in the selected course
 * Third tab:
-    * [**FILES**](#files): Uploading/downloading and management of files
+    * [**ASSESSMENT**](#assessment): Evaluation of students in the selected course
 * Fourth tab:
-    * [**USERS**](#users): Information and management of groups and users
+    * [**FILES**](#files): Uploading/downloading and management of files
 * Fifth tab:
-    * [**SOCIAL**](#social): Social network, forums, chat
+    * [**USERS**](#users): Information and management of groups and users
 * Sixth tab:
-    * [**MESSAGES**](#messages): Communication between users
+    * [**SOCIAL**](#social): Social network, forums, chat
 * Seventh tab:
-    * [**ANALYTICS**](#analytics): Statistics and monitoring of visits
+    * [**MESSAGES**](#messages): Communication between users
 * Eighth tab:
+    * [**ANALYTICS**](#analytics): Statistics and monitoring of visits
+* Ninth tab:
     * [**PROFILE**](#profile): Personal information of the user identified
 
 Each of the options in each tab is detailed below.
+
+## START
+
+Search, social network timeline, public profiles, calendar, notifications:
+
+* [search](START.Search.en) institutions, centres, degrees, courses, users and documents
+* [timeline](START.Timeline.en) (social network timeline)
+* users' [public profiles](START.Profiles.en)
+* academic [calendar](START.Calendar.en)
+* [notifications](START.Notifications.en) to users
+* listing and editing [email domains allowed for notifications](START.Domains.en)
 
 ## SYSTEM
 
 Global configuration and administration of countries:
 
-* [search](Search.en) institutions, centres, degrees, courses, users and documents
 * listing and editing [countries](SYSTEM.Countries.en)
 * list of [pending institutions, centres, degrees and courses](SYSTEM.Hierarchy.en#pending)
 * removing [old unused courses](SYSTEM.Hierarchy.en#eliminate-old-courses)
 * listing and editing [banners](SYSTEM.Banners.en)
 * listing and editing [system links](SYSTEM.Links.en)
 * listing and editing [plugins](http://openswad.org/ws/)
-* academic [calendar](Calendar.en)
 
 ## COUNTRY
 
 Management of institutions of the selected country:
 
-* [search](Search.en) institutions, centres, degrees, courses, users and documents
 * [information](COUNTRY.Information.en) about the selected country
 * listing and editing [institutions](COUNTRY.Institutions.en) of the selected country
-* academic [calendar](Calendar.en)
 
 ## INSTITUTION
 
 Management of centres of the selected institution:
 
-* [search](Search.en) institutions, centres, degrees, courses, users and documents
 * [information](INSTITUTION.Information.en) about the selected institution
 * listing and editing [centres](INSTITUTION.Centres.en) of the selected institution
 * listing and editing [departments](INSTITUTION.Departments.en) of the selected institution
 * listing and editing [places](INSTITUTION.Places.en) (headquarters or campuses) of the selected institution
 * listing and editing [holidays](INSTITUTION.Holidays.en) in the places of the selected institution
-* academic [calendar](Calendar.en)
 
 ## CENTRE
 
 Management of degrees of the selected centre:
 
-* [search](Search.en) institutions, centres, degrees, courses, users and documents
 * [information](CENTRE.Information.en) about the selected centre
 * listing and editing [types of degrees](CENTRE.DegreeTypes.en)
 * listing and editing [degrees](CENTRE.Degrees.en) of the selected centre
-* academic [calendar](Calendar.en)
 
 ## DEGREE
 
 Management of courses of the selected degree:
 
-* [search](Search.en) institutions, centres, degrees, courses, users and documents
 * [information](DEGREE.Information.en) about the selected degree
 * listing and editing [courses](DEGREE.Courses.en) of the selected degree
-* academic [calendar](Calendar.en)
 
 ## COURSE
 
 Information and documentation of the selected course:
 
-* [search](Search.en) institutions, centres, degrees, courses, users and documents
 * [information](COURSE.Information.en) about the selected course
 * [teaching guide](COURSE.Guide.en) of the course
 * [syllabus](COURSE.Syllabus.en) of lectures and practicals
@@ -218,7 +220,6 @@ Information and documentation of the selected course:
 * [FAQ (Frequently Asked Questions)](COURSE.FAQ.en)
 * [links](COURSE.Links.en)
 * [class timetable](COURSE.Timetable.en)
-* academic [calendar](Calendar.en)
 
 ## ASSESSMENT
 
@@ -265,23 +266,13 @@ Information and management of groups and users:
 * list of [connected users](USERS.Connected.en)
     * [last clicks in real time](USERS.Connected.en#last-clicks)
 
-## SOCIAL
-
-Social network, forums, chat:
-
-* [timeline](SOCIAL.Timeline.en) (social network timeline)
-* users' [public profiles](SOCIAL.Profiles.en)
-* [discussion forums](SOCIAL.Forums.en)
-* chat
-
 ## MESSAGES
 
 Communication between users:
 
-* event [notifications](MESSAGES.Notifications.en) to users
-* listing and editing [email domains allowed for notifications](MESSAGES.Domains.en)
 * [global announcements](MESSAGES.Announcements.en)
 * course [notices](MESSAGES.Notices.en)
+* [discussion forums](MESSAGES.Forums.en)
 * internal web messaging between users of the platform
     * [write message](MESSAGES.Write.en)
     * [messages received](MESSAGES.Received.en)
