@@ -14,6 +14,7 @@ In **PROFILE > Settings** you can change your preferences on the following featu
     * [Theme](#theme) (colors)
     * [Columns](#columns)
 * [Privacy](#privacy)
+* [Cookies](#cookies)
 * [Notifications](#notifications)
 
 ## Internationalization
@@ -74,13 +75,20 @@ In **PROFILE > Settings** you can change your preferences on the following featu
     * Course: Visible by users with whom I share courses
     * System: Visible by any logged user (default)
     * World: Visible by everyone
-* [Public profile](SOCIAL.Profiles.en#view-public-profile):	
+* Basic [public profile](START.Profiles.en#view-public-profile):	
+    * System: Visible by any logged user (default)
+    * World: Visible by everyone
+* Extended [public profile](START.Profiles.en#view-public-profile):	
     * User: Visible by me and my teachers / my students
     * Course: Visible by users with whom I share courses
     * System: Visible by any logged user (default)
     * World: Visible by everyone
-* [Timeline](SOCIAL.Timeline.en):	
+* [Timeline](START.Timeline.en):	
     * System: Visible by any logged user (the only option available)
+
+## Cookies
+
+* Accept third-party cookies to view multimedia content (videos, presentations,...) from other websites
 
 ## Notifications
 
@@ -94,13 +102,13 @@ In **PROFILE > Settings** you can change your preferences on the following featu
     * New [enrolments](USERS.Enrolment.en) as a student
     * New [enrolments](USERS.Enrolment.en) as a teacher
     * New [enrolment requests](USERS.Requests)
-    * New comments to my social posts or comments in [timeline](SOCIAL.Timeline.en)
-    * New favourite to my social posts or comments in [timeline](SOCIAL.Timeline.en)
-    * New sharings of my social posts in [timeline](SOCIAL.Timeline.en)
-    * New mentions in [timeline](SOCIAL.Timeline.en)
-    * New [followers](SOCIAL.Follow.en)
-    * New posts in course [forums](SOCIAL.Forums.en)
-    * New replies to my posts in [forums](SOCIAL.Forums.en)
+    * New comments to my social posts or comments in [timeline](START.Timeline.en)
+    * New favourite to my social posts or comments in [timeline](START.Timeline.en)
+    * New sharings of my social posts in [timeline](START.Timeline.en)
+    * New mentions in [timeline](START.Timeline.en)
+    * New [followers](START.Follow.en)
+    * New posts in course [forums](MESSAGES.Forums.en)
+    * New replies to my posts in [forums](MESSAGES.Forums.en)
     * New [notices](MESSAGES.Notices.en)
     * New [messages](MESSAGES.Received.en)
     * New [surveys](STATS.Surveys.en)
@@ -114,13 +122,13 @@ In **PROFILE > Settings** you can change your preferences on the following featu
     * New [enrolments](USERS.Enrolment.en) as a student
     * New [enrolments](USERS.Enrolment.en) as a teacher
     * New [enrolment requests](USERS.Requests.en)
-    * New comments to my social posts or comments in [timeline](SOCIAL.Timeline.en)
-    * New favourite to my social posts or comments in [timeline](SOCIAL.Timeline.en)
-    * New sharings of my social posts in [timeline](SOCIAL.Timeline.en)
-    * New mentions in [timeline](SOCIAL.Timeline.en)
-    * New [followers](SOCIAL.Follow.en)
-    * New posts in course [forums](SOCIAL.Forums.en)
-    * New replies to my posts in [forums](SOCIAL.Forums.en)
+    * New comments to my social posts or comments in [timeline](START.Timeline.en)
+    * New favourite to my social posts or comments in [timeline](START.Timeline.en)
+    * New sharings of my social posts in [timeline](START.Timeline.en)
+    * New mentions in [timeline](START.Timeline.en)
+    * New [followers](START.Follow.en)
+    * New posts in course [forums](MESSAGES.Forums.en)
+    * New replies to my posts in [forums](MESSAGES.Forums.en)
     * New [notices](MESSAGES.Notices.en)
     * New [messages](MESSAGES.Received.en)
     * New [surveys](STATS.Surveys.en)
