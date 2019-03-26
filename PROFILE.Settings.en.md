@@ -56,10 +56,12 @@ In **PROFILE > Settings** you can change your preferences on the following featu
 
 ### Theme
 
-* _White_ (default)
+* _White_
 * _Grey_
+* _Purple_
 * _Blue_
 * _Yellow_
+* _Pink_
 
 ### Columns
 
