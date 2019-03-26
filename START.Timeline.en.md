@@ -1,10 +1,10 @@
-[**English**](SOCIAL.Timeline.en) | [Español](SOCIAL.Timeline.es)
+[**English**](START.Timeline.en) | [Español](START.Timeline.es)
 
 # Timeline
 
-The **SOCIAL > Timeline** and **SOCIAL > Profiles** options allow you to see a _timeline_ (public activity chronologically ordered from the most recent to the oldest) in the style of other social networks (Twitter, Facebook...).
-* In the **SOCIAL > Timeline** option you will see the timeline of users that you [follow](SOCIAL.Profiles.en#follow-users) or all users.
-* In the **SOCIAL > Profiles** option you will see the timeline of a selected user.
+The **START > Timeline** and **START > Profiles** options allow you to see a _timeline_ (public activity chronologically ordered from the most recent to the oldest) in the style of other social networks (Twitter, Facebook...).
+* In the **START > Timeline** option you will see the timeline of users that you [follow](START.Profiles.en#follow-users) or all users.
+* In the **START > Profiles** option you will see the timeline of a selected user.
 
 In the **timeline**, you will see:
 
