@@ -1,8 +1,8 @@
-[English](SOCIAL.Forums.en) | [**Español**](SOCIAL.Forums.es)
+[English](START.Forums.en) | [**Español**](START.Forums.es)
 
 # Foros
 
-Los foros de discusión de **SOCIAL > Foros** están pensados para discutir asíncronamente asuntos que puedan resultar de interés para varios usuarios.
+Los foros de discusión de **START > Foros** están pensados para discutir asíncronamente asuntos que puedan resultar de interés para varios usuarios.
 
 En el recuadro **Foros** puede seleccionar una de las dos siguientes opciones:
 
