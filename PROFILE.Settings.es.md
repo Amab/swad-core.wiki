@@ -56,10 +56,12 @@ En **PERFIL > Ajustes** puede cambiar sus preferencias sobre los siguientes elem
 
 ### Tema
 
-* _White_ (opción por omisión)
+* _White_
 * _Grey_
+* _Purple_
 * _Blue_
 * _Yellow_
+* _Pink_
 
 ### Columnas
 
