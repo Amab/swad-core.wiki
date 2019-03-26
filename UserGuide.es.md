@@ -125,7 +125,7 @@ Estos son todos los roles disponibles:
 
 Las funcionalidades de la plataforma SWAD están organizadas en varios grupos o **pestañas**.
 
-Cada una de las pestañas contiene varias funcionalidades u **opciones**, descritas más abajo. Las opciones de una pestaña se organizan como un menú con iconos y texto, que pueden mostrarse en una fila en la parte superior de la pestaña o en una columna en la parte izquierda de la pestaña, dependiendo de sus [preferencias](PROFILE.Preferences.es#menu).
+Cada una de las pestañas contiene varias funcionalidades u **opciones**, descritas más abajo. Las opciones de una pestaña se organizan como un menú con iconos y texto, que pueden mostrarse en una fila en la parte superior de la pestaña o en una columna en la parte izquierda de la pestaña, dependiendo de sus [ajustes](PROFILE.Settings.es#menu).
 
 Para llegar a una opción, debe pulsar en la pestaña correspondiente y después en la opción.
 
