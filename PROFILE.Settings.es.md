@@ -14,6 +14,7 @@ En **PERFIL > Ajustes** puede cambiar sus preferencias sobre los siguientes elem
     * [Tema](#tema) (colores)
     * [Columnas](#columnas)
 * [Privacidad](#privacidad)
+* [Cookies](#cookies)
 * [Notificaciones](#notificaciones)
 
 ## Internacionalización
@@ -74,13 +75,20 @@ En **PERFIL > Ajustes** puede cambiar sus preferencias sobre los siguientes elem
     * Asignatura: Visible por usuarios con los que comparte asignaturas
     * Plataforma: Visible por cualquier usuario identificado (opción por omisión)
     * Mundo: Visible por todo el mundo
-* [Perfil público](SOCIAL.Profiles.es#ver-perfil-p%C3%BAblico):	
+* [Perfil público](START.Profiles.es#ver-perfil-p%C3%BAblico) básico:	
+    * Plataforma: Visible por cualquier usuario identificado (opción por omisión)
+    * Mundo: Visible por todo el mundo
+* [Perfil público](START.Profiles.es#ver-perfil-p%C3%BAblico) extendido:	
     * Usuario: Visible por usted y sus profesores / sus estudiantes
     * Asignatura: Visible por usuarios con los que comparte asignaturas
     * Plataforma: Visible por cualquier usuario identificado (opción por omisión)
     * Mundo: Visible por todo el mundo
-* [Timeline](SOCIAL.Timeline.es):	
+* [Timeline](START.Timeline.es):	
     * Plataforma: Visible por cualquier usuario identificado (única opción disponible)
+
+## Cookies
+
+* Aceptar cookies de terceros para ver contenido multimedia (vídeos, presentaciones,...) de otros sitios web
 
 ## Notificaciones
 
@@ -94,13 +102,13 @@ En **PERFIL > Ajustes** puede cambiar sus preferencias sobre los siguientes elem
     * Nuevas [inscripciones](USERS.Enrolment.es) como estudiante
     * Nuevas [inscripciones](USERS.Enrolment.es) como profesor/a
     * Nuevas [solicitudes de inscripción](USERS.Requests.es)
-    * Nuevos comentarios a sus mensajes (posts) o comentarios sociales en el [timeline](SOCIAL.Timeline.es)
-    * Nuevos favoritos a sus mensajes (posts) o comentarios sociales en el [timeline](SOCIAL.Timeline.es)
-    * Nuevas comparticiones de sus mensajes (posts) sociales en el [timeline](SOCIAL.Timeline.es)
-    * Nuevas menciones en el [timeline](SOCIAL.Timeline.es)
-    * Nuevos [seguidores](SOCIAL.Follow.es)
-    * Nuevos mensajes (posts) en [foros](SOCIAL.Forums.es) de asignaturas
-    * Nuevas respuestas a sus mensajes (posts) en [foros](SOCIAL.Forums.es)
+    * Nuevos comentarios a sus mensajes (posts) o comentarios sociales en el [timeline](START.Timeline.es)
+    * Nuevos favoritos a sus mensajes (posts) o comentarios sociales en el [timeline](START.Timeline.es)
+    * Nuevas comparticiones de sus mensajes (posts) sociales en el [timeline](START.Timeline.es)
+    * Nuevas menciones en el [timeline](START.Timeline.es)
+    * Nuevos [seguidores](START.Follow.es)
+    * Nuevos mensajes (posts) en [foros](MESSAGES.Forums.es) de asignaturas
+    * Nuevas respuestas a sus mensajes (posts) en [foros](MESSAGES.Forums.es)
     * Nuevos [avisos](MESSAGES.Notices.es)
     * Nuevos [mensajes](MESSAGES.Received.es)
     * Nuevas [encuestas](STATS.Surveys.es)
@@ -114,13 +122,13 @@ En **PERFIL > Ajustes** puede cambiar sus preferencias sobre los siguientes elem
     * Nuevas [inscripciones](USERS.Enrolment.es) como estudiante
     * Nuevas [inscripciones](USERS.Enrolment.es) como profesor/a
     * Nuevas [solicitudes de inscripción](USERS.Requests.es)
-    * Nuevos comentarios a sus mensajes (posts) o comentarios sociales en el [timeline](SOCIAL.Timeline.es)
-    * Nuevos favoritos a sus mensajes (posts) o comentarios sociales en el [timeline](SOCIAL.Timeline.es)
-    * Nuevas comparticiones de sus mensajes (posts) sociales en el [timeline](SOCIAL.Timeline.es)
-    * Nuevas menciones en el [timeline](SOCIAL.Timeline.es)
-    * Nuevos [seguidores](SOCIAL.Follow.es)
-    * Nuevos mensajes (posts) en [foros](SOCIAL.Forums.es) de asignaturas
-    * Nuevas respuestas a sus mensajes (posts) en [foros](SOCIAL.Forums.es)
+    * Nuevos comentarios a sus mensajes (posts) o comentarios sociales en el [timeline](START.Timeline.es)
+    * Nuevos favoritos a sus mensajes (posts) o comentarios sociales en el [timeline](START.Timeline.es)
+    * Nuevas comparticiones de sus mensajes (posts) sociales en el [timeline](START.Timeline.es)
+    * Nuevas menciones en el [timeline](START.Timeline.es)
+    * Nuevos [seguidores](START.Follow.es)
+    * Nuevos mensajes (posts) en [foros](MESSAGES.Forums.es) de asignaturas
+    * Nuevas respuestas a sus mensajes (posts) en [foros](MESSAGES.Forums.es)
     * Nuevos [avisos](MESSAGES.Notices.es)
     * Nuevos [mensajes](MESSAGES.Received.es)
     * Nuevas [encuestas](STATS.Surveys.es)
