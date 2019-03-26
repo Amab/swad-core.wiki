@@ -23,7 +23,7 @@ Lo primero que tiene que hacer es elegir la web adecuada:
 * Si usted es profesor, estudiante o personal de administración de cualquier institución educativa del mundo, puede usar el portal **OpenSWAD**: https://openswad.org/ 
 * Si usted es profesor, estudiante o personal de administración de la [Universidad de Granada (España)](http://www.ugr.es/), además de OpenSWAD, puede usar el portal **SWAD - UGR**: https://swad.ugr.es/
 
-La plataforma se mostrará en el idioma preestablecido en la configuración de su navegador, siempre que se encuentre entre uno de los [9 idiomas disponibles](PROFILE.Preferences.es#idioma). Si quiere elegir otro idioma, puede hacerlo en la parte superior derecha de la página inicial o en [PERFIL > Preferencias](PROFILE.Preferences.es).
+La plataforma se mostrará en el idioma preestablecido en la configuración de su navegador, siempre que se encuentre entre uno de los [9 idiomas disponibles](PROFILE.Settings.es#idioma). Si quiere elegir otro idioma, puede hacerlo en la parte superior derecha de la página inicial o en [PERFIL > Ajustes](PROFILE.Settings.es).
 
 ### 2. Crear una nueva cuenta de usuario
 
@@ -45,7 +45,7 @@ Le recomendamos que vaya a [PERFIL > Ficha > Subir foto](PROFILE.Photo.es) y env
 
 ### 5. Cambiar sus preferencias
 
-En [PERFIL > Preferencias](PROFILE.Preferences.es) puede cambiar sus preferencias sobre idioma, formato de calendario y fechas, diseño, privacidad y notificaciones.
+En [PERFIL > Ajustes](PROFILE.Settings.es) puede cambiar sus preferencias sobre idioma, formato de calendario y fechas, diseño, privacidad y notificaciones.
 
 ### 6. Crear nuevas asignaturas
 
@@ -65,7 +65,7 @@ Cuando haya encontrado o creado una asignatura, sitúese en esa asignatura. Sabr
 
 ### 8. Aceptar su inscripción
 
-Cuando un profesor o administrador haya revisado su solicitud de inscripción y la haya confirmado, usted recibirá normalmente una [notificación de inscripción](MESSAGES.Notifications.es), siempre que no haya desactivado este tipo de notificación en [PERFIL > Preferencias > Notificaciones](PROFILE.Preferences.es#notificaciones).
+Cuando un profesor o administrador haya revisado su solicitud de inscripción y la haya confirmado, usted recibirá normalmente una [notificación de inscripción](MESSAGES.Notifications.es), siempre que no haya desactivado este tipo de notificación en [PERFIL > Ajustes > Notificaciones](PROFILE.Settings.es#notificaciones).
 
 Para ir a la asignatura en la que usted solicitó su inscripción:
 * Puede pulsar en la [notificación de inscripción](MESSAGES.Notifications.es).
@@ -319,4 +319,4 @@ Información personal del usuario identificado:
 * [institución, centro y departamento](PROFILE.Institution.es)
 * [webs y redes sociales](PROFILE.Webs.es)
 * [foto](PROFILE.Photo.es)
-* [preferencias](PROFILE.Preferences.es) personales
+* [ajustes](PROFILE.Settings.es) personales
