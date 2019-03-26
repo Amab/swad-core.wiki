@@ -23,7 +23,7 @@ The first thing to do is choose the right website:
 * If you are a teacher, student or administrative staff of any educational institution in the world, you can use the **OpenSWAD** portal: https://openswad.org/
 * If you are a teacher, student or administrative staff of the [University of Granada (Spain)](http://www.ugr.es/), in addition to OpenSWAD, you can use the **SWAD - UGR** portal: https://swad.ugr.es/
 
-The platform will be displayed in the language selected in the configuration of your browser, as long as it is between one of the [9 languages available](PROFILE.Preferences.en#language). If you want to choose another language, you can do it in the upper right corner of the home page or in [PROFILE > Preferences](PROFILE.Preferences.en).
+The platform will be displayed in the language selected in the configuration of your browser, as long as it is between one of the [9 languages available](PROFILE.Settings.en#language). If you want to choose another language, you can do it in the upper right corner of the home page or in [PROFILE > Settings](PROFILE.Settings.en).
 
 ### 2. Create a new user account
 
@@ -45,7 +45,7 @@ We recommend that you go to [PROFILE > Record > Upload photo](PROFILE.Photo.en) 
 
 ### 5. Change your preferences
 
-In [PROFILE > Preferences](PROFILE.Preferences.en) you can change your preferences on language, calendar and dates format, layout, privacy and notifications.
+In [PROFILE > Settings](PROFILE.Settings.en) you can change your preferences on language, calendar and dates format, layout, privacy and notifications.
 
 ### 6. Create new courses
 
@@ -65,7 +65,7 @@ When you have found or created a course, go to that course. You will know that y
 
 ### 8. Accept your registration
 
-When a teacher or administrator has reviewed your enrolment application and confirmed it, you will normally receive a [notification of enrolment](MESSAGES.Notifications.en), provided that you have not disabled this type of notification in [PROFILE > Preferences > Notifications](PROFILE.Preferences.en#notifications).
+When a teacher or administrator has reviewed your enrolment application and confirmed it, you will normally receive a [notification of enrolment](MESSAGES.Notifications.en), provided that you have not disabled this type of notification in [PROFILE > Settings > Notifications](PROFILE.Settings.en#notifications).
 
 To go to the course in which you requested your registration:
 * You can click on the [registration notification](MESSAGES.Notifications.en).
@@ -319,4 +319,4 @@ Personal information of the user identified:
 * [institution, centre and department](PROFILE.Institution.en)
 * [webs and social networks](PROFILE.Webs.en)
 * [photo](PROFILE.Photo.en)
-* personal [preferences](PROFILE.Preferences.en)
+* personal [settings](PROFILE.Settings.en)
