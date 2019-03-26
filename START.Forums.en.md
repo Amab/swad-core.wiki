@@ -1,8 +1,8 @@
-[**English**](SOCIAL.Forums.en) | [Español](SOCIAL.Forums.es)
+[**English**](START.Forums.en) | [Español](START.Forums.es)
 
 # Forums
 
-Discussion forums in **SOCIAL > Forums** are designed to discuss asynchronously issues that may be of interest to several users.
+Discussion forums in **START > Forums** are designed to discuss asynchronously issues that may be of interest to several users.
 
 In the box **Forums** you can select one of the following two options:
 
