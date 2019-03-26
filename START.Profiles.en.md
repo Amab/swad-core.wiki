@@ -1,8 +1,8 @@
-[**English**](SOCIAL.Profiles.en) | [Español](SOCIAL.Profiles.es)
+[**English**](START.Profiles.en) | [Español](START.Profiles.es)
 
 # View public profile
 
-In **SOCIAL > Profiles > Another user's profile** you can enter the @nickname of a user whose public profile you want to see. You can also reach this option by clicking on the photo of any user.
+In **START > Profiles > Another user's profile** you can enter the @nickname of a user whose public profile you want to see. You can also reach this option by clicking on the photo of any user.
 
 The user public profile consists of:
 * A summary of the **user record card** including his/her photograph
@@ -19,13 +19,13 @@ User profile will be shown depending on the privacy chosen by the user in [PROFI
 
 # Follow users
 
-To **follow** a particular user you have to access to his/her public profile by clicking on his/her photo or writing his/her @nickname in **SOCIAL > Profiles > Another user's profile**, provided that the user has given permission to you to see his/her profile, according to his/her privacy level chosen in [PROFILE > Preferences > Privacy > Public Profile](PROFILE.Preferences.en#privacy).
+To **follow** a particular user you have to access to his/her public profile by clicking on his/her photo or writing his/her @nickname in **START > Profiles > Another user's profile**, provided that the user has given permission to you to see his/her profile, according to his/her privacy level chosen in [PROFILE > Preferences > Privacy > Public Profile](PROFILE.Preferences.en#privacy).
 
 If a user wants that any other user of the platform can follow him/her, he/she should set as privacy level one of the last two options: _system_ or _world_.
 
 # Who to follow
 
-In **SOCIAL > Profiles > Who to follow** the platform suggests 9 random users to follow, chosen from:
+In **START > Profiles > Who to follow** the platform suggests 9 random users to follow, chosen from:
 * **Likely known users** (9*2/3 = 6 users):
     * Users followed by your followed users, not yet followed by you, and whose privacy is one of:
         * System (any logged user)
