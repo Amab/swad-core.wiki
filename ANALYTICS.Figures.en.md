@@ -270,7 +270,7 @@ This option displays a table with information about [notifications](MESSAGES.Not
 The information for each event is distributed into the following columns:
 
 * Type of event
-* Number of users [who want to receive notifications by email](PROFILE.Preferences.en)
+* Number of users [who want to receive notifications by email](PROFILE.Settings.en)
 * Percentage of users who want to receive notifications by email
 * Number of events sent in email notifications
 * Number of e-mails sent
@@ -320,7 +320,7 @@ This statistic shows a table with a row for each web / social network and the fo
 
 ## Language
 
-For each [language](PROFILE.Preferences.en#language), this statistic displays information about:
+For each [language](PROFILE.Settings.en#language), this statistic displays information about:
 
 * Language
 * Number of users who have chosen that language
@@ -328,7 +328,7 @@ For each [language](PROFILE.Preferences.en#language), this statistic displays in
 
 ## Calendar
 
-For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Preferences.en#calendar), information is displayed about:
+For each of the two options on the [first day of the week (Monday or Sunday)](PROFILE.Settings.en#calendar), information is displayed about:
 
 * Calendar (first day of the week: Monday / Sunday)
 * Number of users who have chosen that option
@@ -336,7 +336,7 @@ For each of the two options on the [first day of the week (Monday or Sunday)](PR
 
 ## Dates
 
-For each of the [date formats](PROFILE.Preferences.en#dates), information is displayed about:
+For each of the [date formats](PROFILE.Settings.en#dates), information is displayed about:
 
 * Date format
 * Number of users who have chosen that option
@@ -344,7 +344,7 @@ For each of the [date formats](PROFILE.Preferences.en#dates), information is dis
 
 ## Icons
 
-For each [icon set](PROFILE.Preferences.en#icons), this statistic displays information about:
+For each [icon set](PROFILE.Settings.en#icons), this statistic displays information about:
 
 * Icon set
 * Number of users who have chosen that icon set
@@ -352,7 +352,7 @@ For each [icon set](PROFILE.Preferences.en#icons), this statistic displays infor
 
 ## Menu
 
-For each [menu layout](PROFILE.Preferences.en#menu), this statistic displays information about:
+For each [menu layout](PROFILE.Settings.en#menu), this statistic displays information about:
 
 * Menu layout (horizontal / vertical)
 * Number of users who have chosen that menu layout
@@ -360,7 +360,7 @@ For each [menu layout](PROFILE.Preferences.en#menu), this statistic displays inf
 
 ## Theme
 
-For each [theme (colours)](PROFILE.Preferences.en#theme), this statistic displays information about:
+For each [theme (colours)](PROFILE.Settings.en#theme), this statistic displays information about:
 
 * Theme
 * Number of users who have chosen that theme
@@ -368,7 +368,7 @@ For each [theme (colours)](PROFILE.Preferences.en#theme), this statistic display
 
 ## Columns
 
-For each of the four [layouts of columns](PROFILE.Preferences.en#columns), this statistic displays information about:
+For each of the four [layouts of columns](PROFILE.Settings.en#columns), this statistic displays information about:
 
 * Layout of columns
 * Number of users who have chosen that layout of columns
@@ -381,7 +381,7 @@ This statistic displays two tables with the privacy for:
 * [Users' photo](PROFILE.Photo.en)
 * [Public profile](SOCIAL.Profiles.en)
 
-For each of [privacy options](PROFILE.Preferences.en#privacy), each table displays information about:
+For each of [privacy options](PROFILE.Settings.en#privacy), each table displays information about:
 
 * Number of users who have chosen that privacy option
 * Percentage of users who have chosen that privacy option
