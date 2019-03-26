@@ -270,7 +270,7 @@ Esta opción muestra una tabla con información sobre [notificaciones](MESSAGES.
 La información de cada evento se distribuye en las siguientes columnas:
 
 * Tipo de evento
-* Número de usuarios [que quieren recibir notificaciones por correo](PROFILE.Preferences.es)
+* Número de usuarios [que quieren recibir notificaciones por correo](PROFILE.Settings.es)
 * Porcentaje de usuarios que quieren recibir notificaciones por correo
 * Número de eventos enviados en notificaciones por correo
 * Número de correos enviados
@@ -320,7 +320,7 @@ Esta estadística muestra una tabla con una fila por cada web / red social y las
 
 ## Idioma
 
-Para cada [idioma](PROFILE.Preferences.es#idioma), esta estadística muestra información sobre:
+Para cada [idioma](PROFILE.Settings.es#idioma), esta estadística muestra información sobre:
 
 * Idioma
 * Número de usuarios que han elegido ese idioma
@@ -328,7 +328,7 @@ Para cada [idioma](PROFILE.Preferences.es#idioma), esta estadística muestra inf
 
 ## Calendario
 
-Para cada una de las dos opciones del [primer día de la semana (lunes o domingo)](PROFILE.Preferences.es#calendario), se muestra información sobre:
+Para cada una de las dos opciones del [primer día de la semana (lunes o domingo)](PROFILE.Settings.es#calendario), se muestra información sobre:
 
 * Calendario (primer día de la semana: lunes / martes)
 * Número de usuarios que han elegido esa opción
@@ -336,7 +336,7 @@ Para cada una de las dos opciones del [primer día de la semana (lunes o domingo
 
 ## Fechas
 
-Para cada uno de los [formatos de fechas](PROFILE.Preferences.es#fechas), se muestra información sobre:
+Para cada uno de los [formatos de fechas](PROFILE.Settings.es#fechas), se muestra información sobre:
 
 * Formato de fechas
 * Número de usuarios que han elegido esa opción
@@ -344,7 +344,7 @@ Para cada uno de los [formatos de fechas](PROFILE.Preferences.es#fechas), se mue
 
 ## Iconos
 
-Para cada [conjunto de iconos](PROFILE.Preferences.es#iconos), esta estadística muestra información sobre:
+Para cada [conjunto de iconos](PROFILE.Settings.es#iconos), esta estadística muestra información sobre:
 
 * Conjunto de iconos
 * Número de usuarios que han elegido ese conjunto de iconos
@@ -352,7 +352,7 @@ Para cada [conjunto de iconos](PROFILE.Preferences.es#iconos), esta estadística
 
 ## Menú
 
-Para cada [diseño de menú](PROFILE.Preferences#men%C3%BA), esta estadística muestra información sobre:
+Para cada [diseño de menú](PROFILE.Settings#men%C3%BA), esta estadística muestra información sobre:
 
 * Diseño de menú (horizontal / vertical)
 * Número de usuarios que han elegido ese diseño de menú
@@ -360,7 +360,7 @@ Para cada [diseño de menú](PROFILE.Preferences#men%C3%BA), esta estadística m
 
 ## Tema
 
-Para cada [tema (colores)](PROFILE.Preferences.es#tema), esta estadística muestra información sobre:
+Para cada [tema (colores)](PROFILE.Settings.es#tema), esta estadística muestra información sobre:
 
 * Tema
 * Número de usuarios que han elegido ese tema
@@ -368,7 +368,7 @@ Para cada [tema (colores)](PROFILE.Preferences.es#tema), esta estadística muest
 
 ## Columnas
 
-Para uno de los cuatro [diseños de columnas](PROFILE.Preferences.es#columnas), esta estadística muestra información sobre:
+Para uno de los cuatro [diseños de columnas](PROFILE.Settings.es#columnas), esta estadística muestra información sobre:
 
 * Diseño de columnas
 * Número de usuarios que han elegido ese diseño de columnas
@@ -381,7 +381,7 @@ Esta estadística muestra dos tablas con la privacidad de:
 * [Foto del usuario](PROFILE.Photo.es)
 * [Perfil público](SOCIAL.Profiles.es)
 
-Para cada una de las [opciones de privacidad](PROFILE.Preferences.es#privacidad), cada tabla muestra información sobre:
+Para cada una de las [opciones de privacidad](PROFILE.Settings.es#privacidad), cada tabla muestra información sobre:
 
 * Número de usuarios que han elegido esa opción de privacidad
 * Porcentaje de usuarios que han elegido esa opción de privacidad
