@@ -1,8 +1,8 @@
-[**English**](PROFILE.Preferences.en) | [Español](PROFILE.Preferences.es)
+[**English**](PROFILE.Settings.en) | [Español](PROFILE.Settings.es)
 
-# Preferences
+# Settings
 
-In **PROFILE > Preferences** you can change your preferences on the following features:
+In **PROFILE > Settings** you can change your preferences on the following features:
 
 * [Internationalization](#internationalization)
     * [Language](#language)
