@@ -1,8 +1,8 @@
-[**English**](Calendar.en) | [Español](Calendar.es)
+[**English**](START.Calendar.en) | [Español](START.Calendar.es)
 
 # Calendar
 
-The **SYSTEM > Calendar**, **COUNTRY > Calendar**, **INSTITUTION > Calendar**, **CENTRE > Calendar**, **DEGREE > Calendar** and **COURSE > Calendar** options display a calendar with several months around the current date. The current date is shown in green in the normal version (not in the [printable version](#print)). If you have selected an institution, a centre, a degree or a course, Sundays and the holidays configured in [INSTITUTION > Centres > Holidays](INSTITUTION.Holidays.en) are shown in red.
+The **START > Calendar** option displays a calendar with several months around the current date. The current date is shown in green in the normal version (not in the [printable version](#print)). If you have selected an institution, a centre, a degree or a course, Sundays and the holidays configured in [INSTITUTION > Centres > Holidays](INSTITUTION.Holidays.en) are shown in red.
 
 ## Examinations
 
