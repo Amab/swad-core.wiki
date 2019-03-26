@@ -1,8 +1,8 @@
-[English](SOCIAL.Profiles.en) | [**Español**](SOCIAL.Profiles.es)
+[English](START.Profiles.en) | [**Español**](START.Profiles.es)
 
 # Ver perfil público
 
-En **SOCIAL > Perfiles > Perfil de otro usuario** puede introducir el @apodo del usuario cuyo perfil público desea ver. También puede llegar a esta opción pulsando en la fotografía de cualquier usuario.
+En **START > Perfiles > Perfil de otro usuario** puede introducir el @apodo del usuario cuyo perfil público desea ver. También puede llegar a esta opción pulsando en la fotografía de cualquier usuario.
 
 El perfil público de un usuario consiste en:
 * Un resumen de su **ficha de usuario**, incluyendo si fotografía
@@ -19,13 +19,13 @@ El perfil de un usuario se mostrará o no dependiendo del nivel de privacidad el
 
 # Seguir usuarios
 
-Para **seguir** a un usuario particular tiene que acceder a su perfil público pulsando en la foto del usuario o escribiendo su @apodo en **SOCIAL > Perfiles > Perfil de otro usuario**, siempre que el usuario haya dado permiso para ver su perfil, de acuerdo con su nivel de privacidad elegido en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences.es#privacidad).
+Para **seguir** a un usuario particular tiene que acceder a su perfil público pulsando en la foto del usuario o escribiendo su @apodo en **START > Perfiles > Perfil de otro usuario**, siempre que el usuario haya dado permiso para ver su perfil, de acuerdo con su nivel de privacidad elegido en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences.es#privacidad).
 
 Si un usuario quiere que cualquier otro usuario de la plataforma pueda seguirle, debería establecer como nivel de privacidad unas de las dos últimas opciones: _plataforma_ o _mundo_.
 
 # A quién seguir
 
-En **SOCIAL > Perfiles > A quién seguir** la plataforma le sugerirá 9 usuarios aleatorios a los que seguir, escogidos entre:
+En **START > Perfiles > A quién seguir** la plataforma le sugerirá 9 usuarios aleatorios a los que seguir, escogidos entre:
 * **Usuarios probablemente conocidos** (9*2/3 = 6 usuarios):
     * Usuarios seguidos por los usuarios a los que usted sigue, que aún no sean seguidos por usted, y cuyo nivel de privacidad sea uno de los siguientes:
         * Plataforma (cualquier usuario identificado)
