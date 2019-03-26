@@ -43,9 +43,9 @@ Con esto, ya ha finalizado el proceso de creación de su cuenta de usuario.
 
 Le recomendamos que vaya a [PERFIL > Ficha > Subir foto](PROFILE.Photo.es) y envíe un archivo [JPG](https://es.wikipedia.org/wiki/Joint_Photographic_Experts_Group) con su fotografía de tipo carné, en la que su rostro aparezca bien iluminado en posición frontal y el fondo tras su cabeza sea blanco o muy claro.
 
-### 5. Cambiar sus preferencias
+### 5. Cambiar sus ajustes
 
-En [PERFIL > Ajustes](PROFILE.Settings.es) puede cambiar sus preferencias sobre idioma, formato de calendario y fechas, diseño, privacidad y notificaciones.
+En [PERFIL > Ajustes](PROFILE.Settings.es) puede cambiar sus ajustes sobre idioma, formato de calendario y fechas, diseño, privacidad y notificaciones.
 
 ### 6. Crear nuevas asignaturas
 
@@ -129,21 +129,21 @@ Cada una de las pestañas contiene varias funcionalidades u **opciones**, descri
 
 Para llegar a una opción, debe pulsar en la pestaña correspondiente y después en la opción.
 
-* Primera pestaña, una de las 6 siguientes:
+* Primera pestaña:
+    * [**INICIO**](#inicio): Búsqueda, timeline de la red social, perfiles públicos, calendario, notificationes
+* Segunda pestaña, una de las 6 siguientes:
     * [**PLATAFORMA**](#plataforma): Configuración global y administración de países
     * [**PAÍS**](#pa%C3%8Ds): Gestión de instituciones del país seleccionado
     * [**INSTITUCIÓN**](#instituci%C3%93n): Gestión de centros de la institución seleccionada
     * [**CENTRO**](#centro): Gestión de titulaciones del centro seleccionado
     * [**TITULACIÓN**](#titulaci%C3%93n): Gestión de asignaturas de la titulación seleccionada
     * [**ASIGNATURA**](#asignatura): Información y documentación de la asignatura seleccionada
-* Segunda pestaña:
-    * [**EVALUACIÓN**](#evaluaci%C3%93n): Evaluación de estudiantes de la asignatura seleccionada
 * Tercera pestaña:
-    * [**ARCHIVOS**](#archivos): Subida/descarga y gestión de archivos
+    * [**EVALUACIÓN**](#evaluaci%C3%93n): Evaluación de estudiantes de la asignatura seleccionada
 * Cuarta pestaña:
-    * [**USUARIOS**](#usuarios): Información y gestión de grupos y usuarios
+    * [**ARCHIVOS**](#archivos): Subida/descarga y gestión de archivos
 * Quinta pestaña:
-    * [**SOCIAL**](#social): Red social, foros, chat
+    * [**USUARIOS**](#usuarios): Información y gestión de grupos y usuarios
 * Sexta pestaña:
     * [**MENSAJES**](#mensajes): Comunicación entre usuarios
 * Séptima pestaña:
@@ -153,64 +153,64 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
 
 Cada una de las opciones en cada pestaña se detalla a continuación.
 
+## INICIO
+
+Búsqueda, timeline de la red social, perfiles públicos, calendario, notificationes
+
+* [búsqueda](START.Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
+* [timeline](START.Timeline.es) (timeline de la red social)
+* [perfiles públicos](START.Profiles.es) de usuarios
+* [calendario](START.Calendar.es) académico
+* [notificaciones](START.Notifications.es) a usuarios
+* listado y edición de [dominios de correo permitidos para notificaciones](START.Domains.es)
+
 ## PLATAFORMA
 
 Configuración global y administración de países:
 
-* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * listado y edición de [países](SYSTEM.Countries.es)
 * listado de [instituciones, centros, titulaciones y asignaturas pendientes](SYSTEM.Hierarchy.es#pendientes)
 * eliminación de [asignaturas antiguas sin uso](SYSTEM.Hierarchy.es#eliminar-asignaturas-antiguas)
 * listado y edición de [banners](SYSTEM.Banners.es)
 * listado y edición de [enlaces del sistema](SYSTEM.Links.es)
 * listado y edición de [plugins](http://openswad.org/ws/)
-* [calendario](Calendar.es) académico
 
 ## PAÍS
 
 Gestión de instituciones del país seleccionado:
 
-* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](COUNTRY.Information.es) sobre el país seleccionado
 * listado y edición de [instituciones](COUNTRY.Institutions.es) del país seleccionado
-* [calendario](Calendar.es) académico
 
 ## INSTITUCIÓN
 
 Gestión de centros de la institución seleccionada:
 
-* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](INSTITUTION.Information.es) sobre la institución seleccionada
 * listado y edición de [centros](INSTITUTION.Centres.es) de la institución seleccionada
 * listado y edición de [departamentos](INSTITUTION.Departments.es) de la institución seleccionada
 * listado y edición de [lugares](INSTITUTION.Places.es) (sedes o campus) de la institución seleccionada
 * listado y edición de [días festivos](INSTITUTION.Holidays.es) en los lugares/sedes de la institución seleccionada
-* [calendario](Calendar.es) académico
 
 ## CENTRO
 
 Gestión de titulaciones del centro seleccionado:
 
-* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](CENTRE.Information.es) sobre el centro seleccionado
 * listado y edición de [tipos de titulación](CENTRE.DegreeTypes.es)
 * listado y edición de [titulaciones](CENTRE.Degrees.es) del centro seleccionado
-* [calendario](Calendar.es) académico
 
 ## TITULACIÓN
 
 Gestión de asignaturas de la titulación seleccionada:
 
-* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](DEGREE.Information.es) sobre la titulación seleccionada
 * listado y edición de [asignaturas](DEGREE.Courses.es) de la titulación seleccionada
-* [calendario](Calendar.es) académico
 
 ## ASIGNATURA
 
 Información y documentación de la asignatura seleccionada:
 
-* [búsqueda](Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [información](COURSE.Information.es) sobre la asignatura seleccionada
 * [guía académica](COURSE.Guide.es) de la asignatura
 * [programa](COURSE.Syllabus.es) de teoría y prácticas
@@ -218,7 +218,6 @@ Información y documentación de la asignatura seleccionada:
 * [FAQ (Frequently Asked Questions)](COURSE.FAQ.es)
 * [enlaces](COURSE.Links.es)
 * [horario de clases](COURSE.Timetable.es)
-* [calendario](Calendar.es) académico
 
 ## EVALUACIÓN
 
@@ -265,23 +264,13 @@ Información y gestión de grupos y usuarios:
 * listado de [usuarios conectados](USERS.Connected.es)
     * [últimos clics en tiempo real](USERS.Connected.es#%C3%9Altimos-clics)
 
-## SOCIAL
-
-Red social, foros, chat:
-
-* [timeline](SOCIAL.Timeline.es) (timeline de la red social)
-* [perfiles públicos](SOCIAL.Profiles.es) de usuarios
-* [foros de discusión](SOCIAL.Forums.es)
-* chat
-
 ## MENSAJES
 
 Comunicación entre usuarios:
 
-* eventos [notificaciones](MESSAGES.Notifications.es) a usuarios
-* listado y edición de [dominios de correo permitidos para notificaciones](MESSAGES.Domains.es)
 * [anuncios globales](MESSAGES.Announcements.es)
 * [avisos](MESSAGES.Notices.es) de la asignatura
+* [foros de discusión](MESSAGES.Forums.es)
 * mensajería web interna entre usuarios de la plataforma
     * [redactar mensaje](MESSAGES.Write.es)
     * [mensajes recibidos](MESSAGES.Received.es)
