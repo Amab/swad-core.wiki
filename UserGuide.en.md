@@ -125,7 +125,7 @@ These are all available roles:
 
 The functionalities of the SWAD platform are organized in several groups or **tabs**.
 
-Each of the tabs contains several functionalities or **options**, described below. The options in a tab are organized as a menu with icons and text, which can be displayed in a row at the top of the tab or in a column on the left side of the tab, depending on your [preferences](PROFILE.Preferences.en#menu).
+Each of the tabs contains several functionalities or **options**, described below. The options in a tab are organized as a menu with icons and text, which can be displayed in a row at the top of the tab or in a column on the left side of the tab, depending on your [settings](PROFILE.Settings.en#menu).
 
 To reach an option, you must click on the corresponding tab and then on the option.
 
