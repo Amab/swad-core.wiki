@@ -1,8 +1,8 @@
-[**English**](Search.en) | [Español](Search.es)
+[**English**](START.Search.en) | [Español](START.Search.es)
 
 # Search
 
-The first option of each of the tabs of the hierarchy ([SYSTEM](UserGuide.en#system), [COUNTRY](UserGuide.en#country), [INSTITUTION](UserGuide.en#institution), [CENTRE](UserGuide.en#centre), [DEGREE](UserGuide.en#degree) and [COURSE](UserGuide.en#course)) allows searching institutions, centres, degrees, courses, users and documents.
+The first option of each of the [START](UserGuide.en#start) tab allows searching institutions, centres, degrees, courses, users and documents.
 
 The search form contains three elements:
 * **Scope** (where to search):
