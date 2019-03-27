@@ -10,7 +10,7 @@ Para escribir un **nuevo mensaje**, lo primero que debe hacer es seleccionar los
 
 Escriba después el **asunto** y el **contenido** del mensaje. El contenido del mensaje debe ser texto plano, pero puede incluir ecuaciones o fórmulas en LaTeX. Para escribir una fórmula matemática dentro de la línea de texto debe usar `\(LaTeX\)`, y para escribir una ecuación en LaTeX use `$$LaTeX$$` o `\[LaTeX\]`.
 
-Pulsando en el icono **Imagen** (cámara), puede adjuntar una imagen. La imagen puede ir acompañada opcionalmente por un título o atribución y por un enlace externo.
+Como en otras opciones, también es posible incorporar [contenido multimedia](Multimedia.es).
 
 ## Responder
 
