@@ -1,10 +1,10 @@
 [**English**](Multimedia.en) | [Español](Multimedia.es)
 
-# Attach/embed multimedia content
+# Include multimedia content
 
 ## Where?
 
-It is possible to attach/embed multimedia content in the following options:
+It is possible to include multimedia content in the following options:
 * [START > Timeline](START.Timeline.en), both in the posts and in the comments.
 * [EVALUATION > Test > Write question](ASSESSMENT.Tests.en#writing-a-question), both in the stem and in each of the single or multiple choice answers.
 * [MESSAGES > Forums > New discussion](MESSAGES.Forums.en#new-thread) and [MESSAGES > Forums > New comment](MESSAGES.Forums.en#new-post)
@@ -12,7 +12,7 @@ It is possible to attach/embed multimedia content in the following options:
 
 ## How?
 
-To attach/embed multimedia content you can click on one of the three icons shown, depending on the type of content:
+To include multimedia content you can click on one of the three icons shown, depending on the type of content:
 
 * **Upload an image or video file** (click the _multimedia file_ icon, on the left) that you have previously stored in your computer or device. When you click on the icon, a form with three fields appears:
     * File selector. By clicking on it you can select a file from your computer or device. The file can be:
