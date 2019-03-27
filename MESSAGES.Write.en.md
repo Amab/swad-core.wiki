@@ -10,7 +10,7 @@ To write a **new message**, the first thing you need to do is select the **recip
 
 Then write the **subject** and the **content** of the message. The message content must be plain text, but you can include equations or formulas in LaTeX. To write a mathematical formula in line with the text you must use `\(LaTeX\)`, and to write a centred equation use `$$LaTeX$$` or `\[LaTeX\]`.
 
-By clicking on the **Image** icon (a camera), you can attach an image. The image can be optionally accompanied by a title or attribution, and by a link.
+As in other options, it is also possible to incorporate [multimedia content](Multimedia.en).
 
 ## Reply
 
