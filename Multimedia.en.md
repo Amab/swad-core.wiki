@@ -5,7 +5,7 @@
 ## Where?
 
 It is possible to attach/embed multimedia content in the following options:
-* [HOME > Timeline](START.Timeline.en), both in the posts and in the comments.
+* [START > Timeline](START.Timeline.en), both in the posts and in the comments.
 * [EVALUATION > Test > Write question](ASSESSMENT.Tests.en#writing-a-question), both in the stem and in each of the single or multiple choice answers.
 * [MESSAGES > Forums > New discussion](MESSAGES.Forums.en#new-thread) and [MESSAGES > Forums > New comment](MESSAGES.Forums.en#new-post)
 * [MESSAGES > Write new message](MESSAGES.Write.en)
