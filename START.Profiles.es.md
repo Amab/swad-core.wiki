@@ -27,18 +27,10 @@ Si un usuario quiere que cualquier otro usuario de la plataforma pueda seguirle,
 
 En **START > Perfiles > A quién seguir** la plataforma le sugerirá 9 usuarios aleatorios a los que seguir, escogidos entre:
 * **Usuarios probablemente conocidos** (9*2/3 = 6 usuarios):
-    * Usuarios seguidos por los usuarios a los que usted sigue, que aún no sean seguidos por usted, y cuyo nivel de privacidad sea uno de los siguientes:
-        * Plataforma (cualquier usuario identificado)
-        * Mundo (todo el mundo)
-    * Usuarios que compartan alguna asignatura con usted, que aún no sean seguidos por usted, y cuyo nivel de privacidad sea uno de los siguientes:
-        * Asignatura (usuarios con los que comparte asignaturas)
-        * Plataforma (cualquier usuario identificado)
-        * Mundo (todo el mundo)
-    * Usuarios que comparten alguna asignatura con usted con otro rol, que aún no sean seguidos por usted, y cuyo nivel de privacidad sea:
-        * Usuario (él/ella y sus profesores / sus estudiantes)
+    * Usuarios seguidos por los usuarios a los que usted sigue, que aún no sean seguidos por usted.
+    * Usuarios que compartan alguna asignatura con usted, que aún no sean seguidos por usted.
+    * Usuarios que comparten alguna asignatura con usted con otro rol, que aún no sean seguidos por usted.
 * **Usuarios probablemente desconocidos** (9*1/3 = 3 usuarios):
-    * Usuarios aleatorios cuyo nivel de privacidad sea uno de los siguientes:
-        * Plataforma (cualquier usuario identificado)
-        * Mundo (todo el mundo)
+    * Usuarios aleatorios que aún no sean seguidos por usted.
 
 Puede actualizar la lista de usuarios a los que seguir pulsando en el icono _Actualizar_ de la esquina superior izquierda del recuadro. Para seguir a un usuario puede pulsar en el icono _Seguir_ (un usuario con un símbolo más) situado junto al usuario o en la esquina superior izquierda de la ficha de su perfil público.
