@@ -20,7 +20,7 @@ and also links to:
 
 from the users you follow or from all the users.
 
-It is possible to mention users in social posts and comments by writing their nicknames preceded by the @ symbol.
+It is possible to mention users in social posts and comments by writing their nicknames preceded by the @ symbol. As in other options, it is also possible to incorporate [multimedia content](Multimedia.en).
 
 ## Notifications
 
