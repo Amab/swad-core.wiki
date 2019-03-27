@@ -48,11 +48,19 @@ If you are a teacher, click on **Test results** link, then select the students w
 
 # Editing test questions
 
-## Writing a new question
+## Editing questions previously written
 
-By clicking on _New question_ icon (plus sign) on the top left corner of the box, a form appears in which teachers can select existing self-assessment test questions.
+By clicking on _Edit_ icon (pencil) on the top left corner of the box, a form appears in which the teacher chooses what questions he/she wants to edit. The form allows you to choose the tags included in the questions, the types of answers and a range of dates in which they were published.
 
-When you select a question, a new form appears. At the top left you can be select up to five **tags** or descriptors for the question from all the tags that have been written previously on other questions. At the top right new tags may be introduced if not written yet.
+By clicking on "Show questions" button, a list of questions to be edited appears. The teacher can **remove** or **re-edit** (change) any of the questions from the list by clicking on the corresponding icons. In the case of unique or multiple choice answer, you are also allowed to choose whether to **shuffle** the order of the answers.
+
+By default, the questions are listed in alphabetical order by the stem. They can also be sorted by the number of times they have been answered, and by the mean score. The latter criterion allows the teacher to identify the difficulty of the questions or possible errors in the stem or the answers. For the average score, SWAD stored for each question the total score and the number of times it has been answered.
+
+## Writing a question
+
+By clicking on _New question_ icon (plus sign) on the top left corner of the box or _Edit_ icon (pencil) on an existing question, a new form appears to edit the question.
+
+At the top left of the form you can be select up to five **tags** or descriptors for the question from all the tags that have been written previously on other questions. At the top right new tags may be introduced if not written yet.
 
 Underneath these tags, the **stem** or wording of the question is written.
 
@@ -74,14 +82,6 @@ Finally the **answers** must be written.
 For the stem and any of the unique choice, multiple choice or text answers, you can add a **feedback text**. For the stem and any of the unique choice or multiple choice answers, you can add an optional **image**. Each image can have an optional title/attribution and an optional link to the source of the image.
 
 When the form is submitted by clicking on the **Create question** button, a confirmation is obtained. In the confirmation screen you can remove or re-edit the newly written question. In the case of unique or multiple choice answer you are also allowed to choose whether you want SWAD shuffle the order of random answers.
-
-## Editing questions previously written
-
-By clicking on _Edit_ icon (pencil) on the top left corner of the box, a form appears in which the teacher chooses what questions he/she wants to edit. The form allows you to choose the tags included in the questions, the types of answers and a range of dates in which they were published.
-
-By clicking on "Show questions" button, a list of questions to be edited appears. The teacher can **remove** or **re-edit** (change) any of the questions from the list by clicking on the corresponding icons. In the case of unique or multiple choice answer, you are also allowed to choose whether to **shuffle** the order of the answers.
-
-By default, the questions are listed in alphabetical order by the stem. They can also be sorted by the number of times they have been answered, and by the mean score. The latter criterion allows the teacher to identify the difficulty of the questions or possible errors in the stem or the answers. For the average score, SWAD stored for each question the total score and the number of times it has been answered.
 
 ## Exporting / importing test questions
 
