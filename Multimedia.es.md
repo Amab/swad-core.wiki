@@ -1,10 +1,10 @@
 [English](Multimedia.en) | [**Español**](Multimedia.es)
 
-# Adjuntar/incrustar contenido multimedia
+# Incorporar contenido multimedia
 
 ## ¿Dónde?
 
-Es posible adjuntar/incrustar contenido multimedia en las siguientes opciones:
+Es posible incorporar contenido multimedia en las siguientes opciones:
 * [INICIO > Timeline](START.Timeline.es), tanto en las publicaciones como en los comentarios.
 * [EVALUACIÓN > Test > Escribir pregunta](ASSESSMENT.Tests.es#escribir-una-pregunta), tanto en el enunciado como en cada una de las respuestas de elección única o múltiple.
 * [MENSAJES > Foros > Nueva discusión](MESSAGES.Forums.es#nueva-discusión) y [MENSAJES > Foros > Nuevo comentario](MESSAGES.Forums.es#nuevo-comentario)
@@ -12,7 +12,7 @@ Es posible adjuntar/incrustar contenido multimedia en las siguientes opciones:
 
 ## ¿Cómo?
 
-Para adjuntar/incrustar contenido multimedia podemos pulsar en uno de los tres iconos mostrados, dependiendo del tipo de contenido:
+Para incorporar contenido multimedia podemos pulsar en uno de los tres iconos mostrados, dependiendo del tipo de contenido:
 
 * **Subir un archivo de imagen o vídeo** (pulse el icono _archivo multimedia_, a la izquierda) que usted haya almacenado previamente en su ordenador o dispositivo. Al pulsar en el icono aparece un formulario con tres campos:
     * Selector de archivo. Pulsando en él podrá seleccionar un archivo de su ordenador o dispositivo. El archivo puede ser:
