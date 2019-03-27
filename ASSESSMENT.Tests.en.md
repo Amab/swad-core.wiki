@@ -79,7 +79,7 @@ Finally the **answers** must be written.
 * In the case of unique or multiple choice answer, you can write from 2 to 10 possible answers and indicate which one or ones are right by the markings on the left of the answers, and you can indicate whether the order of the answers will be shuffled.
 * If the answer is text, you should write one or more possible correct answers considering that SWAD is not sensitive to the use of upper / lower case. For example, if the question requests the author of the Theory of General Relativity you can provide the answers "Albert Einstein" or "Einstein" as valid.
 
-For the stem and any of the unique choice, multiple choice or text answers, you can add a **feedback text**. For the stem and any of the unique choice or multiple choice answers, you can add an optional **image**. Each image can have an optional title/attribution and an optional link to the source of the image.
+For the stem and any of the unique choice, multiple choice or text answers, you can add a **feedback text**.  As in other options, it is also possible to incorporate [**multimedia content**](Multimedia.en).
 
 When the form is submitted by clicking on the **Create question** button, a confirmation is obtained. In the confirmation screen you can remove or re-edit the newly written question. In the case of unique or multiple choice answer you are also allowed to choose whether you want SWAD shuffle the order of random answers.
 
