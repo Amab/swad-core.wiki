@@ -79,7 +79,7 @@ Finalmente debe escribir las **respuestas**.
 * En el caso de respuesta de elección única o múltiple, puede escribir de 2 a 10 posibles respuestas e indicar cuál o cuáles son correctas por los selectores de la izquierda de las respuestas, y puede indicar si el orden de las respuestas puede barajarse.
 * Si la respuesta es de texto, debería escribir uno o más textos correctos teniendo en cuenta que SWAD no será sensible al uso de mayúsculas. Por ejemplo, si la pregunta pide el autor de la Teoría General de la Relatividad puede introducir las respuestas "Albert Einstein" o "Einstein" como válidas.
 
-Tanto para el enunciado como para cualquiera de las respuestas de elección única, elección múltiple o texto, puede añadir un **texto de realimentación**. Para el enunciado y para las respuestas de elección única o múltiple, puede añadir una **imagen** opcional. Cada imagen puede tener un título/atribución y un enlace opcional a la fuente de la imagen.
+Tanto para el enunciado como para cualquiera de las respuestas de elección única, elección múltiple o texto, puede añadir un **texto de realimentación**. Como en otras opciones, también es posible incorporar [**contenido multimedia**](Multimedia.es).
 
 Cuando envíe el formulario pulsando en el botón **Crear pregunta**, obtendrá una confirmación. En la pantalla de confirmación puede eliminar o volver a editar la pregunta recién escrita. En el caso de respuesta única o múltiple también puede elegir si quiere que SWAD baraje aleatoriamente el orden de las respuestas.
 
