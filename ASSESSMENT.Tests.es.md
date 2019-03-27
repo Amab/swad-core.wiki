@@ -2,7 +2,7 @@
 
 # Hacer un test
 
-La opción **EVALUACIÓN > Tests** genera y evalúa un examen de test con preguntas aleatorias tomadas de un banco de preguntas creado por los profesores de la asignatura. Este es uno de los servicios más valorado por los estudiantes, ya que les permite autoevaluarse y afrontar los exámenes con mayor confianza.
+La opción **EVALUACIÓN > Test** genera y evalúa un examen de test con preguntas aleatorias tomadas de un banco de preguntas creado por los profesores de la asignatura. Este es uno de los servicios más valorado por los estudiantes, ya que les permite autoevaluarse y afrontar los exámenes con mayor confianza.
 
 Actualmente hay **seis tipos de respuestas**:
 * Número entero
@@ -40,19 +40,27 @@ Para los tipos de respuestas V / F, elección única y elección múltiple, el c
 * Si T = N (todas las respuestas fueron declaradas como verdaderas, lo que sólo es posible en respuestas de elección múltiple)
     * _R_ = _H_/_N_ = _H_/_T_
 
-## Resultados de tests
+## Resultados de test
 
-Si usted es un estudiante, pulse en el enlace **Resultados de tests**, después escoja el rango de fechas y pulse en el botón **Ver resultados de tests**. Aparecerá un lista con los exámenes que usted hizo en el rango de fechas seleccionado. Puede ver los resultados y los detalles de los exámenes pulsando en el icono **Ver test** (en la parte derecha de la fila).
+Si usted es un estudiante, pulse en el enlace **Resultados de test**, después escoja el rango de fechas y pulse en el botón **Ver resultados de test**. Aparecerá un lista con los exámenes que usted hizo en el rango de fechas seleccionado. Puede ver los resultados y los detalles de los exámenes pulsando en el icono **Ver test** (en la parte derecha de la fila).
 
-Si usted es un profesor, pulse en el enlace **Resultados de tests**, después seleccione los estudiantes cuyos tests quiere ver, escoja el rango de fechas, y pulse en el botón **Ver resultados de tests**. Aparecerá una lista con todos los exámenes realizados en el rango de fechas seleccionado. Puede examinar los resultados y los detalles de todos aquellos exámenes en los que los estudiantes activaron _Permitir a los profesores consultar este examen_ pulsando en el icono **Ver test** (en la parte derecha de la fila).
+Si usted es un profesor, pulse en el enlace **Resultados de test**, después seleccione los estudiantes cuyos test quiere ver, escoja el rango de fechas, y pulse en el botón **Ver resultados de test**. Aparecerá una lista con todos los exámenes realizados en el rango de fechas seleccionado. Puede examinar los resultados y los detalles de todos aquellos exámenes en los que los estudiantes activaron _Permitir a los profesores consultar este examen_ pulsando en el icono **Ver test** (en la parte derecha de la fila).
 
 # Editar preguntas de test
 
-## Escribir una nueva pregunta
+## Editar preguntas escritas anteriormente
 
-Si pulsa en el icono _Nueva pregunta_ (signo más) de la esquina superior izquierda del recuadro, aparece un formulario en el que los profesores pueden seleccionar las preguntas de tests de autoevaluación existentes.
+Al pulsar en el icono _Editar_ (lápiz) de la esquina superior izquierda del recuadro, aparece un formulario en el que el profesor elije qué preguntas quiere editar. El formulario permite escoger los descriptores incluidos en las preguntas, los tipos de respuestas y el rango de fechas en el que fueron publicadas.
 
-Cuando selecciona una pregunta, aparece un nuevo formulario. En la parte superior izquierda puede seleccionar hasta cinco **descriptores** o etiquetas para la pregunta de entre todos los descriptores que fueron escritos previamente en otras preguntas. En la parte superior derecha pueden introducirse nuevos descriptores si no existían ya.
+Cuando pulse en el botón "Mostrar preguntas", aparece un listado de preguntas a editar. Como profesor puede **eliminar** o **reeditar** (cambiar) cualquier de las preguntas del listado pulsando en los iconos correspondientes. En el caso de respuestas de elección única o múltiple, también puede elegir si puede **barajarse** el orden de las respuestas.
+
+Por omisión, las preguntas se listan en ordenadas alfabéticamente por el enunciado. También pueden ordenarse por el número de veces que han sido respondidas, y por la puntuación media. El último criterio permite al profesor identificar la dificultad de las preguntas o posibles errores en el enunciado o las respuestas. Para calcular la puntuación media, SWAD almacena para cada pregunta la puntuación total y el número de veces que ha sido respondida.
+
+## Escribir una pregunta
+
+Si pulsa en el icono _Nueva pregunta_ (signo más) de la esquina superior izquierda del recuadro o en el icono _Editar_ (lápiz) en una pregunta, aparece un nuevo formulario para editar la pregunta.
+
+En la parte superior izquierda del formulario puede seleccionar hasta cinco **descriptores** o etiquetas para la pregunta de entre todos los descriptores que fueron escritos previamente en otras preguntas. En la parte superior derecha pueden introducirse nuevos descriptores si no existían ya.
 
 Bajo estos descriptores, se escribe el **enunciado** de la pregunta.
 
@@ -74,14 +82,6 @@ Finalmente debe escribir las **respuestas**.
 Tanto para el enunciado como para cualquiera de las respuestas de elección única, elección múltiple o texto, puede añadir un **texto de realimentación**. Para el enunciado y para las respuestas de elección única o múltiple, puede añadir una **imagen** opcional. Cada imagen puede tener un título/atribución y un enlace opcional a la fuente de la imagen.
 
 Cuando envíe el formulario pulsando en el botón **Crear pregunta**, obtendrá una confirmación. En la pantalla de confirmación puede eliminar o volver a editar la pregunta recién escrita. En el caso de respuesta única o múltiple también puede elegir si quiere que SWAD baraje aleatoriamente el orden de las respuestas.
-
-## Editar preguntas escritas anteriormente
-
-Al pulsar en el icono _Editar_ (lápiz) de la esquina superior izquierda del recuadro, aparece un formulario en el que el profesor elije qué preguntas quiere editar. El formulario permite escoger los descriptores incluidos en las preguntas, los tipos de respuestas y el rango de fechas en el que fueron publicadas.
-
-Cuando pulse en el botón "Mostrar preguntas", aparece un listado de preguntas a editar. Como profesor puede **eliminar** o **reeditar** (cambiar) cualquier de las preguntas del listado pulsando en los iconos correspondientes. En el caso de respuestas de elección única o múltiple, también puede elegir si puede **barajarse** el orden de las respuestas.
-
-Por omisión, las preguntas se listan en ordenadas alfabéticamente por el enunciado. También pueden ordenarse por el número de veces que han sido respondidas, y por la puntuación media. El último criterio permite al profesor identificar la dificultad de las preguntas o posibles errores en el enunciado o las respuestas. Para calcular la puntuación media, SWAD almacena para cada pregunta la puntuación total y el número de veces que ha sido respondida.
 
 ## Exportar / importar preguntas de test
 
@@ -228,7 +228,7 @@ Apolo 17: Eugene Cernan &#40;11&#186;&#41; y Harrison Schmitt &#40;12&#186;&#41;
 </test>
 ```
 
-# Configurar tests
+# Configurar test
 
 Si pulsa en el icono _Configurar_ (un engranaje) de la esquina superior izquierda del recuadro, aparece un formulario en el que el profesor puede:
 
