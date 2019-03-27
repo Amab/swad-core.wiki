@@ -1,8 +1,8 @@
-[English](START.Forums.en) | [**Español**](START.Forums.es)
+[English](MESSAGES.Forums.en) | [**Español**](MESSAGES.Forums.es)
 
 # Foros
 
-Los foros de discusión de **START > Foros** están pensados para discutir asíncronamente asuntos que puedan resultar de interés para varios usuarios.
+Los foros de discusión de **MESSAGES > Foros** están pensados para discutir asíncronamente asuntos que puedan resultar de interés para varios usuarios.
 
 En el recuadro **Foros** puede seleccionar una de las dos siguientes opciones:
 
