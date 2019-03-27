@@ -20,7 +20,7 @@ y también enlaces a:
 
 de los usuarios a los que sigue o de todos los usuarios.
 
-Es posible mencionar a usuarios en los mensajes y comentarios sociales escribiendo sus apodos precedidos por el símbolo @.
+Es posible mencionar a usuarios en los mensajes y comentarios sociales escribiendo sus apodos precedidos por el símbolo @. Como en otras opciones, también es posible incorporar [contenido multimedia](Multimedia.es).
 
 ## Notificaciones
 
