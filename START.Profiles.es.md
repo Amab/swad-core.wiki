@@ -4,13 +4,15 @@
 
 En **START > Perfiles > Perfil de otro usuario** puede introducir el @apodo del usuario cuyo perfil público desea ver. También puede llegar a esta opción pulsando en la fotografía de cualquier usuario.
 
-El perfil público de un usuario consiste en:
-* Un resumen de su **ficha de usuario**, incluyendo si fotografía
-* Algunas **cifras** sobre el uso de la plataforma por parte del usuario
-* El número de usuarios seguidos por ese usuario (**Seguidos**) y el número de usuario que le siguen (**Seguidores**). Pulsando en _Seguidos_ o _Seguidores_ puede ver los usuarios respectivos
+El perfil público de un usuario consta de tres partes:
+* Perfil público básico 
+    * Un resumen de su **ficha de usuario**, incluyendo si fotografía
+* Perfil público extendido
+    * Algunas **cifras** sobre el uso de la plataforma por parte del usuario
+    * El número de usuarios seguidos por ese usuario (**Seguidos**) y el número de usuario que le siguen (**Seguidores**). Pulsando en _Seguidos_ o _Seguidores_ puede ver los usuarios respectivos
 * **Timeline** del usuario
 
-El perfil de un usuario se mostrará o no dependiendo del nivel de privacidad elegido por ese usuario en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences.es#privacidad). Hay cuatro opciones de privacidad:
+Cada una de estas tres partes se mostrará o no dependiendo del nivel de privacidad elegido por ese usuario en [PERFIL > Ajustes > Privacidad](PROFILE.Settings.es#privacidad). Hay cuatro opciones de privacidad, aunque no todas están disponibles para cada una de las tres partes del perfil público:
 
 * **Usuario**: visible por el usuario y sus profesores / sus estudiantes
 * **Asignatura**: visible por todos los usuarios con los que comparte asignaturas
@@ -19,9 +21,7 @@ El perfil de un usuario se mostrará o no dependiendo del nivel de privacidad el
 
 # Seguir usuarios
 
-Para **seguir** a un usuario particular tiene que acceder a su perfil público pulsando en la foto del usuario o escribiendo su @apodo en **START > Perfiles > Perfil de otro usuario**, siempre que el usuario haya dado permiso para ver su perfil, de acuerdo con su nivel de privacidad elegido en [PERFIL > Preferencias > Privacidad > Perfil público](PROFILE.Preferences.es#privacidad).
-
-Si un usuario quiere que cualquier otro usuario de la plataforma pueda seguirle, debería establecer como nivel de privacidad unas de las dos últimas opciones: _plataforma_ o _mundo_.
+Para **seguir** a un usuario particular tiene que acceder a su perfil público pulsando en la foto del usuario o escribiendo su @apodo en **START > Perfiles > Perfil de otro usuario**. Una vez mostrado el perfil público del usuario, solo tiene que pulsar en el icono _Seguir_ (usuario con un signo +).
 
 # A quién seguir
 
