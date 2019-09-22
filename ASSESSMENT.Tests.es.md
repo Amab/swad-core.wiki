@@ -40,11 +40,11 @@ Para los tipos de respuestas V / F, elección única y elección múltiple, el c
 * Si T = N (todas las respuestas fueron declaradas como verdaderas, lo que sólo es posible en respuestas de elección múltiple)
     * _R_ = _H_/_N_ = _H_/_T_
 
-## Resultados de test
+## Resultados
 
-Si usted es un estudiante, pulse en el enlace **Resultados de test**, después escoja el rango de fechas y pulse en el botón **Ver resultados de test**. Aparecerá un lista con los exámenes que usted hizo en el rango de fechas seleccionado. Puede ver los resultados y los detalles de los exámenes pulsando en el icono **Ver test** (en la parte derecha de la fila).
+Si usted es un estudiante, pulse en el enlace **Resultados**, después escoja el rango de fechas y pulse en el botón **Ver resultados de test**. Aparecerá un lista con los exámenes que usted hizo en el rango de fechas seleccionado. Puede ver los resultados y los detalles de los exámenes pulsando en el icono **Ver test** (en la parte derecha de la fila).
 
-Si usted es un profesor, pulse en el enlace **Resultados de test**, después seleccione los estudiantes cuyos test quiere ver, escoja el rango de fechas, y pulse en el botón **Ver resultados de test**. Aparecerá una lista con todos los exámenes realizados en el rango de fechas seleccionado. Puede examinar los resultados y los detalles de todos aquellos exámenes en los que los estudiantes activaron _Permitir a los profesores consultar este examen_ pulsando en el icono **Ver test** (en la parte derecha de la fila).
+Si usted es un profesor, pulse en el enlace **Resultados**, después seleccione los estudiantes cuyos test quiere ver, escoja el rango de fechas, y pulse en el botón **Ver resultados de test**. Aparecerá una lista con todos los exámenes realizados en el rango de fechas seleccionado. Puede examinar los resultados y los detalles de todos aquellos exámenes en los que los estudiantes activaron _Permitir a los profesores consultar este examen_ pulsando en el icono **Ver test** (en la parte derecha de la fila).
 
 # Editar preguntas de test
 
