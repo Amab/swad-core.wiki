@@ -32,13 +32,13 @@ Cuando rellene los campos, pulse el botón _Crear encuesta_. La nueva encuesta s
 
 ## Editar encuesta
 
-Para **eliminar** una encuesta existente, pulse en el icono _Eliminar_ (aspa roja). Para eliminar efectivamente la encuesta tendrá que confirmar la eliminación pulsando en el botón _Eliminar encuesta_.
+Para **eliminar** una encuesta existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente la encuesta tendrá que confirmar la eliminación pulsando en el botón _Eliminar encuesta_.
 
 Para **reiniciar** la votación de una encuesta existente, pulse en el icono _Poner a cero_ (símbolo de reciclaje). Para reiniciar efectivamente la encuesta tendrá que confirmar la puesta a cero pulsando en el botón _Poner encuesta a cero_.
 
 Para **ocultar** una encuesta existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** una encuesta oculta, pulse en el icono _Mostrar_ (ojo tachado).
 
-Para **editar** una encuesta existente, pulse en el icono _Editar_. Aparecerá un formulario idéntico al mostrado para [crear una nueva encuesta](#nueva-encuesta). Cuando finalice la edición, pulse en el botón _Guardar_.
+Para **editar** una encuesta existente, pulse en el icono _Editar_. Aparecerá un formulario idéntico al mostrado para [crear una nueva encuesta](#nueva-encuesta). Cuando finalice la edición, pulse en el botón _Guardar cambios_.
 
 ## Preguntas
 
