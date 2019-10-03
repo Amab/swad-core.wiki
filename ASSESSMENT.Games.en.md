@@ -4,7 +4,7 @@
 
 The **ASSESSMENT > Games** option allows face-to-face tests in the classroom. In one course we can create several games (ordered sets of test questions) and play several matches of each game.
 
-## Edit
+## New game
 
 To **create** a new game and add it to the list of existing games, click on the _New game_ icon (plus sign) in the upper left corner of the box where the games are listed, or on the _New game_ button at the bottom of that box. A form will appear with the following fields:
 * **Title**. A title for the game (for example _Exam Theme 1_).
