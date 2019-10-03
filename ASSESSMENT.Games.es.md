@@ -40,13 +40,15 @@ Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparece
 
 Una vez creado un juego, pueden jugarse varias partidas del mismo, por ejemplo una en cada [grupo](USERS.Groups.es) de la asignatura.
 
-Para jugar, el **profesor** tiene que pulsar en el icono _Jugar_/_Reanudar_ (símbolo _play_ / bandera). Se abrirá una nueva ventana en el navegador con el contenido de las preguntas y las posibles respuestas. En ese momento la salida de vídeo debería proyectarse en el cañón del aula para que sea visible por los estudiantes presentes. El profesor puede pulsar en los iconos _Retroceder_, _Pausa_/_Reanudar_ y _Avanzar_ cuando lo estime oportuno para ir pasando por los siguientes estados de cada pregunta:
-* **Enunciado** de la pregunta.
-* **Enunciado y posibles respuestas** de la pregunta.
-* **Enunciado y resultados** de la pregunta. Este estado es opcional y sólo se mostrará si el profesor activa _Ver resultados_.
+Para crear una nueva partida, hay que ir al juego pulsando sobre su titulo. Aparecerá un recuadro _Partidas_, y habrá que pulsar en el icono _Nueva partida_ (signo más) en la esquina superior izquierda, o en el botón _Nueva partida_. Aparecerá un formulario donde podemos dar un nombre a la partida, que aparecerá posteriormente como título en la pantalla de juego. También podemos seleccionar si en esa partida puede participar cualquier estudiante de la asignatura o sólo los estudiantes que pertenezcan a ciertos grupos. Por último, pulsaremos el icono _Jugar_ (símbolo _play_). También es posible reanudar una partida interrumpida o finalizada. Para ello, el **profesor** tiene que pulsar en el icono _Jugar_/_Reanudar_ (símbolo _play_ / bandera) asociado a la partida.
+
+Cuando el **profesor** crea o reanuda una partida, se abre una nueva ventana en el navegador con el contenido de las preguntas y las posibles respuestas. En ese momento la salida de vídeo debería proyectarse en el aula para que sea visible por los estudiantes presentes. El profesor puede pulsar en los iconos _Retroceder_, _Pausa_/_Reanudar_ y _Avanzar_ cuando lo estime oportuno para ir pasando por los siguientes estados de cada pregunta:
+1. **Enunciado** de la pregunta.
+2. **Enunciado y posibles respuestas** de la pregunta.
+3. **Enunciado y resultados** de la pregunta. Este estado es opcional y sólo se mostrará si el profesor activa el conmutador _Ver resultados_.
 En todo momento se muestran en la pantalla del profesor el tiempo total de juego de la partida y de la pregunta actual.
 
-Los **estudiantes** pueden unirse a la partida seleccionándola en la lista de partidas del juego y pulsando el icono _Jugar_ (símbolo _play_ / bandera). Se abrirá una nueva ventana en el navegador en el que aparecerá el número de pregunta y botones para seleccionar una de las opciones. Estos botones de selección sólo se muestran cuando el profesor esté proyectando las respuestas.
+Los **estudiantes** pueden unirse a una partida seleccionándola en la lista de partidas del juego y pulsando el icono _Jugar_ (símbolo _play_ / bandera). Un estudiante sólo puede unirse a una partida si pertenece a alguno de los grupos asociados a dicha partida. Al unirse a la partida, se abrirá una nueva ventana en el navegador en el que aparecerá el número de pregunta y botones para seleccionar una de las opciones. Estos botones de selección sólo se muestran cuando el profesor esté proyectando las respuestas.
 
 Cada partida puede interrumpirse, pausarse y retomarse en cualquier momento. Esto supone que no hay problema si se pierde la conectividad con la red, si se cierra el navegador o si no da tiempo a terminar la partida en la hora de clase. Lo mismo es aplicable para los estudiantes, que pueden volver a conectarse al juego si cierran el navegador y vuelven a entrar.
 
