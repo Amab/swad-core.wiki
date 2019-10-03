@@ -136,7 +136,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
     * [**Country**](#country): Management of institutions of the selected country
     * [**Institution**](#institution): Management of centres of the selected institution
     * [**Centre**](#centre): Management of degrees of the selected centre
-    * [**Ddegree**](#degree): Management of courses of the selected degree
+    * [**Degree**](#degree): Management of courses of the selected degree
     * [**Course**](#course): Information and documentation of the selected course
 * Third tab:
     * [**Assessment**](#assessment): Evaluation of students in the selected course
@@ -229,6 +229,7 @@ Evaluation of students in the selected course:
 * [assignments](ASSESSMENT.Assignments.en)
 * [projects](ASSESSMENT.Projects.en)
 * [self-assessment tests](ASSESSMENT.Tests.en)
+* [games](ASSESSMENT.Games.en)
 * [surveys](ASSESSMENT.Surveys.en)
 * [exam announcements](ASSESSMENT.Announcements.en)
 * [student record card in the course](USERS.Students.en#course-record-card)
