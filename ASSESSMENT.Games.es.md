@@ -50,14 +50,12 @@ Los **estudiantes** pueden unirse a la partida seleccionándola en la lista de p
 
 Cada partida puede interrumpirse, pausarse y retomarse en cualquier momento. Esto supone que no hay problema si se pierde la conectividad con la red, si se cierra el navegador o si no da tiempo a terminar la partida en la hora de clase. Lo mismo es aplicable para los estudiantes, que pueden volver a conectarse al juego si cierran el navegador y vuelven a entrar.
 
-Los [resultados](#resultados) de cada estudiante en cada partida quedan almacenados en la base de datos para su uso posterior como parte de la evaluación. Cada estudiante podrá ver sus resultados tras finalizar la partida cuando el profesor lo decida.
-
-El profesor puede activar o desactivar la visibilidad de los resultados de cada partida en el listado de partidas de un juego, pulsando el icono _Resultado oculto_ (ojo tachado) o _Resultado visible_ (ojo) situado al final de cada partida. Por omisión los resultados están ocultos hasta que el profesor los hace visibles.
-
 ## Resultados
 
-Si usted es un estudiante, pulse en el enlace **Resultados**, después escoja el rango de fechas y pulse en el botón **Ver resultados de partidas**. Aparecerá un lista con las partidas que usted hizo en el rango de fechas seleccionado.
+Los [resultados](#resultados) de cada estudiante en cada partida quedan almacenados en la base de datos para su uso posterior como parte de la evaluación. Cada estudiante podrá ver sus resultados tras finalizar la partida cuando el profesor lo decida.
 
-Si usted es un profesor, pulse en el enlace **Resultados**, después seleccione los estudiantes cuyas partidas quiere ver, escoja el rango de fechas, y pulse en el botón **Ver resultados de partidas**. Aparecerá una lista con todas las partidas realizadas en el rango de fechas seleccionado.
+El profesor puede activar o desactivar la visibilidad de los resultados en el listado de partidas de un juego, pulsando el icono _Resultado oculto_ (ojo tachado) o _Resultado visible_ (ojo) situado a la derecha de cada partida. Por omisión los resultados están ocultos hasta que el profesor los hace visibles.
 
-Puede ver los resultados y los detalles de las partidas pulsando en el icono **Ver partida** (en la parte derecha de cada fila). Un estudiante sólo podrá ver el detalle de cada partida si el profesor lo ha permitido.
+Si usted es un profesor, puede ver los resultados de cada estudiante pulsando en el enlace **Resultados**. Después seleccione los estudiantes cuyas partidas quiere ver, escoja el rango de fechas, y pulse en el botón **Ver resultados de partidas**. Aparecerá una lista con todas las partidas realizadas en el rango de fechas seleccionado. Puede ver los detalles de cada partida pulsando en el icono **Ver partida** (en la parte derecha de cada fila).
+
+Si usted es un estudiante, puede ver sus resultados pulsando en el enlace **Resultados**. Después escoja el rango de fechas y pulse en el botón **Ver resultados de partidas**. Aparecerá un lista con las partidas que usted hizo en el rango de fechas seleccionado. Puede ver los detalles de cada partida pulsando en el icono **Ver partida** (en la parte derecha de cada fila) si el profesor lo ha permitido.
