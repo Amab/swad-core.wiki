@@ -46,7 +46,7 @@ If you are a student, click on **Results** link, then choose a range of dates, a
 
 If you are a teacher, click on **Results** link, then select the students whose tests you want to see, choose a range of dates, and click on **View test results** button. A list will appear with all exams made in that range of dates. You can examine the results and details of those exams that the students have marked with _Allow teachers to consult this exam_ by clicking on **View test** icon (at the right of the row).
 
-# Editing test questions
+# Editing questions
 
 ## Editing questions previously written
 
