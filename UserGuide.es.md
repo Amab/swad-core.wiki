@@ -130,26 +130,26 @@ Cada una de las pestañas contiene varias funcionalidades u **opciones**, descri
 Para llegar a una opción, debe pulsar en la pestaña correspondiente y después en la opción.
 
 * Primera pestaña:
-    * [**INICIO**](#inicio): Búsqueda, timeline de la red social, perfiles públicos, calendario, notificationes
+    * [**Inicio**](#inicio): Búsqueda, timeline de la red social, perfiles públicos, calendario, notificationes
 * Segunda pestaña, una de las 6 siguientes:
-    * [**PLATAFORMA**](#plataforma): Configuración global y administración de países
-    * [**PAÍS**](#país): Gestión de instituciones del país seleccionado
-    * [**INSTITUCIÓN**](#instituci%C3%B3n): Gestión de centros de la institución seleccionada
-    * [**CENTRO**](#centro): Gestión de titulaciones del centro seleccionado
-    * [**TITULACIÓN**](#titulaci%C3%B3n): Gestión de asignaturas de la titulación seleccionada
-    * [**ASIGNATURA**](#asignatura): Información y documentación de la asignatura seleccionada
+    * [**Plataforma**](#plataforma): Configuración global y administración de países
+    * [**País**](#pa%C3%ADs): Gestión de instituciones del país seleccionado
+    * [**Institución**](#instituci%C3%B3n): Gestión de centros de la institución seleccionada
+    * [**Centro**](#centro): Gestión de titulaciones del centro seleccionado
+    * [**Titulación**](#titulaci%C3%B3n): Gestión de asignaturas de la titulación seleccionada
+    * [**Asignatura**](#asignatura): Información y documentación de la asignatura seleccionada
 * Tercera pestaña:
-    * [**EVALUACIÓN**](#evaluaci%C3%B3n): Evaluación de estudiantes de la asignatura seleccionada
+    * [**Evaluación**](#evaluaci%C3%B3n): Evaluación de estudiantes de la asignatura seleccionada
 * Cuarta pestaña:
-    * [**ARCHIVOS**](#archivos): Subida/descarga y gestión de archivos
+    * [**Archivos**](#archivos): Subida/descarga y gestión de archivos
 * Quinta pestaña:
-    * [**USUARIOS**](#usuarios): Información y gestión de grupos y usuarios
+    * [**Usuarios**](#usuarios): Información y gestión de grupos y usuarios
 * Sexta pestaña:
-    * [**MENSAJES**](#mensajes): Comunicación entre usuarios
+    * [**Mensajes**](#mensajes): Comunicación entre usuarios
 * Séptima pestaña:
-    * [**ANÁLISIS**](#análisis): Estadísticas y monitorización de accesos
+    * [**Análisis**](#an%C3%A1lisis): Estadísticas y monitorización de accesos
 * Octava pestaña:
-    * [**PERFIL**](#perfil): Información personal del usuario identificado
+    * [**Perfil**](#perfil): Información personal del usuario identificado
 
 Cada una de las opciones en cada pestaña se detalla a continuación.
 
