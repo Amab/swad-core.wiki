@@ -4,7 +4,7 @@
 
 La opción **EVALUACIÓN > Juegos** permite realizar test presenciales en el aula. En una asignatura podemos crear varios **juegos** (conjuntos ordenados de preguntas de tipo test) y jugar varias **[partidas](#partidas)** de cada juego.
 
-## Editar
+## Nuevo juego
 
 Para **crear** un nuevo juego y añadirlo a la lista de juegos existentes pulse en el icono _Nuevo juego_ (signo más) en la esquina superior izquierda del recuadro donde se listan los juegos o en el botón _Nuevo juego_ en la parte inferior de dicho recuadro. Aparecerá un formulario con los siguientes campos:
 * **Título**. Un título para el juego (por ejemplo _Examen Tema 1_).
