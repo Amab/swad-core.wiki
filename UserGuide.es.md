@@ -133,13 +133,13 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
     * [**INICIO**](#inicio): Búsqueda, timeline de la red social, perfiles públicos, calendario, notificationes
 * Segunda pestaña, una de las 6 siguientes:
     * [**PLATAFORMA**](#plataforma): Configuración global y administración de países
-    * [**PAÍS**](#pa%C3%8Ds): Gestión de instituciones del país seleccionado
-    * [**INSTITUCIÓN**](#instituci%C3%93n): Gestión de centros de la institución seleccionada
+    * [**PAÍS**](#paÍs): Gestión de instituciones del país seleccionado
+    * [**INSTITUCIÓN**](#instituciÓn): Gestión de centros de la institución seleccionada
     * [**CENTRO**](#centro): Gestión de titulaciones del centro seleccionado
-    * [**TITULACIÓN**](#titulaci%C3%93n): Gestión de asignaturas de la titulación seleccionada
+    * [**TITULACIÓN**](#titulaciÓn): Gestión de asignaturas de la titulación seleccionada
     * [**ASIGNATURA**](#asignatura): Información y documentación de la asignatura seleccionada
 * Tercera pestaña:
-    * [**EVALUACIÓN**](#evaluaci%C3%93n): Evaluación de estudiantes de la asignatura seleccionada
+    * [**EVALUACIÓN**](#evaluaciÓn): Evaluación de estudiantes de la asignatura seleccionada
 * Cuarta pestaña:
     * [**ARCHIVOS**](#archivos): Subida/descarga y gestión de archivos
 * Quinta pestaña:
@@ -147,7 +147,7 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
 * Sexta pestaña:
     * [**MENSAJES**](#mensajes): Comunicación entre usuarios
 * Séptima pestaña:
-    * [**ANÁLISIS**](#an%C3%81lisis): Estadísticas y monitorización de accesos
+    * [**ANÁLISIS**](#anÁlisis): Estadísticas y monitorización de accesos
 * Octava pestaña:
     * [**PERFIL**](#perfil): Información personal del usuario identificado
 
@@ -155,7 +155,7 @@ Cada una de las opciones en cada pestaña se detalla a continuación.
 
 ## INICIO
 
-Búsqueda, timeline de la red social, perfiles públicos, calendario, notificationes
+Búsqueda, timeline de la red social, perfiles públicos, calendario, notificaciones
 
 * [búsqueda](START.Search.es) de instituciones, centros, titulaciones, asignaturas, usuarios y documentos
 * [timeline](START.Timeline.es) (timeline de la red social)
@@ -226,7 +226,8 @@ Evaluación de estudiantes de la asignatura seleccionada:
 * información del [sistema de evaluación](ASSESSMENT.System.es)
 * [actividades](ASSESSMENT.Assignments.es)
 * [proyectos](ASSESSMENT.Projects.es)
-* [tests de autoevaluación](ASSESSMENT.Tests.es)
+* [test de autoevaluación](ASSESSMENT.Tests.es)
+* [juegos](ASSESSMENT.Games.es)
 * [encuestas](ASSESSMENT.Surveys.es)
 * [convocatorias de examen](ASSESSMENT.Announcements.es)
 * [ficha del estudiante en la asignatura](USERS.Students.es#ficha-de-la-asignatura)
