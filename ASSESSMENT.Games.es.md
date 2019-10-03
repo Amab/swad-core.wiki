@@ -2,7 +2,7 @@
 
 # Juegos
 
-La opción **EVALUACIÓN > Juegos** permite realizar test presenciales en el aula. En una asignatura podemos crear varios **juegos** (conjuntos ordenados de preguntas de tipo test) y jugar varias **partidas** de cada juego.
+La opción **EVALUACIÓN > Juegos** permite realizar test presenciales en el aula. En una asignatura podemos crear varios **juegos** (conjuntos ordenados de preguntas de tipo test) y jugar varias **[partidas](#partidas)** de cada juego.
 
 ## Editar
 
@@ -20,7 +20,7 @@ Para **añadir preguntas**, pulse en el icono _Añadir preguntas_ (signo más) e
 
 Normalmente no querremos que las preguntas que se van a usar estén disponibles en abierto en [Evaluación > Test](ASSESSMENT.Tests.es). Para impedirlo, podemos añadirles un descriptor al [crearlas o editarlas](ASSESSMENT.Tests.es#escribir-una-pregunta), por ejemplo _Examen Tema 1_, y marcar dicho descriptor como prohibido en [Test > Configurar](ASSESSMENT.Tests.es#configurar-test).
 
-Una vez añadidas las preguntas, aparecerán en la lista de preguntas del juego. Si no existe ninguna partida para el juego, en dicha lista podemos eliminar preguntas con el icono _Eliminar_ (papelera roja), editar el orden en que aparecerán en el juego con los iconos _Subir_ (flecha arriba) y _Bajar_ (flecha abajo), y editar su contenido con el icono _Editar_ (lápiz). Si el juego ya tiene partidas, no será posible añadir preguntas, ni eliminarlas, ni modificar su orden.
+Una vez añadidas las preguntas, aparecerán en la lista de preguntas del juego. Si no existe ninguna [partida](#partidas) para el juego, en dicha lista podemos eliminar preguntas con el icono _Eliminar_ (papelera roja), editar el orden en que aparecerán en el juego con los iconos _Subir_ (flecha arriba) y _Bajar_ (flecha abajo), y [editar su contenido](ASSESSMENT.Tests.es#escribir-una-pregunta) con el icono _Editar_ (lápiz). Si el juego ya tiene [partidas](#partidas), no será posible añadir preguntas, ni eliminarlas, ni modificar su orden.
 
 ## Editar juego
 
@@ -28,7 +28,7 @@ Para **eliminar** un juego existente, pulse en el icono _Eliminar_ (papelera roj
 
 Para **ocultar** un juego existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** un juego oculto, pulse en el icono _Mostrar_ (ojo tachado).
 
-Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo juego](#nuevo-juego). Cuando finalice la edición, pulse en el botón _Guardar cambios_.
+Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo juego](#nuevo-juego). Cuando finalice la edición, pulse en el botón _Guardar cambios_. Si el juego no tiene [partidas](#partidas), podrá además editar sus [preguntas](#preguntas); si ya tiene partidas, la edición de preguntas quedará bloqueada hasta que se eliminen todas sus partidas.
 
 ## Partidas
 
