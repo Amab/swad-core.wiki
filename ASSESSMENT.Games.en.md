@@ -1,9 +1,67 @@
 [**English**](ASSESSMENT.Games.en) | [Español](ASSESSMENT.Games.es)
 
-## Results
+# Games
 
-If you are a student, click on **Results** link, then choose a range of dates, and click on **View matches results** button. A list will appear with the matches you did in that range of dates.
+The **ASSESSMENT > Games** option allows face-to-face tests in the classroom. In one course we can create several games (ordered sets of test questions) and play several matches of each game.
 
-If you are a teacher, click on **Results** link, then select the students whose matches you want to see, choose a range of dates, and click on **View matches results** button. A list will appear with all matches made in that range of dates.
+## Edit
 
-You can see the results and details of each of the matches by clicking on **View match** icon (at the right of each row).
+To **create** a new game and add it to the list of existing games, click on the _New game_ icon (plus sign) in the upper left corner of the box where the games are listed, or on the _New game_ button at the bottom of that box. A form will appear with the following fields:
+* **Title**. A title for the game (for example _Exam Theme 1_).
+* **Description**. Brief optional description of the game.
+
+Once filled in the two fields, press the _Create game_ button. A confirmation message, the same title and description edit box, and a second box to [add one or more questions](#questions) to the newly created game will be displayed. The new game will also be displayed in the updated game list.
+
+## Questions
+
+The questions of a game are taken from the [bank of test questions](ASSESSMENT.Tests.en#edit-questions).
+
+To **add questions**, click on the _Add questions_ icon (plus sign) in the upper left corner of the _Questions_ box or on the _New question_ button at the bottom of the box. A box titled _Select questions_ will appear, similar to the [one for editing test questions](ASSESSMENT.Tests.en#edit-questions). Select one or more descriptors and a range of dates, and click the _Show questions_ button. If there are questions that include any of the selected descriptors, and that have been edited in the indicated date range, they will be listed then. In the list of questions, select one or more questions and click on the _Add questions_ button to add them to the game.
+
+Normally we will not want the questions to be used to be available in open in [ASSESSMENT > Tests](ASSESSMENT.Tests.en). To prevent this, we can add a descriptor when creating or editing them, for example _Exam Theme 1_, and mark that descriptor as prohibited in [ASSESSMENT > Tests > Configure](ASSESSMENT.Tests.en#configure-tests).
+
+Once the questions have been added, they will appear at the end of the game's list of questions. The order of the questions is the same for all matches in the game, and it is not random, but it is possible to establish it when editing the game. The answers or options of a question can be shown in a different and random order in each match played if so indicated by activating the _Shuffle_ box when [creating or editing the question](ASSESSMENT.Tests.en#edit-questions).
+
+If there is no [match](#matches) for the game, in the list of questions we can delete a question with the _Remove_ icon (red trash can), edit the order in which the questions will appear in the game with the icons _Up_ (up arrow) and _Down_ (arrow below), and edit the content of a question with the _Edit_ (pencil) icon. If the game already has matches, it will not be possible to add questions, delete them, or modify their order.
+
+The content of a question can be edited at any time in [ASSESSMENT > Test > Edit](ASSESSMENT.Tests.en#write-a-question). However, if the question has already been used in any match it is not advisable to edit it except to correct important errors. The manipulation of questions already answered could cause confusion in the feedback given in the [results of the test exams](ASSESSMENT.Tests.en#results) and in the [results of the matches](#results), because the feedback always shows the latest version of the content of the question and not the one at the time the student answered. Therefore, any question modified at a date after the completion of a test exam or game match will appear in these results with an indication that it has been altered.
+
+## Edit game
+
+It is possible to remove, hide/show or edit each of the games in the course.
+
+To **remove** an existing game, click on the _Delete_ icon (red trash can). To effectively eliminate the game you will have to confirm the deletion by clicking on the _Delete game_ button. The elimination of the game supposes the elimination of all its matches and results.
+
+To **hide** an existing game, click on the _Hide_ icon (eye). To **show** a hidden game, click on the _Show_ icon (strikethrough eye).
+
+To **edit** an existing game, click on the _Edit_ icon (pencil). A form identical to the one shown to [create a new game](#new-game) will appear, allowing you to edit the title and description. When editing is complete, click on the _Save changes_ button. If the game has no matches, you can also edit its [questions](#questions). If it already has matches, the question edition will remain locked until all its matches are deleted.
+
+## Matches
+
+Once a game is created, several games can be played, for example one in each group of the subject.
+
+To create a new game, the teacher (or non-editor teacher) has to go to the game by clicking on its title. A Matches box appears, and you have to click on the New game icon (plus sign) in the upper left corner, or on the New game button. A form appears to give a name to the game, which will be shown later as a title on the game screen. The teacher can also select if that game is open to the participation of any student of the subject or only to students belonging to certain groups. Finally, you will have to click on the Play icon (play symbol). It is also possible to resume an interrupted or finished game. To do this, the teacher has to click on the Play / Resume icon (play / flag symbol) associated with the game.
+
+A non-editor teacher can create games, but not games. And you can only delete or play the games you have created.
+
+When a teacher (or a non-editor teacher) creates or resumes a game, a new window opens in the browser with the content of the questions and possible answers. At that time the video output should be projected in the classroom to be visible by the students present. The teacher can click on the icons Go back, Pause / Resume and Advance when deemed appropriate to go through the following states of each question:
+
+    Question statement.
+    Statement and possible answers to the question. Students can only answer when the question is in this state and is not in pause mode.
+    Statement and results of the question. This status is optional and will only be displayed if the teacher activates the View Results switch.
+
+At all times, the total game time of the game and the current question are shown on the teacher's screen.
+
+Students can join a game by selecting it in the game's game list and clicking on the Play icon (play symbol / flag). A student can only join a game if he belongs to any of the groups associated with that game. When joining the game, a new window will open in the browser in which the question number and several buttons will appear to select one of the options. These selection buttons are only shown in the second state of the question, when the teacher is projecting the answers.
+
+Each game can be interrupted, paused and resumed at any time. This means that there is no problem if connectivity to the network is lost, if the browser is closed or if there is no time to finish the game at class time. The same applies to students, who can reconnect to the game if they close the browser and re-enter.
+
+Results
+
+The results of each student in each game are stored in the database for later use as part of the evaluation. Each student can see their results after finishing the game when the teacher decides.
+
+The teacher can activate or deactivate the visibility of the results in the list of games in a game by pressing the icon Hidden result (crossed out eye) or Visible result (eye) located to the right of each game. By default the results are hidden until the teacher makes them visible.
+
+If you are a teacher, you can see the results of each student by clicking on the Results link. Then select the students whose games you want to see, choose the date range, and click on the View match results button. A list will appear with all the items made in the selected date range. You can see the details of each game by clicking on the View game icon (on the right side of each row).
+
+If you are a student, you can see your results by clicking on the Results link. Then choose the date range and click on the View game results button. A list will appear with the games you played in the selected date range. You can see the details of each game by clicking on the View game icon (on the right side of each row) if the teacher has allowed it.
