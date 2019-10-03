@@ -46,7 +46,7 @@ Si usted es un estudiante, pulse en el enlace **Resultados**, después escoja el
 
 Si usted es un profesor, pulse en el enlace **Resultados**, después seleccione los estudiantes cuyos test quiere ver, escoja el rango de fechas, y pulse en el botón **Ver resultados de test**. Aparecerá una lista con todos los exámenes realizados en el rango de fechas seleccionado. Puede examinar los resultados y los detalles de todos aquellos exámenes en los que los estudiantes activaron _Permitir a los profesores consultar este examen_ pulsando en el icono **Ver test** (en la parte derecha de la fila).
 
-# Editar preguntas de test
+# Editar preguntas
 
 ## Editar preguntas escritas anteriormente
 
