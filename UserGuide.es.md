@@ -134,12 +134,12 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
 * Segunda pestaña, una de las 6 siguientes:
     * [**PLATAFORMA**](#plataforma): Configuración global y administración de países
     * [**PAÍS**](#país): Gestión de instituciones del país seleccionado
-    * [**INSTITUCIÓN**](#institución): Gestión de centros de la institución seleccionada
+    * [**INSTITUCIÓN**](#instituci%C3%B3n): Gestión de centros de la institución seleccionada
     * [**CENTRO**](#centro): Gestión de titulaciones del centro seleccionado
-    * [**TITULACIÓN**](#titulación): Gestión de asignaturas de la titulación seleccionada
+    * [**TITULACIÓN**](#titulaci%C3%B3n): Gestión de asignaturas de la titulación seleccionada
     * [**ASIGNATURA**](#asignatura): Información y documentación de la asignatura seleccionada
 * Tercera pestaña:
-    * [**EVALUACIÓN**](#evaluación): Evaluación de estudiantes de la asignatura seleccionada
+    * [**EVALUACIÓN**](#evaluaci%C3%B3n): Evaluación de estudiantes de la asignatura seleccionada
 * Cuarta pestaña:
     * [**ARCHIVOS**](#archivos): Subida/descarga y gestión de archivos
 * Quinta pestaña:
