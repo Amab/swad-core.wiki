@@ -38,30 +38,29 @@ To **edit** an existing game, click on the _Edit_ icon (pencil). A form identica
 
 ## Matches
 
-Once a game is created, several games can be played, for example one in each group of the subject.
+Once a game is created, several matches can be played, for example one in each group of the course.
 
-To create a new game, the teacher (or non-editor teacher) has to go to the game by clicking on its title. A Matches box appears, and you have to click on the New game icon (plus sign) in the upper left corner, or on the New game button. A form appears to give a name to the game, which will be shown later as a title on the game screen. The teacher can also select if that game is open to the participation of any student of the subject or only to students belonging to certain groups. Finally, you will have to click on the Play icon (play symbol). It is also possible to resume an interrupted or finished game. To do this, the teacher has to click on the Play / Resume icon (play / flag symbol) associated with the game.
+To create a new match, the teacher (or non-editing teacher) has to go to the game by clicking on its title. A _Matches_ box appears, and you have to click on the _New match_ icon (plus sign) in the upper left corner, or on the _New match_ button. A form appears to give a name to the match, which will be shown later as a title on the match screen. The teacher can also select if that match is open to the participation of any student of the course or only to students belonging to certain groups. Finally, you will have to click on the _Play_ icon (play symbol). It is also possible to resume an interrupted or finished match. To do this, the teacher has to click on the _Play_/_Resume_ icon (play / flag symbol) associated to the game.
 
-A non-editor teacher can create games, but not games. And you can only delete or play the games you have created.
+A non-editing teacher can create matches, but not games. And he/she can only delete or play the games he/she had created.
 
-When a teacher (or a non-editor teacher) creates or resumes a game, a new window opens in the browser with the content of the questions and possible answers. At that time the video output should be projected in the classroom to be visible by the students present. The teacher can click on the icons Go back, Pause / Resume and Advance when deemed appropriate to go through the following states of each question:
+When a **teacher** (or a **non-editing teacher**) creates or resumes a match, a new window opens in the browser with the content of the questions and possible answers. At that time the video output should be projected in the classroom to be visible by the students present. The teacher can click on the icons _Backward_, _Pause_/_Resume_ and _Forward_ when deemed appropriate to go through the following states of each question:
+1. **Question statement**.
+2. **Statement and possible answers** to the question. Students can only answer when the question is in this state and is not in pause mode.
+3. **Statement and results** of the question. This status is optional and will only be displayed if the teacher activates the _View results_ toggle.
 
-    Question statement.
-    Statement and possible answers to the question. Students can only answer when the question is in this state and is not in pause mode.
-    Statement and results of the question. This status is optional and will only be displayed if the teacher activates the View Results switch.
+At all times, the total match time and the current question time are shown on the teacher's screen.
 
-At all times, the total game time of the game and the current question are shown on the teacher's screen.
+**Students** can join a match by selecting it in the game's match list and clicking on the _Play_ icon (play symbol / flag). A student can only join a match if he/she belongs to any of the groups associated with that match. When joining the match, a new window will open in the browser in which the question number and several buttons will appear to select one of the options. These selection buttons are only shown in the second state of the question, when the teacher is projecting the answers.
 
-Students can join a game by selecting it in the game's game list and clicking on the Play icon (play symbol / flag). A student can only join a game if he belongs to any of the groups associated with that game. When joining the game, a new window will open in the browser in which the question number and several buttons will appear to select one of the options. These selection buttons are only shown in the second state of the question, when the teacher is projecting the answers.
+Each match can be interrupted, paused and resumed at any time. This means that there is no problem if connectivity to the network is lost, if the browser is closed or if there is no time to finish the match at class time. The same applies to students, who can reconnect to the match if they close the browser and re-enter.
 
-Each game can be interrupted, paused and resumed at any time. This means that there is no problem if connectivity to the network is lost, if the browser is closed or if there is no time to finish the game at class time. The same applies to students, who can reconnect to the game if they close the browser and re-enter.
+## Results
 
-Results
+The results of each student in each match are stored in the database for later use as part of the assessment. Each student can see their results after finishing the match when the teacher decides.
 
-The results of each student in each game are stored in the database for later use as part of the evaluation. Each student can see their results after finishing the game when the teacher decides.
+The teacher can activate or deactivate the visibility of the results in the list of matches in a game by pressing the _Hidden result_ icon (strikethrough eye) or _Visible result_ icon (eye) located to the right of each match. By default the results are hidden until the teacher makes them visible.
 
-The teacher can activate or deactivate the visibility of the results in the list of games in a game by pressing the icon Hidden result (crossed out eye) or Visible result (eye) located to the right of each game. By default the results are hidden until the teacher makes them visible.
+If you are a **teacher**, you can see the results of each student by clicking on the _Results_ link. Then select the students whose matches you want to see, choose the date range, and click on the _View match results_ button. A list will appear with all the matches made in the selected date range. You can see the details of each match by clicking on the _View match icon_ (on the right side of each row).
 
-If you are a teacher, you can see the results of each student by clicking on the Results link. Then select the students whose games you want to see, choose the date range, and click on the View match results button. A list will appear with all the items made in the selected date range. You can see the details of each game by clicking on the View game icon (on the right side of each row).
-
-If you are a student, you can see your results by clicking on the Results link. Then choose the date range and click on the View game results button. A list will appear with the games you played in the selected date range. You can see the details of each game by clicking on the View game icon (on the right side of each row) if the teacher has allowed it.
+If you are a **student**, you can see your results by clicking on the _Results_ link. Then choose the date range and click on the _View game results_ button. A list will appear with the matches you played in the selected date range. You can see the details of each match by clicking on the _View match icon_ (on the right side of each row) if the teacher has allowed it.
