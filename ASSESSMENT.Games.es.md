@@ -10,17 +10,7 @@ Para **crear** un nuevo juego pulse en el icono _Nuevo juego_ (signo más) de la
 * **Título**. Un título para el juego (por ejemplo _Examen Tema 1_).
 * **Descripción**. Breve descripción opcional del juego.
 
-Cuando rellene los dos campos, pulse el botón _Crear juego_. El nuevo juego se mostrará en la lista.
-
-Una vez creado el juego será necesario [añadir una o varias preguntas](#preguntas).
-
-## Editar juego
-
-Para **eliminar** un juego existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente el juego tendrá que confirmar la eliminación pulsando en el botón _Eliminar juego_.
-
-Para **ocultar** un juego existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** un juego oculto, pulse en el icono _Mostrar_ (ojo tachado).
-
-Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo juego](#nuevo-juego). Cuando finalice la edición, pulse en el botón _Guardar cambios_.
+Cuando rellene los dos campos, pulse el botón _Crear juego_. Se mostrará de nuevo el recuadro de edición del título y la descripción, y un segundo recuadro para [añadir una o varias preguntas](#preguntas) al juego recién creado. El nuevo juego también se mostrará en la lista de juegos actualizada.
 
 ## Preguntas
 
@@ -31,6 +21,14 @@ Para **añadir preguntas**, pulse en el icono _Añadir preguntas_ (signo más) e
 Normalmente no querremos que las preguntas que se van a usar estén disponibles en abierto en [Evaluación > Test](ASSESSMENT.Tests.es), para ello podemos añadirles un descriptor oculto al crearlas, por ejemplo _Examen Tema 1_.
 
 Una vez añadidas las preguntas, aparecerán en la lista de preguntas del juego. Si no existe ninguna partida para el juego, en dicha lista podemos eliminar preguntas con el icono _Eliminar_ (papelera roja), editar el orden en que aparecerán en el juego con los iconos _Subir_ (flecha arriba) y _Bajar_ (flecha abajo), y editar su contenido con el icono _Editar_ (lápiz). Si el juego ya tiene partidas, no será posible añadir preguntas, ni eliminarlas, ni modificar su orden.
+
+## Editar juego
+
+Para **eliminar** un juego existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente el juego tendrá que confirmar la eliminación pulsando en el botón _Eliminar juego_.
+
+Para **ocultar** un juego existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** un juego oculto, pulse en el icono _Mostrar_ (ojo tachado).
+
+Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo juego](#nuevo-juego). Cuando finalice la edición, pulse en el botón _Guardar cambios_.
 
 ## Partidas
 
