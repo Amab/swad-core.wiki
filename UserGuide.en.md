@@ -130,32 +130,32 @@ Each of the tabs contains several functionalities or **options**, described belo
 To reach an option, you must click on the corresponding tab and then on the option.
 
 * First tab:
-    * [**START**](#start): Search, social network timeline, public profiles, calendar, notifications
+    * [**Start**](#start): Search, social network timeline, public profiles, calendar, notifications
 * Second tab, one of the following 6:
-    * [**SYSTEM**](#system): Global configuration and administration of countries
-    * [**COUNTRY**](#country): Management of institutions of the selected country
-    * [**INSTITUTION**](#institution): Management of centres of the selected institution
-    * [**CENTRE**](#centre): Management of degrees of the selected centre
-    * [**DEGREE**](#degree): Management of courses of the selected degree
-    * [**COURSE**](#course): Information and documentation of the selected course
+    * [**System**](#system): Global configuration and administration of countries
+    * [**Country**](#country): Management of institutions of the selected country
+    * [**Institution**](#institution): Management of centres of the selected institution
+    * [**Centre**](#centre): Management of degrees of the selected centre
+    * [**Ddegree**](#degree): Management of courses of the selected degree
+    * [**Course**](#course): Information and documentation of the selected course
 * Third tab:
-    * [**ASSESSMENT**](#assessment): Evaluation of students in the selected course
+    * [**Assessment**](#assessment): Evaluation of students in the selected course
 * Fourth tab:
-    * [**FILES**](#files): Uploading/downloading and management of files
+    * [**Files**](#files): Uploading/downloading and management of files
 * Fifth tab:
-    * [**USERS**](#users): Information and management of groups and users
+    * [**Users**](#users): Information and management of groups and users
 * Sixth tab:
-    * [**SOCIAL**](#social): Social network, forums, chat
+    * [**Social**](#social): Social network, forums, chat
 * Seventh tab:
-    * [**MESSAGES**](#messages): Communication between users
+    * [**Messages**](#messages): Communication between users
 * Eighth tab:
-    * [**ANALYTICS**](#analytics): Statistics and monitoring of visits
+    * [**Analytics**](#analytics): Statistics and monitoring of visits
 * Ninth tab:
-    * [**PROFILE**](#profile): Personal information of the user identified
+    * [**Profile**](#profile): Personal information of the user identified
 
 Each of the options in each tab is detailed below.
 
-## START
+## Start
 
 Search, social network timeline, public profiles, calendar, notifications:
 
@@ -166,7 +166,7 @@ Search, social network timeline, public profiles, calendar, notifications:
 * [notifications](START.Notifications.en) to users
 * listing and editing [email domains allowed for notifications](START.Domains.en)
 
-## SYSTEM
+## System
 
 Global configuration and administration of countries:
 
@@ -177,14 +177,14 @@ Global configuration and administration of countries:
 * listing and editing [system links](SYSTEM.Links.en)
 * listing and editing [plugins](http://openswad.org/ws/)
 
-## COUNTRY
+## Country
 
 Management of institutions of the selected country:
 
 * [information](COUNTRY.Information.en) about the selected country
 * listing and editing [institutions](COUNTRY.Institutions.en) of the selected country
 
-## INSTITUTION
+## Institution
 
 Management of centres of the selected institution:
 
@@ -194,7 +194,7 @@ Management of centres of the selected institution:
 * listing and editing [places](INSTITUTION.Places.en) (headquarters or campuses) of the selected institution
 * listing and editing [holidays](INSTITUTION.Holidays.en) in the places of the selected institution
 
-## CENTRE
+## Centre
 
 Management of degrees of the selected centre:
 
@@ -202,14 +202,14 @@ Management of degrees of the selected centre:
 * listing and editing [types of degrees](CENTRE.DegreeTypes.en)
 * listing and editing [degrees](CENTRE.Degrees.en) of the selected centre
 
-## DEGREE
+## Degree
 
 Management of courses of the selected degree:
 
 * [information](DEGREE.Information.en) about the selected degree
 * listing and editing [courses](DEGREE.Courses.en) of the selected degree
 
-## COURSE
+## Course
 
 Information and documentation of the selected course:
 
@@ -221,7 +221,7 @@ Information and documentation of the selected course:
 * [links](COURSE.Links.en)
 * [class timetable](COURSE.Timetable.en)
 
-## ASSESSMENT
+## Assessment
 
 Evaluation of students in the selected course:
 
@@ -233,7 +233,7 @@ Evaluation of students in the selected course:
 * [exam announcements](ASSESSMENT.Announcements.en)
 * [student record card in the course](USERS.Students.en#course-record-card)
 
-## FILES
+## Files
 
 Uploading/downloading and management of files:
 
@@ -245,7 +245,7 @@ Uploading/downloading and management of files:
 * individualized [marks](FILES.Marks.en)
 * [briefcase](FILES.Briefcase.en) (personal virtual drive)
 
-## USERS
+## Users
 
 Information and management of groups and users:
 
@@ -266,7 +266,7 @@ Information and management of groups and users:
 * list of [connected users](USERS.Connected.en)
     * [last clicks in real time](USERS.Connected.en#last-clicks)
 
-## MESSAGES
+## Messages
 
 Communication between users:
 
@@ -279,7 +279,7 @@ Communication between users:
     * [messages sent](MESSAGES.Sent.en)
 * [email](MESSAGES.Email.en) to students
 
-## ANALYTICS
+## Analytics
 
 Statistics and monitoring of visits:
 
@@ -295,7 +295,7 @@ Statistics and monitoring of visits:
 * [report of use](ANALYTICS.Report.en)
 * [frequent actions](ANALYTICS.Frequent.en)
 
-## PROFILE
+## Profile
 
 Personal information of the user identified:
 
