@@ -6,17 +6,17 @@ La opción **EVALUACIÓN > Juegos** permite realizar test presenciales en el aul
 
 ## Editar
 
-Para **crear** un nuevo juego pulse en el icono _Nuevo juego_ (signo más) de la esquina superior izquierda, o en el botón _Nuevo anuncio_ de la parte inferior del recuadro. Aparecerá un formulario con los siguientes campos:
+Para **crear** un nuevo juego y añadirlo a la lista de juegos existentes pulse en el icono _Nuevo juego_ (signo más) en la esquina superior izquierda del recuadro donde se listan los juegos o en el botón _Nuevo juego_ en la parte inferior de dicho recuadro. Aparecerá un formulario con los siguientes campos:
 * **Título**. Un título para el juego (por ejemplo _Examen Tema 1_).
 * **Descripción**. Breve descripción opcional del juego.
 
-Cuando rellene los dos campos, pulse el botón _Crear juego_. Se mostrará de nuevo el recuadro de edición del título y la descripción, y un segundo recuadro para [añadir una o varias preguntas](#preguntas) al juego recién creado. El nuevo juego también se mostrará en la lista de juegos actualizada.
+Cuando rellene los dos campos, pulse el botón _Crear juego_. Se mostrará un mensaje de confirmación, el mismo recuadro de edición del título y la descripción, y un segundo recuadro para [añadir una o varias preguntas](#preguntas) al juego recién creado. El nuevo juego también se mostrará en la lista de juegos actualizada.
 
 ## Preguntas
 
-Las preguntas se toman del [banco de preguntas de test](ASSESSMENT.Tests.es#editar-preguntas-de-test). Para editar las preguntas del juego, pulse en el icono _Editar_ en la fila correspondiente a ese juego dentro de la lista de juegos. Aparecerán dos recuadros, el primero para editar el título y la descripción del juego, y el segundo para editar las preguntas.
+Las preguntas de un juego se toman del [banco de preguntas de test](ASSESSMENT.Tests.es#editar-preguntas).
 
-Para **añadir preguntas**, pulse en el icono _Añadir preguntas_ (signo más) en la esquina superior izquierda del recuadro _Preguntas_ o en el botón _Nueva pregunta_. Aparecerá un formulario **Seleccionar preguntas**, similar al de edición de preguntas de test. Seleccione uno o varios descriptores y un rango de fechas, y pulse en el botón **Mostrar preguntas**. Si existen preguntas que incluyan alguno de los descriptores seleccionados, y que hayan sido editadas en el rango de fechas indicado, se listarán a continuación. En ese listado, seleccione una o más preguntas y pulse en el botón **Añadir preguntas** para incorporarlas al juego.
+Para **añadir preguntas**, pulse en el icono _Añadir preguntas_ (signo más) en la esquina superior izquierda del recuadro _Preguntas_ o en el botón _Nueva pregunta_ en la parte inferior del recuadro. Aparecerá un formulario **Seleccionar preguntas**, similar al de [edición de preguntas de test](ASSESSMENT.Tests.es#editar-preguntas). Seleccione uno o varios descriptores y un rango de fechas, y pulse en el botón **Mostrar preguntas**. Si existen preguntas que incluyan alguno de los descriptores seleccionados, y que hayan sido editadas en el rango de fechas indicado, se listarán a continuación. En ese listado, seleccione una o más preguntas y pulse en el botón **Añadir preguntas** para incorporarlas al juego.
 
 Normalmente no querremos que las preguntas que se van a usar estén disponibles en abierto en [Evaluación > Test](ASSESSMENT.Tests.es), para ello podemos añadirles un descriptor oculto al crearlas, por ejemplo _Examen Tema 1_.
 
