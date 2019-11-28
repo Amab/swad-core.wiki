@@ -8,6 +8,7 @@ La opción **EVALUACIÓN > Juegos** permite realizar test presenciales en el aul
 
 Para **crear** un nuevo juego y añadirlo a la lista de juegos existentes pulse en el icono _Nuevo juego_ (signo más) en la esquina superior izquierda del recuadro donde se listan los juegos o en el botón _Nuevo juego_ en la parte inferior de dicho recuadro. Aparecerá un formulario con los siguientes campos:
 * **Título**. Un título para el juego (por ejemplo _Examen Tema 1_).
+* **Nota máxima**. Un número real positivo (por ejemplo _0,2_). La puntuación obtenida en una partida de este juego se escalará de tal modo que a la máxima puntuación (que coincide con el número de preguntas) le corresponderá esta nota máxima.
 * **Descripción**. Breve descripción opcional del juego.
 
 Cuando rellene los dos campos, pulse el botón _Crear juego_. Se mostrará un mensaje de confirmación, el mismo recuadro de edición del título y la descripción, y un segundo recuadro para [añadir una o varias preguntas](#preguntas) al juego recién creado. El nuevo juego también se mostrará en la lista de juegos actualizada.
@@ -34,7 +35,7 @@ Para **eliminar** un juego existente, pulse en el icono _Eliminar_ (papelera roj
 
 Para **ocultar** un juego existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** un juego oculto, pulse en el icono _Mostrar_ (ojo tachado).
 
-Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo juego](#nuevo-juego), que permite editar el título y la descripción. Cuando finalice la edición, pulse en el botón _Guardar cambios_. Si el juego no tiene [partidas](#partidas), podrá además editar sus [preguntas](#preguntas). Si ya tiene partidas, la edición de preguntas permanecerá bloqueada hasta que se eliminen todas sus partidas.
+Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo juego](#nuevo-juego), que permite editar el título, la nota máxima y la descripción. Cuando finalice la edición, pulse en el botón _Guardar cambios_. Si el juego no tiene [partidas](#partidas), podrá además editar sus [preguntas](#preguntas). Si ya tiene partidas, la edición de preguntas permanecerá bloqueada hasta que se eliminen todas sus partidas.
 
 ## Partidas
 
