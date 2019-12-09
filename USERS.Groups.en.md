@@ -11,6 +11,7 @@ The options where you can change the group selection are:
 * [ASSESSMENT > Games > Results](ASSESSMENT.Games.en#results)
 * [FILES > Homework](FILES.Homework.en#for-teachers)
 * [USERS > Students](USERS.Students.en)
+* [USERS > Teachers](USERS.Teachers.en)
 * [USERS > Attendance](USERS.Attendance.en) > Show one event
 * [USERS > Attendance > List attendance](USERS.Attendance.en#attendance-list)
 * [MESSAGES > Write](MESSAGES.Write.en)
