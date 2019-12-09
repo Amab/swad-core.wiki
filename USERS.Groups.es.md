@@ -11,6 +11,7 @@ Las opciones en las que puede cambiar la selección de grupos son:
 * [EVALUACIÓN > Juegos > Resultados](ASSESSMENT.Games.es#resultados)
 * [ARCHIVOS > Trabajos](FILES.Homework.es#para-profesores)
 * [USUARIOS > Estudiantes](USERS.Students.es)
+* [USUARIOS > Profesores](USERS.Teachers.es)
 * [USUARIOS > Asistencia](USERS.Attendance.es) > Mostrar un evento
 * [USUARIOS > Asistencia > Lista de asistencia](USERS.Attendance.es#lista-de-asistencia)
 * [MENSAJES > Redactar](MESSAGES.Write.es)
