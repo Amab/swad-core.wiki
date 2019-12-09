@@ -7,7 +7,8 @@
 If the current course has groups, in all the options where students are listed you can change the group selection and then click on **Update students** to update the list of students. By default the groups to which you belong are selected. You can join other groups in **USERS > Groups**. When selecting groups, you can click on **All groups** to activate all or deactivate all (if enabled).
 
 The options where you can change the group selection are:
-* [ASSESSMENT > Tests > Test results](ASSESSMENT.Tests.en#test-results)
+* [ASSESSMENT > Tests > Results](ASSESSMENT.Tests.en#results)
+* [ASSESSMENT > Games > Results](ASSESSMENT.Games.en#results)
 * [FILES > Homework](FILES.Homework.en#for-teachers)
 * [USERS > Students](USERS.Students.en)
 * [USERS > Attendance](USERS.Attendance.en) > Show one event
