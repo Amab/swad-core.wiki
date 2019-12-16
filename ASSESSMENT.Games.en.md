@@ -11,7 +11,7 @@ To **create** a new game and add it to the list of existing games, click on the 
 * **Maximum grade**. A positive real number (for example _0.2_). The score obtained in a match of this game will be scaled in such a way that the maximum score (which coincides with the number of questions) will correspond to this maximum grade.
 * **Description**. Brief optional description of the game.
 
-Once filled in the two fields, press the _Create game_ button. A confirmation message, the same title and description edit box, and a second box to [add one or more questions](#questions) to the newly created game will be displayed. The new game will also be displayed in the updated game list.
+Once filled in these fields, press the _Create game_ button. A confirmation message, the same title and description edit box, and a second box to [add one or more questions](#questions) to the newly created game will be displayed. The new game will also be displayed in the updated game list.
 
 ## Questions
 
