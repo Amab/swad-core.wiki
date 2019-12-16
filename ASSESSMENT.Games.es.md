@@ -11,7 +11,7 @@ Para **crear** un nuevo juego y añadirlo a la lista de juegos existentes pulse 
 * **Nota máxima**. Un número real positivo (por ejemplo _0,2_). La puntuación obtenida en una partida de este juego se escalará de tal modo que a la máxima puntuación (que coincide con el número de preguntas) le corresponderá esta nota máxima.
 * **Descripción**. Breve descripción opcional del juego.
 
-Cuando rellene los dos campos, pulse el botón _Crear juego_. Se mostrará un mensaje de confirmación, el mismo recuadro de edición del título y la descripción, y un segundo recuadro para [añadir una o varias preguntas](#preguntas) al juego recién creado. El nuevo juego también se mostrará en la lista de juegos actualizada.
+Cuando rellene estos campos, pulse el botón _Crear juego_. Se mostrará un mensaje de confirmación, el mismo recuadro de edición del título y la descripción, y un segundo recuadro para [añadir una o varias preguntas](#preguntas) al juego recién creado. El nuevo juego también se mostrará en la lista de juegos actualizada.
 
 ## Preguntas
 
