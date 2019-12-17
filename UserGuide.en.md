@@ -61,7 +61,7 @@ If you can not find your institution, centre, degree or course, you can create t
 
 ### 7. Enrol in courses
 
-When you have found or created a course, go to that course. You will know that you are in the course when you see the name of the course at the top center of the page and the first navigation tab is _COURSE_. Then click on the _USERS_ tab and inside it in the option [_Sign up_](USERS.SignUp.en). Choose the desired role (student, non-editing teacher or teacher) and confirm your request. Your application will be reviewed by a teacher or an administrator within a time frame that can range from a few minutes to a few hours. You will be notified when your enrolment is accepted. If it has been around one day after no one has reviewed your enrolment application, repeat the application or contact the teacher or administrator [by writing a message](MESSAGES.Write.en).
+When you have found or created a course, go to that course. You will know that you are in the course when you see the name of the course at the top center of the page and the second navigation tab is _COURSE_. Then click on the _USERS_ tab and inside it in the option [_Sign up_](USERS.SignUp.en). Choose the desired role (student, non-editing teacher or teacher) and confirm your request. Your application will be reviewed by a teacher or an administrator within a time frame that can range from a few minutes to a few hours. You will be notified when your enrolment is accepted. If it has been around one day after no one has reviewed your enrolment application, repeat the application or contact the teacher or administrator [by writing a message](MESSAGES.Write.en).
 
 ### 8. Accept your registration
 
