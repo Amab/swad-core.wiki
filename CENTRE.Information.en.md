@@ -11,7 +11,7 @@ The **CENTRE > Information** option displays a table with basic information abou
 * **Institution**. Institution to which the centre belongs. Editable by system administrators.
 * **Centre**. Full name of the centre. Editable by institution administrators and system administrators.
 * **Short name**. Short name of the centre. Editable by institution administrators and system administrators.
-* **Place**. Place (city, headquarters) to which the center belongs. Selectable from a drop-down [list of places]((INSTITUTION.Places.en)) by institution administrators and system administrators.
+* **Place**. Place (city, headquarters) to which the center belongs. Selectable from a drop-down [list of places](INSTITUTION.Places.en) by institution administrators and system administrators.
 * **Latitude**. In decimal degrees (real number between -90 and +90). Editable by institution administrators and system administrators.
 * **Length**. In decimal degrees (real number between -180 and +180). Editable by institution administrators and system administrators.
 * **Altitude**. In meters (real number between -413.0 and 8848). Editable by institution administrators and system administrators.
