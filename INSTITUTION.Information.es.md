@@ -22,6 +22,6 @@ La opción **INSTITUCIÓN > Información** muestra una tabla con información b�
 * **Profesores no editores**. Número actual de profesores no editores inscritos en las asignaturas de la institución.
 * **Estudiantes**. Número actual de estudiantes inscritos en las asignaturas de la institución.
 * **Usuarios en asignaturas**. Número actual de usuarios inscritos en las asignaturas de la institución.
-* **Mapa**. Mapa de la zona donde están ubicados los centros de la institución. Sólo se muestra si los administradores han introducido la [latitud y longitud](https://github.com/acanas/swad-core/wiki/CENTRE.Information.es) de al menos uno de los centros del la institución.
+* **Mapa**. Mapa de la zona donde están ubicados los centros de la institución. Sólo se muestra si los administradores han introducido la [latitud y longitud](https://github.com/acanas/swad-core/wiki/CENTRE.Information.es) de al menos uno de los centros de la institución.
 
 El icono _Imprimir_ de la esquina superior izquierda del recuadro muestra una versión imprimible de esta tabla, incluyendo un [código QR](https://es.wikipedia.org/wiki/C%C3%B3digo_QR) asociado a la institución. El icono _Logo_ de la esquina superior izquierda del recuadro permite subir un nuevo logo para la institución.
