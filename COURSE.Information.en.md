@@ -19,6 +19,7 @@ The **first box shows a table with basic information** about the course, automat
 * **Internal code**. Numerical code automatically generated when the course was created.
 * **Shortcut**. Direct link to the course inside SWAD. You can copy this link and put it in an external web page to enter directly to the course.
 * **Teachers**. Current number of teachers registered in the course.
+* **Non-editing teachers**. Current number of non-editing teachers registered in the course.
 * **Students**. Current number of students registered in the course.
 * **Indicators**. Number of quality indicators (0 to 5) fulfilled by the course, linking to [STATS > Indicators](STATS.Indicators.en).
 
