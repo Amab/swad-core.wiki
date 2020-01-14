@@ -15,12 +15,13 @@ The **COUNTRY > Information** option displays a table with basic information abo
 * **Non-editing teachers**. Current number of non-editing teachers registered in the courses of the country.
 * **Students**. Current number of students registered in the courses of the country.
 * **Users in courses**. Current number of users registered in the courses of the country.
-* **Map**. Map of the country. Not editable. Uploaded directly to the server:
+* **Map**. Map of the area where the country's centres are located. Only shown if administrators have entered the [latitude and longitude](https://github.com/acanas/swad-core/wiki/CENTRE.Information.en) of at least one of the country's centers.
+* **Image**. Map of the country. Not editable. Uploaded directly to the server:
     * Mandatory file format: _png_.
     * Recommended background: transparent.
     * Mandatory image resolution: 500x500 pixels.
 
     It should be editable by system administrators in future versions.
-* **Map attribution**. Text with image attribution for the map of the country. Editable by system administrators.
+* **Image attribution**. Text with image attribution for the map of the country. Editable by system administrators.
 
 The _Print_ icon at the top left of the box shows a printable version of this table, including a [QR code](https://en.wikipedia.org/wiki/QR_code) associated to the country.
