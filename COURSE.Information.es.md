@@ -19,6 +19,7 @@ El **primer recuadro muestra una tabla con información básica** sobre la asign
 * **Código interno**. Código numérico generado automáticamente cuando se crea la asignatura.
 * **Acceso directo**. Enlace directo a la asignatura dentro de SWAD. Puede copiar este enlace e incluirlo en una página web externa para acceder directamente a la asignatura.
 * **Profesores**. Número actual de profesores inscritos en la asignatura.
+* **Profesores no editores**. Número actual de profesores no editores inscritos en la asignatura.
 * **Estudiantes**. Número actual de estudiantes inscritos en la asignatura.
 * **Indicadores**. Número de indicadores de calidad (de 0 a 5) que cumple esta asignatura, enlazando a [ESTADÍSTICAS > Indicadores](STATS.Indicators.es).
 
