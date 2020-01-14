@@ -19,7 +19,9 @@ The **INSTITUTION > Information** option displays a table with basic information
 * **Courses**. Current number of courses in the institution.
 * **Departments**. Current number of departments in the institution.
 * **Teachers**. Current number of teachers registered in the courses of the institution.
+* **Non-editing teachers**. Current number of non-editing teachers registered in the courses of the institution.
 * **Students**. Current number of students registered in the courses of the institution.
-* **Teachers + Students**. Current number of users registered in the courses of the institution.
+* **Users in courses**. Current number of users registered in the courses of the institution.
+* **Map**. Map of the area where the institution's centres are located. Only shown if administrators have entered the [latitude and longitude](https://github.com/acanas/swad-core/wiki/CENTRE.Information.en) of at least one of the institution's centers.
 
 The _Print_ icon at the top left of the box shows a printable version of this table, including a [QR code](https://en.wikipedia.org/wiki/QR_code) associated to the institution. The _Logo_ icon at the top left of the box allows uploading a new logo for the institution.
