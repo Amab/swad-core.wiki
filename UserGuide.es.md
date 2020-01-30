@@ -169,11 +169,11 @@ Búsqueda, timeline de la red social, perfiles públicos, calendario, notificaci
 Configuración global y administración de países:
 
 * listado y edición de [países](SYSTEM.Countries.es)
-* listado de [instituciones, centros, titulaciones y asignaturas pendientes](SYSTEM.Hierarchy.es#pendientes)
-* eliminación de [asignaturas antiguas sin uso](SYSTEM.Hierarchy.es#eliminar-asignaturas-antiguas)
+* listado de [instituciones, centros, titulaciones y asignaturas pendientes](SYSTEM.Pending.es)
 * listado y edición de [banners](SYSTEM.Banners.es)
 * listado y edición de [enlaces del sistema](SYSTEM.Links.es)
 * listado y edición de [plugins](http://openswad.org/ws/)
+* eliminación de [asignaturas antiguas sin uso](SYSTEM.Maintenance.es#eliminar-asignaturas-antiguas)
 
 ## País
 
