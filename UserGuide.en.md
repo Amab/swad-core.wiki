@@ -171,11 +171,11 @@ Search, social network timeline, public profiles, calendar, notifications:
 Global configuration and administration of countries:
 
 * listing and editing [countries](SYSTEM.Countries.en)
-* list of [pending institutions, centres, degrees and courses](SYSTEM.Hierarchy.en#pending)
-* removing [old unused courses](SYSTEM.Hierarchy.en#eliminate-old-courses)
+* list of [pending institutions, centres, degrees and courses](SYSTEM.Pending.en)
 * listing and editing [banners](SYSTEM.Banners.en)
 * listing and editing [system links](SYSTEM.Links.en)
 * listing and editing [plugins](http://openswad.org/ws/)
+* removing [old unused courses](SYSTEM.Maintenance.en#eliminate-old-courses)
 
 ## Country
 
