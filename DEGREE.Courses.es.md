@@ -9,7 +9,7 @@ La opción **TITULACIÓN > Asignaturas** muestra una lista de todas las asignatu
 Cada una de las filas del listado contiene la siguiente información:
 
 * **Código institucional**: código alfanumérico de la asignatura en la institución (opcional).
-* **Año o semestre**: número de 1 a 12, o N.A. (no aplicable) si no conoce el año o si la asignatura puede cursarse en varios años/semestre.
+* **Año o semestre**: número de 1 a 12, o N.A. (no aplicable) si no conoce el año o si la asignatura puede cursarse en varios años o semestres.
 * **Asignatura**: nombre de la asignatura.
 * **Profesores**: número de profesores de la asignatura.
 * **Estudiantes**: número de estudiantes de la asignatura.
