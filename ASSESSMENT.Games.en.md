@@ -9,6 +9,14 @@ The **ASSESSMENT > Games** option allows face-to-face tests in the classroom. In
 To **create** a new game and add it to the list of existing games, click on the _New game_ icon (plus sign) in the upper left corner of the box where the games are listed, or on the _New game_ button at the bottom of that box. A form will appear with the following fields:
 * **Title**. A title for the game (for example _Exam Theme 1_).
 * **Maximum grade**. A positive real number (for example _0.2_). The score obtained in a match of this game will be scaled in such a way that the maximum score (which coincides with the number of questions) will correspond to this maximum grade.
+* **Visibility of results**. The amount of information offered to students in the results of game matches can be set selectively, by activating/deactivating each of the following check boxes:
+    * _Text of questions and answers_: The text and optional multimedia elements of both the stem and each of the options (in the case of unique or multiple choice questions) are shown.
+    * _Feedback text_: The optional feedback text written by the teachers is shown both in the stem and in each of the options (in the case of unique or multiple choice questions).
+    * _Right answers_: It shows which are the correct answers set by the teachers. The answers given by the user are always shown, they cannot be hidden.
+    * _Score of each question_: The numerical score of each of the questions is shown.
+    * _Total score_: The total numerical score is shown (sum of the scores of all questions).
+
+    This configuration will only be effective for each game match once the teachers activate the visualization of the results of the match, which is initially deactivated.
 * **Description**. Brief optional description of the game.
 
 Once filled in these fields, press the _Create game_ button. A confirmation message, the same title and description edit box, and a second box to [add one or more questions](#questions) to the newly created game will be displayed. The new game will also be displayed in the updated game list.
@@ -77,7 +85,9 @@ Each match can be interrupted, paused and resumed at any time. This means that t
 
 The results of each student in each match are stored in the database for later use as part of the assessment. Each student can see their results after finishing the match when the teacher decides.
 
-The teacher can activate or deactivate the visibility of the results in the list of matches in a game by pressing the _Hidden result_ icon (strikethrough eye) or _Visible result_ icon (eye) located to the right of each match. By default the results are hidden until the teacher makes them visible.
+The teacher can activate or deactivate the visibility of the results in the list of matches in a game by clicking on the icon _Hidden results_ (crossed out eye) or on the icon _Visible results_ (eye) located to the right of each match. By default the results are hidden until the teacher makes them visible.
+* If the results of a match are hidden (crossed out eye), the student will not be able to see any information about his/her outcome in that match, regardless of the current visibility settings of game results.
+* If the results of a match are visible (eye), the student will see more or less information according to the current visibility settings of game results.
 
 If you are a **teacher**, you can see the results of each student by clicking on the icon _Results_ (trophy symbol). Then select the students whose games you want to see, and click on the **See results of matches** button. A first list will appear where you can change the selection of games, and a second list with all the matches made for the selected games. You can see the details of each match by clicking on the icon _See game_ (on the right side of each row).
 
