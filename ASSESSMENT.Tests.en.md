@@ -241,5 +241,5 @@ By clicking the _Configure_ icon (a gear) at top left of the box, a form appears
     * _Text of questions and answers_: The text and optional multimedia elements of both the stem and each of the options (in the case of unique or multiple choice questions) are shown.
     * _Feedback text_: The optional feedback text written by the teachers is shown both in the stem and in each of the options (in the case of unique or multiple choice questions).
     * _Right answers_: It shows which are the correct answers set by the teachers. The answers given by the user are always shown, they cannot be hidden.
-    * _ Score of each question_: The numerical score of each of the questions is shown.
-    * _ Total score_: The total numerical score is shown (sum of the scores of all questions).
+    * _Score of each question_: The numerical score of each of the questions is shown.
+    * _Total score_: The total numerical score is shown (sum of the scores of all questions).
