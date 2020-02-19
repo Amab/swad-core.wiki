@@ -23,12 +23,7 @@ Once the student have finished answering the exam, he/she can optionally activat
 
 ## Feedback
 
-Once completed the test, the student may receive feedback on his/her answers and the correct answers. Teachers can choose from **five types of feedback** for the student:
-* No feedback
-* _Little_: only the total score of the test is shown
-* _Medium_: the score of each question is shown, but not the correct answer
-* _High_: the correct answer is displayed on each question
-* _Maximum_: a feedback text written by teachers is shown
+Once completed the test, the student may receive feedback on his/her answers and the correct answers. Teachers can choose the **visibility of the feedback** offered to the student.
 
 ## Grade calculation
 
@@ -242,3 +237,9 @@ By clicking the _Configure_ icon (a gear) at top left of the box, a form appears
     * _Medium_: the score of each question is shown, but not the correct answer
     * _High_: the correct answer is displayed on each question
     * _Maximum_: show feedback text
+* Choose the **visibility** of the results offered to the students in each of the following items, activating the checkbox to show the corresponding content or deactivating it to hide the content:
+    * _Text of questions and answers_: The text and optional multimedia elements of both the stem and each of the options (in the case of unique or multiple choice questions) are shown.
+    * _Feedback text_: The optional feedback text written by the teachers is shown both in the stem and in each of the options (in the case of unique or multiple choice questions).
+    * _Right answers_: It shows which are the correct answers set by the teachers. The answers given by the user are always shown, they cannot be hidden.
+    * _ Score of each question_: The numerical score of each of the questions is shown.
+    * _ Total score_: The total numerical score is shown (sum of the scores of all questions).
