@@ -9,6 +9,14 @@ La opción **EVALUACIÓN > Juegos** permite realizar test presenciales en el aul
 Para **crear** un nuevo juego y añadirlo a la lista de juegos existentes pulse en el icono _Nuevo juego_ (signo más) en la esquina superior izquierda del recuadro donde se listan los juegos o en el botón _Nuevo juego_ en la parte inferior de dicho recuadro. Aparecerá un formulario con los siguientes campos:
 * **Título**. Un título para el juego (por ejemplo _Examen Tema 1_).
 * **Nota máxima**. Un número real positivo (por ejemplo _0,2_). La puntuación obtenida en una partida de este juego se escalará de tal modo que a la máxima puntuación (que coincide con el número de preguntas) le corresponderá esta nota máxima.
+* **Visibilidad de resultados**. La cantidad de información ofrecida a los estudiantes en los resultados de las partidas del juego se puede configurar selectivamente, activando/desactivando cada una de las siguientes casillas:
+    * _Texto de preguntas y respuestas_: Se muestran el texto y los elementos multimedia opcionales tanto del enunciado como de cada una de las opciones (en el caso de preguntas de elección única o múltiple).
+    * _Texto de realimentación_: Se muestra el texto de realimentación opcional escrito por los profesores tanto en el enunciado como en cada una de las opciones (en el caso de preguntas de elección única o múltiple).
+    * _Respuestas correctas_: Se muestra cuáles son las respuestas correctas establecidas por los profesores. Las respuestas dadas por el usuario siempre se muestran, no se pueden ocultar.
+    * _Puntuación de cada pregunta_: Se muestra la puntuación numérica de cada una de las preguntas.
+    * _Puntuación total_: Se muestra la puntuación numérica total (suma de las puntuaciones de todas las preguntas).
+
+    Esta configuración sólo se hará efectiva para cada partida del juego una vez que los profesores activen la visualización de los resultados de la partida, que inicialmente se encuentra desactivada.
 * **Descripción**. Breve descripción opcional del juego.
 
 Cuando rellene estos campos, pulse el botón _Crear juego_. Se mostrará un mensaje de confirmación, el mismo recuadro de edición del título y la descripción, y un segundo recuadro para [añadir una o varias preguntas](#preguntas) al juego recién creado. El nuevo juego también se mostrará en la lista de juegos actualizada.
@@ -35,7 +43,7 @@ Para **eliminar** un juego existente, pulse en el icono _Eliminar_ (papelera roj
 
 Para **ocultar** un juego existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** un juego oculto, pulse en el icono _Mostrar_ (ojo tachado).
 
-Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo juego](#nuevo-juego), que permite editar el título, la nota máxima y la descripción. Cuando finalice la edición, pulse en el botón _Guardar cambios_. Si el juego no tiene [partidas](#partidas), podrá además editar sus [preguntas](#preguntas). Si ya tiene partidas, la edición de preguntas permanecerá bloqueada hasta que se eliminen todas sus partidas.
+Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo juego](#nuevo-juego), que permite editar el título, la nota máxima, la visibilidad de los resultados y la descripción. Cuando finalice la edición, pulse en el botón _Guardar cambios_. Si el juego no tiene [partidas](#partidas), podrá además editar sus [preguntas](#preguntas). Si ya tiene partidas, la edición de preguntas permanecerá bloqueada hasta que se eliminen todas sus partidas.
 
 ## Partidas
 
@@ -77,7 +85,9 @@ Los **estudiantes** pueden unirse a una partida seleccionándola en la lista de 
 
 Los resultados de cada estudiante en cada partida quedan almacenados en la base de datos para su uso posterior como parte de la evaluación. Cada estudiante podrá ver sus resultados tras finalizar la partida cuando el profesor lo decida.
 
-El profesor puede activar o desactivar la visibilidad de los resultados en el listado de partidas de un juego, pulsando en el icono _Resultado oculto_ (ojo tachado) o en el icono _Resultado visible_ (ojo) situados a la derecha de cada partida. Por omisión los resultados están ocultos hasta que el profesor los hace visibles.
+El profesor puede activar o desactivar la visibilidad de los resultados en el listado de partidas de un juego, pulsando en el icono _Resultados ocultos_ (ojo tachado) o en el icono _Resultados visibles_ (ojo) situados a la derecha de cada partida. Por omisión los resultados están ocultos hasta que el profesor los hace visibles.
+* Si los resultados de una partida están ocultos (ojo tachado), el estudiante no podrá ver ninguna información sobre su resultado en esa partida, independientemente de la configuración actual de visibilidad de resultados del juego.
+* Si los resultados de una partida están visibles (ojo), el estudiante verá más o menos información según la configuración actual de visibilidad de resultados del juego.
 
 Si usted es un **profesor**, puede ver los resultados de cada estudiante pulsando en el icono _Resultados_ (símbolo de un trofeo). Después seleccione los estudiantes cuyas partidas quiere ver, y pulse en el botón **Ver resultados de partidas**. Aparecerá una primera lista donde puede cambiar la selección de juegos, y una segunda lista con todas las partidas realizadas para los juegos seleccionados. Puede ver los detalles de cada partida pulsando en el icono _Ver partida_ (en la parte derecha de cada fila).
 
