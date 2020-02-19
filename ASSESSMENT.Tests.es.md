@@ -23,12 +23,7 @@ Cuando el estudiante termina de responder el examen, puede activar opcionalmente
 
 ## Realimentación
 
-Cuando se completa el test, el estudiante puede recibir realimentación sobre sus respuestas y las respuestas correctas. Los profesores pueden elegir entre **cinco grados de realimentación** para el estudiante:
-* Ninguna realimentación
-* _Poca_: sólo se muestra la puntuación total del test
-* _Media_: se muestra la puntuación de cada pregunta, pero no la respuesta correcta
-* _Alta_: se muestra la respuesta correcta en cada pregunta
-* _Máxima_: se muestra un texto de realimentación escrito por los profesores
+Cuando se completa el test, el estudiante puede recibir realimentación sobre sus respuestas y las respuestas correctas. Los profesores pueden elegir la **visibilidad de la realimentación** ofrecida al estudiante.
 
 ## Cálculo de la calificación
 
@@ -236,9 +231,9 @@ Si pulsa en el icono _Configurar_ (un engranaje) de la esquina superior izquierd
 * **Renombrar** cualquiera de los **descriptores**. Simplemente edite su nombre y pulse Intro o haga clic fuera del área de edición.
 * Fijar el mínimo, por omisión y máximo **número de preguntas** de un test de autoevaluación.
 * Fijar el **tiempo** mínimo (en segundos) entre la realización de dos exámenes consecutivos por un mismo estudiante. Este tiempo se define por pregunta, y SWAD lo multiplica por el número de preguntas del último examen. Si no ha transcurrido suficiente tiempo desde el último examen, el estudiante tendrá que esperar para hacer uno nuevo, y será informado de ello.
-* Escoger la **realimentación** ofrecida a los estudiantes entre las siguientes opciones:
-    * Ninguna realimentación
-    * _Poca_: sólo se muestra la puntuación total del test
-    * _Media_: se muestra la puntuación de cada pregunta, pero no la respuesta correcta
-    * _Alta_: se muestra la respuesta correcta en cada pregunta
-    * _Máxima_: se muestra un texto de realimentación escrito por los profesores
+* Escoger la **visibilidad** de los resultados ofrecidos a los estudiantes en cada uno de los siguientes items, activando la casilla para mostrar el contenido correspondiente o desactivándola para ocultar el contenido:
+    * _Texto de preguntas y respuestas_: Se muestran el texto y los elementos multimedia opcionales tanto del enunciado como de cada una de las opciones (en el caso de preguntas de elección única o múltiple).
+    * _Texto de realimentación_: Se muestra el texto de realimentación opcional escrito por los profesores tanto en el enunciado como en cada una de las opciones (en el caso de preguntas de elección única o múltiple).
+    * _Respuestas correctas_: Se muestra cuáles son las respuestas correctas establecidas por los profesores. Las respuestas dadas por el usuario siempre se muestran, no se pueden ocultar.
+    * _Puntuación de cada pregunta_: Se muestra la puntuación numérica de cada una de las preguntas.
+    * _Puntuación total_: Se muestra la puntuación numérica total (suma de las puntuaciones de todas las preguntas).
