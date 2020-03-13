@@ -1,4 +1,4 @@
-[English](UserGuide.en) | [**Español**](UserGuide.es)
+[Deutsch](UserGuide.de) | [Englisch](UserGuide.en) | [**Español**](UserGuide.es)
 
 # Guía del usuario de SWAD / OpenSWAD
 
