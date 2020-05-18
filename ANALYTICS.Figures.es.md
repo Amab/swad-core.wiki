@@ -23,7 +23,7 @@ Se muestra un formulario con dos menús desplegables:
     * [Recursos Educativos Abiertos (OER)](#recursos-educativos-abiertos-oer)
     * [Actividades](#actividades)
     * [Tests](#tests)
-    * [Exámenes](#exámenes)
+    * [Exámenes](#ex%C3%A1menes)
     * [Juegos](#juegos)
     * [Encuestas](#encuestas)
     * [Timeline](#timeline)
