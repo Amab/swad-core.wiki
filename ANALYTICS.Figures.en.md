@@ -23,13 +23,15 @@ A form is shown with two drop-down menus:
     * [Open Educational Resources (OER)](#open-educational-resources-oer)
     * [Assignments](#assignments)
     * [Tests](#tests)
+    * [Exams](#exams)
+    * [Games](#games)
+    * [Surveys](#surveys)
     * [Timeline](#timeline)
     * [Followed / Followers](#followed--followers)
     * [Forums](#forums)
     * [Notifications](#notifications)
     * [Notices](#notices)
     * [Messages](#messages)
-    * [Surveys](#surveys)
     * [Webs / social networks](#webs--social-networks)
     * [Language](#language)
     * [Calendar](#calendar)
@@ -192,6 +194,32 @@ For each type of answers the information is distributed in the following columns
 * Average number of times that a question has been responded
 * Average score per question (from 0 to 1)
 
+## Exams
+
+This statistic displays the following information about [exams](ASSESSMENT.Exams.en):
+
+* Number of exams
+* Number of courses with exams
+* Average number of exams per course
+
+## Games
+
+This statistic displays the following information about [games](ASSESSMENT.Games.en):
+
+* Number of games
+* Number of courses with games
+* Average number of games per course
+
+## Surveys
+
+This statistic displays the following information about [surveys](ASSESSMENT.Surveys.en):
+
+* Number of surveys
+* Number of courses with surveys
+* Average number of surveys per course
+* Average number of questions per survey
+* Number of notifications sent by email
+
 ## Timeline
 
 This statistic displays a table with information about [public activity in the timeline of the social network](SOCIAL.Timeline.en), distributed into the following columns:
@@ -298,16 +326,6 @@ The following information is shown in the five columns of the table:
 * Number of current messages not deleted
 * Number of messages deleted
 * Total number of messages
-* Number of notifications sent by email
-
-## Surveys
-
-This statistic displays the following information about [surveys](ASSESSMENT.Surveys.en):
-
-* Number of surveys
-* Number of courses with surveys
-* Average number of surveys per course
-* Average number of questions per survey
 * Number of notifications sent by email
 
 ## Webs / social networks
