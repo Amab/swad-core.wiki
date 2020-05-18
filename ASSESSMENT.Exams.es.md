@@ -37,7 +37,7 @@ Si el examen ya tiene [sesiones](#sesiones), no será posible añadir conjuntos 
 
 ## Preguntas
 
-Las preguntas de cada conjunto de preguntas se importan del [banco de preguntas]((ASSESSMENT.Questions.es).
+Las preguntas de cada conjunto de preguntas se importan del [banco de preguntas](ASSESSMENT.Questions.es).
 
 Para **añadir preguntas** a un conjunto, pulse en el icono _Añadir preguntas_ (signo más) en la esquina superior izquierda del recuadro _Preguntas_ o en el botón _Nueva pregunta_ en la parte inferior del recuadro. Aparecerá un recuadro titulado _Seleccionar preguntas_, similar al de [edición del banco de preguntas](ASSESSMENT.Questions.es#editar-preguntas). Seleccione uno o varios descriptores, uno o varios tipos de respuestas y un rango de fechas, y pulse en el botón _Mostrar preguntas_. Si existen preguntas de los tipos elegidos, que incluyan alguno de los descriptores seleccionados, y que hayan sido editadas en el rango de fechas indicado, se listarán a continuación. En el listado de preguntas, seleccione una o más preguntas y pulse en el botón _Añadir preguntas_ para incorporarlas al conjunto.
 
@@ -65,44 +65,26 @@ Una vez creado un examen, se pueden celebrar varias sesiones del mismo, por ejem
 
 ### Nueva sesión
 
-Para **crear una nueva sesión**, el profesor (o profesor no editor) tiene que ir al examen pulsando sobre su titulo. Aparece un recuadro _Sesiones_, y hay que pulsar en el icono _Nueva sesión_ (signo más) en la esquina superior izquierda, o en el botón _Nueva sesión_. Aparece un formulario para dar un nombre a la partida, que se mostrará posteriormente como título en la pantalla de la partida. El profesor también puede seleccionar si esa partida está abierta a la participación de cualquier estudiante de la asignatura o sólo a los estudiantes que pertenezcan a ciertos [grupos](USERS.Groups.es). Por último, tendrá que pulsar en el icono _Jugar_ (símbolo _play_).
+Para **crear una nueva sesión**, el profesor (o profesor no editor) tiene que ir al examen pulsando sobre su titulo. Aparece un recuadro _Sesiones_, y hay que pulsar en el icono _Nueva sesión_ (signo más) en la esquina superior izquierda, o en el botón _Nueva sesión_. Aparece un formulario para dar un nombre a la sesión, que se mostrará posteriormente como título en la pantalla del examen mostrada al estudiante. El profesor también puede seleccionar el rango de horas en el que estará abierta la sesión para que el estudiante conteste el examen, y si esa sesion está abierta a la participación de cualquier estudiante de la asignatura o sólo a los estudiantes que pertenezcan a ciertos [grupos](USERS.Groups.es). Por último, tendrá que pulsar en el botón _Crear sesión_.
 
-Un profesor no editor puede crear partidas, pero no juegos. Y sólo puede eliminar o jugar las partidas que ha creado.
+Un profesor no editor puede crear sesiones, pero no exámenes. Y sólo puede eliminar o editar las partidas que ha creado.
 
-También es posible reanudar una partida interrumpida o finalizada. Para ello, el profesor tiene que pulsar en el icono _Jugar_/_Reanudar_ (símbolo _play_ / bandera) asociado a la partida.
+## Responder examen
 
-### Funcionamiento de una partida para el profesor
+Los **estudiantes** pueden responder una examen pulsando en el título la sesión en la lista de sesiones del examen. Un estudiante sólo puede responder en una sesión si pertenece a alguno de los grupos asociados a dicha sesión.
 
-Cuando un **profesor** (o un **profesor no editor**) crea o reanuda una partida, se abre una nueva ventana en el navegador con el contenido de las preguntas y las posibles respuestas. En ese momento la salida de vídeo debería proyectarse en el aula para que sea visible por los estudiantes presentes.
+Dentro de una sesión, la plataforma genera un examen diferente para cada estudiante, manteniendo el orden original de los conjuntos de preguntas.
 
-El profesor puede pulsar en los iconos:
-* _Retroceder_
-* _Pausa_/_Reanudar_
-* _Avanzar_
-
-cuando lo estime oportuno para ir pasando por los siguientes estados de cada pregunta:
-1. **Enunciado** de la pregunta.
-2. **Enunciado y posibles respuestas** de la pregunta. Los estudiantes sólo podrán responder cuando la pregunta se encuentre en este estado y no esté en modo pausa. 
-3. **Enunciado y resultados** de la pregunta. Este estado es opcional y sólo se mostrará si el profesor activa el conmutador _Ver resultados_.
-
-En todo momento se muestran en la pantalla del profesor el tiempo total de juego de la partida y de la pregunta actual. Cuando la partida no se encuentra pausada, se muestra también el número de estudiantes que han contestado la pregunta actual y el número total de estudiantes que están jugando la partida.
-
-En principio, no hay límite de tiempo en cada uno de los estados de la pregunta, ya que es el profesor quien controla el cambio de un estado a otro. No obstante, el profesor puede pulsar en los números 60, 30 y 10 que hay junto al icono _reloj de arena_ para establecer una cuenta atrás tras la cual la partida pasa automáticamente al estado siguiente. Si el profesor desea cancelar la cuenta atrás puede pulsar en el símbolo _infinito_.
-
-Cada partida puede interrumpirse, pausarse y retomarse en cualquier momento. Esto supone que no hay problema si se pierde la conectividad con la red, si se cierra el navegador o si no da tiempo a terminar la partida en la hora de clase. Lo mismo es aplicable para los estudiantes, que pueden volver a conectarse al juego si cierran el navegador y vuelven a entrar.
-
-### Funcionamiento de una partida para el estudiante
-
-Los **estudiantes** pueden unirse a una partida seleccionándola en la lista de partidas del juego y pulsando en el icono _Jugar_ (símbolo _play_ / bandera). Un estudiante sólo puede unirse a una partida si pertenece a alguno de los grupos asociados a dicha partida. Al unirse a la partida, se abrirá una nueva ventana en el navegador en el que aparecerá el número de pregunta y varios botones para seleccionar una de las opciones. Estos botones de selección sólo se muestran en el segundo estado de la pregunta, cuando en la pantalla del aula se estén proyectando las respuestas.
+Cada vez que un estudiante cambia su respuesta a una pregunta, la respuesta se guarda en la base de datos del servidor. Si la conexión de red se pierde o si el equipo o el navegador del estudiante se bloquea, todo lo que lleva contestado hasta el momento se conserva. El estudiante podrá continuar contestando el examen desde el msimo dispositivo o desde otro si se conecta de nuevo, siempre que la sesión del examen siga abierta y dentro de plazo.
 
 ## Resultados
 
-Los resultados de cada estudiante en cada partida quedan almacenados en la base de datos para su uso posterior como parte de la evaluación. Cada estudiante podrá ver sus resultados tras finalizar la partida cuando el profesor lo decida.
+Los resultados de cada estudiante en cada sesión quedan almacenados en la base de datos para su uso posterior como parte de la evaluación. Cada estudiante podrá ver sus resultados tras finalizar la sesión cuando el profesor lo decida.
 
-El profesor puede activar o desactivar la visibilidad de los resultados en el listado de partidas de un juego, pulsando en el icono _Resultados ocultos_ (ojo tachado) o en el icono _Resultados visibles_ (ojo) situados a la derecha de cada partida. Por omisión los resultados están ocultos hasta que el profesor los hace visibles.
-* Si los resultados de una partida están ocultos (ojo tachado), el estudiante no podrá ver ninguna información sobre su resultado en esa partida, independientemente de la configuración actual de visibilidad de resultados del juego.
-* Si los resultados de una partida están visibles (ojo), el estudiante verá más o menos información según la configuración actual de visibilidad de resultados del juego.
+El profesor puede activar o desactivar la visibilidad de los resultados en el listado de sessions de un examen, pulsando en el icono _Resultados ocultos_ (ojo tachado) o en el icono _Resultados visibles_ (ojo) situados a la derecha de cada sesión. Por omisión los resultados están ocultos hasta que el profesor los hace visibles.
+* Si los resultados de una sesión están ocultos (ojo tachado), el estudiante no podrá ver ninguna información sobre su resultado en esa sesión, independientemente de la configuración actual de visibilidad de resultados del examen. Es muy recomendable mantener los resultados ocultos al menos mientras exista alguna sesión del examen que aún no haya finalizado.
+* Si los resultados de una sesión están visibles (ojo), el estudiante verá más o menos información según la configuración actual de visibilidad de resultados del examen.
 
-Si usted es un **profesor**, puede ver los resultados de cada estudiante pulsando en el icono _Resultados_ (símbolo de un trofeo). Después seleccione los estudiantes cuyas partidas quiere ver, y pulse en el botón **Ver resultados de partidas**. Aparecerá una primera lista donde puede cambiar la selección de juegos, y una segunda lista con todas las partidas realizadas para los juegos seleccionados. Puede ver los detalles de cada partida pulsando en el icono _Ver partida_ (en la parte derecha de cada fila).
+Si usted es un **profesor**, puede ver los resultados de cada estudiante pulsando en el icono _Resultados_ (símbolo de un trofeo). Después seleccione los estudiantes cuyas partidas quiere ver, y pulse en el botón **Ver resultados**. Aparecerá una primera lista donde puede cambiar la selección de exámenes, y una segunda lista con todos los resultados para los exámenes seleccionados. Puede ver los detalles de cada resultado pulsando en el icono _Resultado_ (en la parte derecha de cada fila).
 
-Si usted es un **estudiante**, puede ver sus resultados pulsando en el enlace **Resultados**. Aparecerá un lista con las partidas que usted jugó en los juegos seleccionados. Puede ver los detalles de cada partida pulsando en el icono **Ver partida** (en la parte derecha de cada fila) si el profesor lo ha permitido.
+Si usted es un **estudiante**, puede ver sus resultados pulsando en el enlace **Resultados**. Aparecerá un lista con sus resultados en los exámenes seleccionados. Puede ver los detalles de cada resultado pulsando en el icono **Resultado** (en la parte derecha de cada fila) si el profesor lo ha permitido.
