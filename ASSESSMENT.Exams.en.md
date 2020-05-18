@@ -65,44 +65,26 @@ Once an exam has been created, several sessions can be held, for example one in 
 
 ### New session
 
-To **create a new session**, the teacher (or non-editing teacher) has to go to the exam by clicking on its title. A _Sessions_ box appears, and you have to click on the _New session_ icon (plus sign) in the upper left corner, or on the _New session_ button. A form appears to give a name to the match, which will be shown later as a title on the match screen. The teacher can also select if that match is open to the participation of any student of the course or only to students belonging to certain [groups](USERS.Groups.en). Finally, you will have to click on the _Play_ icon (play symbol).
+To **create a new session**, the teacher (or non-editing teacher) has to go to the exam by clicking on its title. A _Sessions_ box appears, and you have to click on the _New session_ icon (plus sign) in the upper left corner, or on the _New session_ button. A form appears to give a name to the session, which will be shown later as a title on the session screen shown to the student. The teacher can also select the range of hours in which the session will be open for the student to answer the exam, and if that session is open to the participation of any student in the course or only to students belonging to certain [groups](USERS.Groups.en). Finally, you will have to click on the _Create session_ button.
 
-A non-editing teacher can create matches, but not games. And he/she can only delete or play the games he/she had created.
+A non-editing teacher can create sessions, but not exams. And he/she can only delete or edit the sessions he/she had created.
 
-It is also possible to resume an interrupted or finished match. To do this, the teacher has to click on the _Play_/_Resume_ icon (play / flag symbol) associated to the game.
+## Answer exam
 
-### Match operation for teachers
+**Students** can answer an exam by clicking on the session title in the exam session list. A student can only reply in a session if he/she belongs to any of the groups associated with that session.
 
-When a **teacher** (or a **non-editing teacher**) creates or resumes a match, a new window opens in the browser with the content of the questions and possible answers. At that time the video output should be projected in the classroom to be visible by the students present.
+Within a session, the platform generates a different exam for each student, maintaining the original order of the sets of questions.
 
-Teachers can click on the icons:
-* _Backward_
-* _Pause_/_Resume_
-* _Forward_
-
-when deemed appropriate to go through the following states of each question:
-1. **Question statement**.
-2. **Statement and possible answers** to the question. Students can only answer when the question is in this state and is not in pause mode.
-3. **Statement and results** of the question. This status is optional and will only be displayed if the teacher activates the _View results_ toggle.
-
-At all times, the total match time and the current question time are shown on the teacher's screen. When the match is not paused, the number of students who have answered the current question and the total number of students who are playing the match are also shown.
-
-In principle, there is no time limit in each of the states of the question, since it is the teacher who controls when the change from one state to another. However, the teacher can click on the numbers 60, 30 and 10 next to the _hourglass_ icon to establish a countdown after which the match automatically goes to the next state. If the teacher wishes to cancel the countdown, he/she can click on the _infinite_ symbol.
-
-Each match can be interrupted, paused and resumed at any time. This means that there is no problem if connectivity to the network is lost, if the browser is closed or if there is no time to finish the match at class time. The same applies to students, who can reconnect to the match if they close the browser and re-enter.
-
-### Match operation for students
-
-**Students** can join a match by selecting it in the game's match list and clicking on the _Play_ icon (play symbol / flag). A student can only join a match if he/she belongs to any of the groups associated with that match. When joining the match, a new window will open in the browser in which the question number and several buttons will appear to select one of the options. These selection buttons are only shown in the second state of the question, when the answers are being projected on the classroom screen.
+Every time a student changes their answer to a question, the answer is saved in the server database. If the network connection is lost or if the student's computer or browser is blocked, everything that has been answered so far is preserved. The student will be able to continue answering the exam from the same device or from another one if he/she connects again, as long as the exam session remains open and on time.
 
 ## Results
 
-The results of each student in each match are stored in the database for later use as part of the assessment. Each student can see their results after finishing the match when the teacher decides.
+The results of each student in each session are stored in the database for later use as part of the assessment. Each student can see their results after finishing the session when the teacher decides.
 
-The teacher can activate or deactivate the visibility of the results in the list of matches in a game by clicking on the icon _Hidden results_ (crossed out eye) or on the icon _Visible results_ (eye) located to the right of each match. By default the results are hidden until the teacher makes them visible.
-* If the results of a match are hidden (crossed out eye), the student will not be able to see any information about his/her outcome in that match, regardless of the current visibility settings of game results.
-* If the results of a match are visible (eye), the student will see more or less information according to the current visibility settings of game results.
+The teacher can activate or deactivate the visibility of the results in the list of sessions in an exam by clicking on the icon _Hidden results_ (crossed out eye) or on the icon _Visible results_ (eye) located to the right of each session. By default the results are hidden until the teacher makes them visible.
+* If the results of a session are hidden (crossed out eye), the student will not be able to see any information about his/her outcome in that session, regardless of the current visibility settings of exam results. It is highly recommended to keep the results hidden at least while there is an exam session that has not yet finished.
+* If the results of a session are visible (eye), the student will see more or less information according to the current visibility settings of exam results.
 
-If you are a **teacher**, you can see the results of each student by clicking on the icon _Results_ (trophy symbol). Then select the students whose games you want to see, and click on the **See results of matches** button. A first list will appear where you can change the selection of games, and a second list with all the matches made for the selected games. You can see the details of each match by clicking on the icon _See game_ (on the right side of each row).
+If you are a **teacher**, you can see the results of each student by clicking on the icon _Results_ (trophy symbol). Then select the students whose results you want to see, and click on the **See results** button. A first list will appear where you can change the selection of exams, and a second list with all the results for the selected exams. You can see the details of each result by clicking on the icon _Result_ (on the right side of each row).
 
-If you are a **student**, you can see your results by clicking on the icon _Results_ (trophy symbol). A list will appear with the matches you played in the selected games. You can see the details of each match by clicking on the _View match icon_ (on the right side of each row) if the teacher has allowed it.
+If you are a **student**, you can see your results by clicking on the icon _Results_ (trophy symbol). A list will appear with the results in the selected exams. You can see the details of each result by clicking on the _Result_ icon (on the right side of each row) if the teacher has allowed it.
