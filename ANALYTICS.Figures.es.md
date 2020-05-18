@@ -23,13 +23,15 @@ Se muestra un formulario con dos menús desplegables:
     * [Recursos Educativos Abiertos (OER)](#recursos-educativos-abiertos-oer)
     * [Actividades](#actividades)
     * [Tests](#tests)
+    * [Exámenes](#exámenes)
+    * [Juegos](#juegos)
+    * [Encuestas](#encuestas)
     * [Timeline](#timeline)
     * [Seguidos / Seguidores](#seguidos--seguidores)
     * [Foros](#foros)
     * [Notificaciones](#notificaciones)
     * [Avisos](#avisos)
     * [Mensajes](#mensajes)
-    * [Encuestas](#encuestas)
     * [Webs / redes sociales](#webs--redes-sociales)
     * [Idioma](#idioma)
     * [Calendario](#calendario)
@@ -192,6 +194,32 @@ Para cada tipo de respuestas la información se distribuye en las siguientes col
 * Número medio de veces que se ha respondido una pregunta
 * Puntuación media por pregunta (de 0 a 1)
 
+## Exámenes
+
+Esta estadística muestra la siguiente información sobre [exámenes](ASSESSMENT.Exams.es):
+
+* Número de exámenes
+* Número de asignaturas con exámenes
+* Número medio de exámenes por asignatura
+
+## Juegos
+
+Esta estadística muestra la siguiente información sobre [juegos](ASSESSMENT.Games.es):
+
+* Número de juegos
+* Número de asignaturas con juegos
+* Número medio de juegos por asignatura
+
+## Encuestas
+
+Esta estadística muestra la siguiente información sobre [encuestas](ASSESSMENT.Surveys.es):
+
+* Número de encuestas
+* Número de asignaturas con encuestas
+* Número medio de encuestas por asignatura
+* Número medio de preguntas por encuesta
+* Número de notificaciones enviadas por correo
+
 ## Timeline
 
 Esta estadística muestra una tabla con información sobre el [_timeline_ de la red social](SOCIAL.Timeline.es), distribuida en las siguientes columnas:
@@ -298,16 +326,6 @@ Se muestra la siguiente información en las cinco columnas de la tabla:
 * Número de mensajes actuales no eliminados
 * Número de mensajes eliminados
 * Número total de mensajes
-* Número de notificaciones enviadas por correo
-
-## Encuestas
-
-Esta estadística muestra la siguiente información sobre [encuestas](ASSESSMENT.Surveys.es):
-
-* Número de encuestas
-* Número de asignaturas con encuestas
-* Número medio de encuestas por asignatura
-* Número medio de preguntas por encuesta
 * Número de notificaciones enviadas por correo
 
 ## Webs / redes sociales
