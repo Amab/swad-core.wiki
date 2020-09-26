@@ -2,7 +2,7 @@
 
 # Mensajes recibidos
 
-La opción **COMUNICACIÓN > Recibidos** lista los mensajes recibidos (todos o aquellos que pasan un [filtro](#filtro)) ordenados desde el más reciente al más antiguo y agrupados en páginas, con 10 mensajes por página.
+La opción **COMUNICACIÓN > Mensajes > Recibidos** lista los mensajes recibidos (todos o aquellos que pasan un [filtro](#filtro)) ordenados desde el más reciente al más antiguo y agrupados en páginas, con 10 mensajes por página.
 
 En la cabecera de cada mensaje se muestra la siguiente información:
 * Un icono que indica el **estado** del mensaje para usted:
@@ -21,7 +21,7 @@ Para ver (expandir) un mensaje, pulse en su asunto (título). Cuando el mensaje 
         * Enviado y no eliminado de los mensajes enviados
         * Enviado y eliminado de los mensajes enviados
     * Foto y nombre del **remitente**
-    * Icono para **bloquear / desbloquear** al remitente. Si bloquea a un usuario, ya no recibirá ningún mensaje de ese usuario. Si ha bloqueado algún usuario, puede ver y editar la lista de usuarios bloqueados en **MENSAJES > Recibidos > Usuarios bloqueados**.
+    * Icono para **bloquear / desbloquear** al remitente. Si bloquea a un usuario, ya no recibirá ningún mensaje de ese usuario. Si ha bloqueado algún usuario, puede ver y editar la lista de usuarios bloqueados en **COMUNICACIÓN > Mensajes > Recibidos > Usuarios bloqueados**.
 * **A**: Lista de destinatarios, una fila por destinatario, con la información siguiente:
     * Icono que indica el estado del mensaje para ese destinatario:
         * No abierto (no leído) y no eliminado
