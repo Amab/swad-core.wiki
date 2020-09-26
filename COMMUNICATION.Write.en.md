@@ -1,8 +1,8 @@
-[**English**](MESSAGES.Write.en) | [Español](MESSAGES.Write.es)
+[**English**](COMMUNICATION.Write.en) | [Español](COMMUNICATION.Write.es)
 
 # Write message
 
-The **MESSAGES > Write** option allows you to write a new message to one or more users, or to reply to a [received message](MESSAGES.Received.en).
+The **COMMUNICATION > Messages > Write** option allows you to write a new message to one or more users, or to reply to a [received message](COMMUNICATION.Received.en).
 
 ## New message
 
@@ -14,4 +14,4 @@ As in other options, it is also possible to incorporate [multimedia content](Mul
 
 ## Reply
 
-To reply to a received message, go to [MESSAGES > Received](MESSAGES.Received.en), expand the message to reply, and click on the _Reply_ icon on the left of the message. This will take you to the **MESSAGES > Write** option. The default recipient is the user who sent you the original message, but you can choose other recipients by clicking on the **Show more recipients** link.
+To reply to a received message, go to [COMMUNICATION > Messages > Received](COMMUNICATION.Received.en), expand the message to reply, and click on the _Reply_ icon on the left of the message. This will take you to the **COMMUNICATION > Messages > Write** option. The default recipient is the user who sent you the original message, but you can choose other recipients by clicking on the **Show more recipients** link.
