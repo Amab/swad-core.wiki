@@ -1,8 +1,8 @@
-[English](MESSAGES.Domains.en) | [**Español**](MESSAGES.Domains.es)
+[English](START.Domains.en) | [**Español**](START.Domains.es)
 
 # Dominios de correo permitidos para notificaciones
 
-La opción **MENSAJES > Notificaciones > Dominios** lista los dominios de correo a los que está permitido enviar [notificaciones](MESSAGES.Notifications.es) por correo electrónico. Esta opción muestra una lista con tres columnas:
+La opción **INICIO > Notificaciones > Dominios** lista los dominios de correo a los que está permitido enviar [notificaciones](START.Notifications.es) por correo electrónico. Esta opción muestra una lista con tres columnas:
 * **Dominio de correo**
 * **Información** sobre el dominio
 * **Número de usuarios** cuyas direcciones de correo pertenecen a ese dominio
