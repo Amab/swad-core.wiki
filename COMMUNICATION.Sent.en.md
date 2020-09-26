@@ -2,7 +2,7 @@
 
 # Messages sent
 
-The **COMMUNICATION > Sent** option lists the sent messages (all or those that pass a [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
+The **COMMUNICATION > Messages > Sent** option lists the sent messages (all or those that pass a [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
 
 The following information is displayed in the header of each message:
 * Icon indicating the **status** of the message for you:
