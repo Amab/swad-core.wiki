@@ -1,9 +1,9 @@
-[English](MESSAGES.Announcements.en) | [**Español**](MESSAGES.Announcements.es)
+[English](COMMUNICATION.Announcements.en) | [**Español**](COMMUNICATION.Announcements.es)
 
 # Anuncios
 
-La opción **MENSAJES > Anuncios** permite a los administradores del sistema publicar anuncios globales, que se mostrarán:
-* En MENSAJES > Anuncios
+La opción **COMUNICACIÓN > Anuncios** permite a los administradores del sistema publicar anuncios globales, que se mostrarán:
+* En COMUNICACIÓN > Anuncios
 * Al [iniciar sesión](PROFILE.LogIn.es). Cuando usted se identifique (inicia sesión) y vea un anuncio, puede pulsar en el enlace _No mostrar de nuevo_ del anuncio si ya lo ha leído y no desea verlo más veces.
 
 ## Editar
@@ -19,7 +19,7 @@ Para **crear** un nuevo anuncio pulse en el icono _Nuevo anuncio_ (signo más) d
     * estudiantes
     * profesores
 
-Los anuncios existentes pueden eliminarse u ocultarse en MENSAJES > Anuncios.
+Los anuncios existentes pueden eliminarse u ocultarse en COMUNICACIÓN > Anuncios.
 
 * Para **eliminar** un anuncio existente, pulse en el icono _Eliminar_ (aspa roja) de la esquina superior izquierda del anuncio y después confirme la eliminación pulsando en el botón _Eliminar_.
 * Para **marcar** un anuncio activo **como obsoleto**, pulse en el icono _Ocultar_ (ojo) de la esquina superior izquierda del anuncio. El anuncio no se mostrará cuando los usuarios [inicien sesión](PROFILE.LogIn.es), pero aún se mostrará en MENSAJES > Anuncios en un color más claro.
