@@ -1,8 +1,8 @@
-[**English**](MESSAGES.Sent.en) | [Español](MESSAGES.Sent.es)
+[**English**](COMMUNICATION.Sent.en) | [Español](COMMUNICATION.Sent.es)
 
 # Messages sent
 
-The **MESSAGES > Sent** option lists the sent messages (all or those that pass a [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
+The **COMMUNICATION > Sent** option lists the sent messages (all or those that pass a [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
 
 The following information is displayed in the header of each message:
 * Icon indicating the **status** of the message for you:
