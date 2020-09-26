@@ -1,8 +1,8 @@
-[English](MESSAGES.Notifications.en) | [**Español**](MESSAGES.Notifications.es)
+[English](START.Notifications.en) | [**Español**](START.Notifications.es)
 
 # Notificaciones
 
-La opción **MENSAJES > Notificaciones** muestra una lista de sus notificaciones de eventos, ordenada desde la más reciente a la más antigua.
+La opción **INICIO > Notificaciones** muestra una lista de sus notificaciones de eventos, ordenada desde la más reciente a la más antigua.
 
 Para cada una de las notificaciones se muestra la siguiente información:
 * **Evento**. Tipo de evento que causó la notificación.
@@ -15,7 +15,7 @@ Antes de la lista de notificaciones pueden verse algunos de los siguientes cuatr
 * Selector (_checkbox_) **Mostrar todas**. Por omisión la lista de notificaciones sólo muestra las notificaciones no leídas. Marcar el selector _Mostrar todas_ checkbox hace que se muestren todas las notificaciones, incluyendo las que ya ha leído.
 * Enlace **Marcar todas como leídas** (mostrado sólo si hay alguna notificación sin leer). Al pulsar en este enlace, todas las notificaciones se marcarán como leídas.
 * Enlace **Preferencias**. Pulse en este enlace para ir a [PERFIL > Preferencias](PROFILE.Preferences.es#notificaciones) y ver o modificar sus preferencias sobre notificaciones.
-* Enlace **Dominios**. Pulse en este enlace para ver (y editar si es administrador del sistema) la [lista de dominios de correo electrónico permitidos para recibir notificaciones por correo electrónico](MESSAGES.Domains.es).
+* Enlace **Dominios**. Pulse en este enlace para ver (y editar si es administrador del sistema) la [lista de dominios de correo electrónico permitidos para recibir notificaciones por correo electrónico](START.Domains.es).
 
 ## Eventos
 
@@ -41,9 +41,9 @@ Estos son los eventos que pueden causar notificaciones:
     * Nuevo [seguidor](SOCIAL.Profiles.es#seguir-usuarios)
     * Nuevo [mensaje (post) en un foro](SOCIAL.Forums.es)
     * Nueva [respuesta en un foro](SOCIAL.Forums.es)
-* Pestaña [MENSAJES](UserGuide.es#mensajes)
-    * Nuevo [aviso](MESSAGES.Notices.es)
-    * Nuevo [mensaje](MESSAGES.Received.es)
+* Pestaña [COMUNICACIÓN](UserGuide.es#comunicaci%C3%93n)
+    * Nuevo [aviso](COMMUNICATION.Notices.es)
+    * Nuevo [mensaje](COMMUNICATION.Received.es)
 * Pestaña [ESTADÍSTICAS](UserGuide.es#estad%C3%8Dsticas)
     * Nueva [encuesta](STATS.Surveys.es)
 
