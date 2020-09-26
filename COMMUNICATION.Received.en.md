@@ -2,7 +2,7 @@
 
 # Messages received
 
-The **COMMUNICATION > Received** option lists the received messages (all or those that pass un [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
+The **COMMUNICATION > Messages > Received** option lists the received messages (all or those that pass un [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
 
 The following information is displayed in the header of each message:
 * Icon indicating the **status** of the message for you:
@@ -21,7 +21,7 @@ To view (expand) a message, click on its subject (title). When the message is ex
         * Sent and not removed from sent messages
         * Sent and removed from sent messages
     * **Sender**'s photo and name
-    * Icon to **ban / unban** sender. If you ban a user, you will no longer receive any messages from that user. If you have banned any user, you can view and edit the list of banned users in **COMMUNICATION > Received > Banned users**.
+    * Icon to **ban / unban** sender. If you ban a user, you will no longer receive any messages from that user. If you have banned any user, you can view and edit the list of banned users in **COMMUNICATION > Messages > Received > Banned users**.
 * **To**: List of recipients, one row per recipient, with the following information:
     * Icon indicating the status of the message for this recipient:
         * Not yet open (not read) and not removed
