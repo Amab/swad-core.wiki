@@ -61,14 +61,14 @@ Wenn Sie Ihre Einrichtung, Ihr Zentrum, Ihren Abschluss oder Ihren Kurs nicht fi
 
 ### 7. Einschreiben in Kurse
 
-Wenn Sie einen Kurs gefunden oder erstellt haben, gehen Sie zu diesem Kurs. Sie erkennen, dass Sie sich in dem Kurs befinden, wenn Sie den Namen des Kurses oben in der Mitte der Seite sehen und der zweite Navigationsreiter _KURS_ ist. Klicken Sie dann auf den _BENUTZER_ Tab und darin auf die Option [_Anmeldung_](USERS.SignUp.de). Wählen Sie die gewünschte Rolle (Student, nicht-editierender Lehrer oder Lehrer) und bestätigen Sie Ihre Anfrage. Ihre Bewerbung wird von einem Lehrer oder einem Administrator innerhalb eines Zeitrahmens, der von einigen Minuten bis zu einigen Stunden reichen kann, geprüft. Sie werden benachrichtigt, wenn Ihre Anmeldung angenommen wird. Wenn es etwa einen Tag her ist, dass niemand Ihren Einschreibungsantrag geprüft hat, wiederholen Sie den Antrag oder wenden Sie sich an den Lehrer oder Administrator [indem Sie eine Nachricht schreiben](MESSAGES.Write.en).
+Wenn Sie einen Kurs gefunden oder erstellt haben, gehen Sie zu diesem Kurs. Sie erkennen, dass Sie sich in dem Kurs befinden, wenn Sie den Namen des Kurses oben in der Mitte der Seite sehen und der zweite Navigationsreiter _KURS_ ist. Klicken Sie dann auf den _BENUTZER_ Tab und darin auf die Option [_Anmeldung_](USERS.SignUp.de). Wählen Sie die gewünschte Rolle (Student, nicht-editierender Lehrer oder Lehrer) und bestätigen Sie Ihre Anfrage. Ihre Bewerbung wird von einem Lehrer oder einem Administrator innerhalb eines Zeitrahmens, der von einigen Minuten bis zu einigen Stunden reichen kann, geprüft. Sie werden benachrichtigt, wenn Ihre Anmeldung angenommen wird. Wenn es etwa einen Tag her ist, dass niemand Ihren Einschreibungsantrag geprüft hat, wiederholen Sie den Antrag oder wenden Sie sich an den Lehrer oder Administrator [indem Sie eine Nachricht schreiben](COMMUNICATION.Write.en).
 
 ### 8. Akzeptieren Sie Ihre Anmeldung
 
-Wenn ein Lehrer oder Administrator Ihren Anmeldeantrag geprüft und bestätigt hat, erhalten Sie normalerweise eine [Benachrichtigung über die Anmeldung](MESSAGES.Notifications.en), sofern Sie diese Art der Benachrichtigung unter [PROFIL > Einstellungen > Benachrichtigungen](PROFILE.Settings.en#Benachrichtigungen) nicht deaktiviert haben.
+Wenn ein Lehrer oder Administrator Ihren Anmeldeantrag geprüft und bestätigt hat, erhalten Sie normalerweise eine [Benachrichtigung über die Anmeldung](COMMUNICATION.Notifications.en), sofern Sie diese Art der Benachrichtigung unter [PROFIL > Einstellungen > Benachrichtigungen](PROFILE.Settings.en#Benachrichtigungen) nicht deaktiviert haben.
 
 Um zu dem Kurs zu gelangen, für den Sie Ihre Anmeldung beantragt haben:
-* Sie können auf die [Benachrichtigung zur Anmeldung](MESSAGES.Notifications.en) klicken.
+* Sie können auf die [Benachrichtigung zur Anmeldung](COMMUNICATION.Notifications.en) klicken.
 * Sie können den Kurs aus dem Dropdown-Menü oben in der Mitte auswählen.
 
 Bei der Eingabe des Kurses sehen Sie eine [Nachricht mit zwei Schaltflächen, die Sie fragt, ob Sie die Anmeldung akzeptieren](USERS.SignUp.de#Anmeldung bestätigen):
@@ -271,14 +271,14 @@ Information und Verwaltung von Gruppen und Benutzern:
 
 Kommunikation zwischen Benutzern:
 
-* [globale Ankündigungen](MESSAGES.Ankündigungen.de)
-* Kurs [Mitteilungen](MESSAGES.Notices.de)
-* [Diskussionsforen](MESSAGES.Forums.de)
+* [globale Ankündigungen](COMMUNICATION.Announcements.de)
+* Kurs [Mitteilungen](COMMUNICATION.Notices.de)
+* [Diskussionsforen](COMMUNICATION.Forums.de)
 * interner Web-Messaging zwischen den Benutzern der Plattform
-    * [Nachricht schreiben](MESSAGES.Write.de)
-    * [Nachrichten erhalten](MESSAGES.Received.de)
-    * [Nachrichten gesendet](MESSAGES.Sent.de)
-* [E-Mail](MESSAGES.Email.de) an Studenten
+    * [Nachricht schreiben](COMMUNICATION.Write.de)
+    * [Nachrichten erhalten](COMMUNICATION.Received.de)
+    * [Nachrichten gesendet](COMMUNICATION.Sent.de)
+* [E-Mail](COMMUNICATION.Email.de) an Studenten
 
 ## Analytik
 
