@@ -145,7 +145,7 @@ Para llegar a una opción, debe pulsar en la pestaña correspondiente y después
 * Quinta pestaña:
     * [**Usuarios**](#usuarios): Información y gestión de grupos y usuarios
 * Sexta pestaña:
-    * [**Mensajes**](#mensajes): Comunicación entre usuarios
+    * [**Comunicación**](#comunicaci%C3%B3n): Comunicación entre usuarios
 * Séptima pestaña:
     * [**Análisis**](#an%C3%A1lisis): Estadísticas y monitorización de accesos
 * Octava pestaña:
