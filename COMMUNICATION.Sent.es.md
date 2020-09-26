@@ -1,8 +1,8 @@
-[English](MESSAGES.Sent.en) | [**Español**](MESSAGES.Sent.es)
+[English](COMMUNICATION.Sent.en) | [**Español**](COMMUNICATION.Sent.es)
 
 # Mensajes enviados
 
-La opción **MENSAJES > Enviados** lista los mensajes enviados (todos o aquellos que pasan un [filtro](#filtro)) ordenados desde el más reciente al más antiguo y agrupados en páginas, con 10 mensajes por página.
+La opción **COMUNICACIÓN > Mensajes > Enviados** lista los mensajes enviados (todos o aquellos que pasan un [filtro](#filtro)) ordenados desde el más reciente al más antiguo y agrupados en páginas, con 10 mensajes por página.
 
 En la cabecera de cada mensaje se muestra la siguiente información:
 * Un icono que indica el **estado** del mensaje para usted:
