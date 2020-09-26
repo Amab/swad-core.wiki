@@ -61,14 +61,14 @@ If you can not find your institution, centre, degree or course, you can create t
 
 ### 7. Enrol in courses
 
-When you have found or created a course, go to that course. You will know that you are in the course when you see the name of the course at the top center of the page and the second navigation tab is _COURSE_. Then click on the _USERS_ tab and inside it in the option [_Sign up_](USERS.SignUp.en). Choose the desired role (student, non-editing teacher or teacher) and confirm your request. Your application will be reviewed by a teacher or an administrator within a time frame that can range from a few minutes to a few hours. You will be notified when your enrolment is accepted. If it has been around one day after no one has reviewed your enrolment application, repeat the application or contact the teacher or administrator [by writing a message](MESSAGES.Write.en).
+When you have found or created a course, go to that course. You will know that you are in the course when you see the name of the course at the top center of the page and the second navigation tab is _COURSE_. Then click on the _USERS_ tab and inside it in the option [_Sign up_](USERS.SignUp.en). Choose the desired role (student, non-editing teacher or teacher) and confirm your request. Your application will be reviewed by a teacher or an administrator within a time frame that can range from a few minutes to a few hours. You will be notified when your enrolment is accepted. If it has been around one day after no one has reviewed your enrolment application, repeat the application or contact the teacher or administrator [by writing a message](COMMUNICATION.Write.en).
 
 ### 8. Accept your registration
 
-When a teacher or administrator has reviewed your enrolment application and confirmed it, you will normally receive a [notification of enrolment](MESSAGES.Notifications.en), provided that you have not disabled this type of notification in [PROFILE > Settings > Notifications](PROFILE.Settings.en#notifications).
+When a teacher or administrator has reviewed your enrolment application and confirmed it, you will normally receive a [notification of enrolment](COMMUNICATION.Notifications.en), provided that you have not disabled this type of notification in [PROFILE > Settings > Notifications](PROFILE.Settings.en#notifications).
 
 To go to the course in which you requested your registration:
-* You can click on the [registration notification](MESSAGES.Notifications.en).
+* You can click on the [registration notification](COMMUNICATION.Notifications.en).
 * You can select the course from the drop-down menu at the top center.
 
 When entering the course, you will see a [message asking if you accept the registration, with two buttons](USERS.SignUp.en#confirm-enrolment):
@@ -147,7 +147,7 @@ To reach an option, you must click on the corresponding tab and then on the opti
 * Sixth tab:
     * [**Social**](#social): Social network, forums, chat
 * Seventh tab:
-    * [**Messages**](#messages): Communication between users
+    * [**COMMUNICATION**](#communication): Communication between users
 * Eighth tab:
     * [**Analytics**](#analytics): Statistics and monitoring of visits
 * Ninth tab:
@@ -267,18 +267,18 @@ Information and management of groups and users:
 * list of [connected users](USERS.Connected.en)
     * [last clicks in real time](USERS.Connected.en#last-clicks)
 
-## Messages
+## Communication
 
 Communication between users:
 
-* [global announcements](MESSAGES.Announcements.en)
-* course [notices](MESSAGES.Notices.en)
-* [discussion forums](MESSAGES.Forums.en)
+* [global announcements](COMMUNICATION.Announcements.en)
+* course [notices](COMMUNICATION.Notices.en)
+* [discussion forums](COMMUNICATION.Forums.en)
 * internal web messaging between users of the platform
-    * [write message](MESSAGES.Write.en)
-    * [messages received](MESSAGES.Received.en)
-    * [messages sent](MESSAGES.Sent.en)
-* [email](MESSAGES.Email.en) to students
+    * [write message](COMMUNICATION.Write.en)
+    * [messages received](COMMUNICATION.Received.en)
+    * [messages sent](COMMUNICATION.Sent.en)
+* [email](COMMUNICATION.Email.en) to students
 
 ## Analytics
 
