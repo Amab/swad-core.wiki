@@ -1,9 +1,9 @@
-[**English**](MESSAGES.Announcements.en) | [Español](MESSAGES.Announcements.es)
+[**English**](COMMUNICATION.Announcements.en) | [Español](COMMUNICATION.Announcements.es)
 
 # Announcements
 
-The **MESSAGES > Announcements** option allows system administrators to publish global announcements, which are displayed:
-* On MESSAGES > Announcements
+The **COMMUNICATION > Announcements** option allows system administrators to publish global announcements, which are displayed:
+* On COMMUNICATION > Announcements
 * After [logging in](PROFILE.LogIn.en). When you log in, you can click on the _Do not show again_ link if you have already read it and do not want to see it again.
 
 ## Edit
@@ -19,8 +19,8 @@ To **create** a new announcement, you must click on the icon _New announcement_ 
     * students
     * teachers
 
-Existing announcements can be removed or hidden in MESSAGES > Announcements.
+Existing announcements can be removed or hidden in COMMUNICATION > Announcements.
 
 * To **remove** an existing announcement, you must click on the _Remove_ icon (red cross) in the upper left corner of the announcement and then confirm the deletion by clicking on the _Remove_ button.
-* To **mark as obsolete** an active announcement, you must click on the _Hide_ icon (eye) in the upper left corner of the announcement. The announcement will not be shown when users [log in](PROFILE.LogIn.en), but is still listed on MESSAGES > Announcements in a lighter colour.
+* To **mark as obsolete** an active announcement, you must click on the _Hide_ icon (eye) in the upper left corner of the announcement. The announcement will not be shown when users [log in](PROFILE.LogIn.en), but is still listed on COMMUNICATION > Announcements in a lighter colour.
 * To **mark as active** a obsolete announcement, you must press the _Unhide_ icon (slashed eye) in the upper left corner of the announcement. The announcement will be shown again when users [log in](PROFILE.LogIn.en) (with the exception of those users who had already indicated that they did not want to see the announcement anymore)..
