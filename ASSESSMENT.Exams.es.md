@@ -71,7 +71,7 @@ Un profesor no editor puede crear sesiones, pero no exámenes. Y sólo puede eli
 
 ## Responder examen
 
-Los **estudiantes** pueden responder una examen pulsando en el título la sesión en la lista de sesiones del examen. Un estudiante sólo puede responder en una sesión si pertenece a alguno de los grupos asociados a dicha sesión.
+Los **estudiantes** pueden responder un examen pulsando en el título la sesión en la lista de sesiones del examen. Un estudiante sólo puede responder en una sesión si pertenece a alguno de los grupos asociados a dicha sesión.
 
 Dentro de una sesión, la plataforma genera un examen diferente para cada estudiante, manteniendo el orden original de los conjuntos de preguntas.
 
