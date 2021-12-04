@@ -40,6 +40,7 @@ A form is shown with two drop-down menus:
     * [Menu](#menu)
     * [Theme](#theme)
     * [Columns](#columns)
+    * [User photos](#user-photos)
     * [Privacy](#privacy)
 
 After selecting the scope and the type of statistic, press the button _Show statistic_ to calculate and display the selected statistic.
@@ -391,6 +392,14 @@ For each of the four [layouts of columns](PROFILE.Settings.en#columns), this sta
 * Layout of columns
 * Number of users who have chosen that layout of columns
 * Percentage of users who have chosen that layout of columns
+
+## User photos
+
+For one of the four [user photo shapes](PROFILE.Settings.en#user-photos), this statistic shows information about:
+
+* Photo shape
+* Number of users who have chosen that photo shape
+* Percentage of users who have chosen this photo shape 
 
 ## Privacy
 
