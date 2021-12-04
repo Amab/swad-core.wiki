@@ -51,13 +51,13 @@ In [PROFILE > Settings](PROFILE.Settings.en) you can change your settings on lan
 
 Before creating a course, check if it already exists:
 * You can [search](Search.en) the name of the course.
-* You can navigate the hierarchy by clicking on the links at the top center: Platform > [Country](SYSTEM.Countries.en) > [Institution](COUNTRY.Institutions.en) > [Centre](INSTITUTION.Centres.en) > [Degree](CENTRE.Degrees.en) > [Course](DEGREE.Courses.en).
+* You can navigate the hierarchy by clicking on the links at the top center: Platform > [Country](SYSTEM.Countries.en) > [Institution](COUNTRY.Institutions.en) > [Center](INSTITUTION.Centers.en) > [Degree](CENTER.Degrees.en) > [Course](DEGREE.Courses.en).
 
-If you can not find your institution, centre, degree or course, you can create them:
+If you can not find your institution, center, degree or course, you can create them:
 * To create a new institution, [go to the country of the institution](SYSTEM.Countries.en) and click on [COUNTRY > Institutions > Edit](COUNTRY.Institutions.en#editing-institutions).
-* To create a new centre, [go to the institution to which that centre belongs](COUNTRY.Institutions.en) and click on [INSTITUTION > Centres > Edit](INSTITUTION.Centres.en#editing-centres).
-* To create a new degree, [go to the centre to which that institution belongs](INSTITUTION.Centres.en) and click on [CENTRE > Degrees > Edit](CENTRE.Degrees.en#editing-degrees).
-* To create a new course, [go to the degree to which that course belongs](CENTRE.Degrees.en) and click on [DEGREE > Courses > Edit](DEGREE.Courses.en#edit-courses).
+* To create a new center, [go to the institution to which that center belongs](COUNTRY.Institutions.en) and click on [INSTITUTION > Centers > Edit](INSTITUTION.Centers.en#editing-centers).
+* To create a new degree, [go to the center to which that institution belongs](INSTITUTION.Centers.en) and click on [CENTER > Degrees > Edit](CENTER.Degrees.en#editing-degrees).
+* To create a new course, [go to the degree to which that course belongs](CENTER.Degrees.en) and click on [DEGREE > Courses > Edit](DEGREE.Courses.en#edit-courses).
 
 ### 7. Enrol in courses
 
@@ -96,7 +96,7 @@ SWAD can accommodate in a single platform one, several or even thousands of educ
 * System
 * Countries
 * Institutions (universities, academies, organizations, companies,...)
-* Centres (faculties, schools, buildings,...)
+* Centers (faculties, schools, buildings,...)
 * Degrees (degrees, masters,...)
 * Courses (subjects)
 * Group types (lectures, practicals, seminars,...)
@@ -117,7 +117,7 @@ These are all available roles:
 4. _Non-editing teacher_: Teacher in current course without permission to edit 
 5. _Teacher_: Teacher in current course with permission to edit 
 6. _Degree admin_: Administrator of the current degree
-7. _Centre admin_: Administrator of the current centre
+7. _Center admin_: Administrator of the current center
 8. _Institution admin_: Administrator of the current institution
 9. _System admin_: System administrator (also known as superuser)
 
@@ -134,8 +134,8 @@ To reach an option, you must click on the corresponding tab and then on the opti
 * Second tab, one of the following 6:
     * [**System**](#system): Global configuration and administration of countries
     * [**Country**](#country): Management of institutions of the selected country
-    * [**Institution**](#institution): Management of centres of the selected institution
-    * [**Centre**](#centre): Management of degrees of the selected centre
+    * [**Institution**](#institution): Management of centers of the selected institution
+    * [**Center**](#center): Management of degrees of the selected center
     * [**Degree**](#degree): Management of courses of the selected degree
     * [**Course**](#course): Information and documentation of the selected course
 * Third tab:
@@ -159,7 +159,7 @@ Each of the options in each tab is detailed below.
 
 Search, social network timeline, public profiles, calendar, notifications:
 
-* [search](START.Search.en) institutions, centres, degrees, courses, users and documents
+* [search](START.Search.en) institutions, centers, degrees, courses, users and documents
 * [timeline](START.Timeline.en) (social network timeline)
 * users' [public profiles](START.Profiles.en)
 * academic [calendar](START.Calendar.en)
@@ -171,7 +171,7 @@ Search, social network timeline, public profiles, calendar, notifications:
 Global configuration and administration of countries:
 
 * listing and editing [countries](SYSTEM.Countries.en)
-* list of [pending institutions, centres, degrees and courses](SYSTEM.Pending.en)
+* list of [pending institutions, centers, degrees and courses](SYSTEM.Pending.en)
 * listing and editing [banners](SYSTEM.Banners.en)
 * listing and editing [system links](SYSTEM.Links.en)
 * listing and editing [plugins](http://openswad.org/ws/)
@@ -186,21 +186,21 @@ Management of institutions of the selected country:
 
 ## Institution
 
-Management of centres of the selected institution:
+Management of centers of the selected institution:
 
 * [information](INSTITUTION.Information.en) about the selected institution
-* listing and editing [centres](INSTITUTION.Centres.en) of the selected institution
+* listing and editing [centers](INSTITUTION.Centers.en) of the selected institution
 * listing and editing [departments](INSTITUTION.Departments.en) of the selected institution
 * listing and editing [places](INSTITUTION.Places.en) (headquarters or campuses) of the selected institution
 * listing and editing [holidays](INSTITUTION.Holidays.en) in the places of the selected institution
 
-## Centre
+## Center
 
-Management of degrees of the selected centre:
+Management of degrees of the selected center:
 
-* [information](CENTRE.Information.en) about the selected centre
-* listing and editing [types of degrees](CENTRE.DegreeTypes.en)
-* listing and editing [degrees](CENTRE.Degrees.en) of the selected centre
+* [information](CENTER.Information.en) about the selected center
+* listing and editing [types of degrees](CENTER.DegreeTypes.en)
+* listing and editing [degrees](CENTER.Degrees.en) of the selected center
 
 ## Degree
 
@@ -308,7 +308,7 @@ Personal information of the user identified:
 * [agenda](PROFILE.Agenda.en)
 * [account](PROFILE.Account.en) data (nickname, email, ID, [password](PROFILE.Password.en))
 * [record card](PROFILE.Record.en) with personal data
-* [institution, centre and department](PROFILE.Institution.en)
+* [institution, center and department](PROFILE.Institution.en)
 * [webs and social networks](PROFILE.Webs.en)
 * [photo](PROFILE.Photo.en)
 * personal [settings](PROFILE.Settings.en)
