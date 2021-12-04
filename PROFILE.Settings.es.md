@@ -13,6 +13,7 @@ En **PERFIL > Ajustes** puede cambiar sus preferencias sobre los siguientes elem
     * [Menú](#men%C3%BA)
     * [Tema](#tema) (colores)
     * [Columnas](#columnas)
+    * [Fotos de usuarios](#fotos-de-usuarios)
 * [Privacidad](#privacidad)
 * [Cookies](#cookies)
 * [Notificaciones](#notificaciones)
@@ -69,6 +70,13 @@ En **PERFIL > Ajustes** puede cambiar sus preferencias sobre los siguientes elem
 * Mostrar la columna derecha
 * Mostrar la columna izquierda
 * Mostrar tanto al columna izquierda como la derecha (opción por omisión)
+
+### Fotos de usuarios
+
+* Circulares (opción por omisión)
+* Elipsoidales
+* Ovaladas
+* Rectangulares
 
 ## Privacidad
 
