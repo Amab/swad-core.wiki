@@ -1,4 +1,4 @@
-[English](ASSESSMENT.Announcements.en) | [**Español**](ASSESSMENT.Announcements.es)
+[English](ASSESSMENT.Calls_for_exams.en) | [**Español**](ASSESSMENT.Calls_for_exams.es)
 
 # Convocatorias de examen
 
