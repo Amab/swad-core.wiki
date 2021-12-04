@@ -1,4 +1,4 @@
-[English](INSTITUTION.Centres.en) | [**Español**](INSTITUTION.Centres.es)
+[English](INSTITUTION.Centers.en) | [**Español**](INSTITUTION.Centers.es)
 
 # Listado de centros
 
