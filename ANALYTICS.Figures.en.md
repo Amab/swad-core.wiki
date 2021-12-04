@@ -395,7 +395,7 @@ For each of the four [layouts of columns](PROFILE.Settings.en#columns), this sta
 
 ## User photos
 
-For one of the four [user photo shapes](PROFILE.Settings.en#user-photos), this statistic shows information about:
+For each of the four [user photo shapes](PROFILE.Settings.en#user-photos), this statistic shows information about:
 
 * Photo shape
 * Number of users who have chosen that photo shape
