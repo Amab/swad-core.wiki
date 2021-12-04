@@ -56,8 +56,8 @@ Prüfen Sie vor dem Anlegen eines Kurses, ob dieser bereits existiert:
 Wenn Sie Ihre Einrichtung, Ihr Zentrum, Ihren Abschluss oder Ihren Kurs nicht finden können, können Sie diese anlegen:
 * Um eine neue Einrichtung zu erstellen, [gehen Sie zum Land der Einrichtung](SYSTEM.Länder.de) und klicken Sie auf [LAND > Einrichtungen > Bearbeiten](LAND.Einrichtungen.de#Editing-Institutionen).
 * Um ein neues Zentrum zu erstellen, [gehen Sie zu der Institution, zu der dieses Zentrum gehört](LAND.Institutionen.de) und klicken Sie auf [EINRICHTUNG > Zentren > Bearbeiten](EINRICHTUNG.Zentren.de#Editing-Zentren).
-* Um einen neuen Abschluss zu erstellen, [gehen Sie zu dem Zentrum, zu dem diese Einrichtung gehört](INSTITUTION.Centres.en) und klicken Sie auf [ZENTRUM > Abschlüsse > Bearbeiten](ZENTRUM.Abschlüsse.en#bearbeitende Abschlüsse).
-* Um einen neuen Kurs zu erstellen, [gehen Sie zu dem Grad, zu dem dieser Kurs gehört](CENTRE.Degrees.en) und klicken Sie auf [DEGREE > Courses > Edit](DEGREE.Courses.en#editing-courses).
+* Um einen neuen Abschluss zu erstellen, [gehen Sie zu dem Zentrum, zu dem diese Einrichtung gehört](INSTITUTION.Centers.en) und klicken Sie auf [ZENTRUM > Abschlüsse > Bearbeiten](ZENTRUM.Abschlüsse.en#bearbeitende Abschlüsse).
+* Um einen neuen Kurs zu erstellen, [gehen Sie zu dem Grad, zu dem dieser Kurs gehört](CENTER.Degrees.en) und klicken Sie auf [DEGREE > Courses > Edit](DEGREE.Courses.en#editing-courses).
 
 ### 7. Einschreiben in Kurse
 
@@ -189,7 +189,7 @@ Verwaltung der Institutionen des ausgewählten Landes:
 Verwaltung der Zentren der ausgewählten Einrichtung:
 
 * [information](INSTITUTION.Information.de) über die ausgewählte Einrichtung
-* Auflistung und Bearbeitung [Zentren](INSTITUTION.Centres.en) der ausgewählten Einrichtung
+* Auflistung und Bearbeitung [Zentren](INSTITUTION.Centers.en) der ausgewählten Einrichtung
 * Auflistung und Bearbeitung von [Abteilungen](INSTITUTION.Departments.de) der ausgewählten Einrichtung
 * Auflistung und Bearbeitung von [Orten](INSTITUTION.Places.en) (Hauptsitz oder Campus) der ausgewählten Einrichtung
 * Auflistung und Bearbeitung von [Feiertagen](INSTITUTION.Holidays.de) an den Orten der ausgewählten Einrichtung
@@ -198,9 +198,9 @@ Verwaltung der Zentren der ausgewählten Einrichtung:
 
 Verwaltung der Abschlüsse des ausgewählten Zentrums:
 
-* [information](CENTRE.Information.de) über das ausgewählte Zentrum
-* Auflistung und Bearbeitung [Arten von Abschlüssen](CENTRE.DegreeTypes.de)
-* Auflistung und Bearbeitung [Grade] (CENTRE.Degrees.en) des ausgewählten Zentrums
+* [information](CENTER.Information.de) über das ausgewählte Zentrum
+* Auflistung und Bearbeitung [Arten von Abschlüssen](CENTER.DegreeTypes.de)
+* Auflistung und Bearbeitung [Grade] (CENTER.Degrees.en) des ausgewählten Zentrums
 
 ## Grad
 
