@@ -1,8 +1,8 @@
-[English](CENTRE.DegreeTypes.en) | [**Español**](CENTRE.DegreeTypes.es)
+[English](CENTER.DegreeTypes.en) | [**Español**](CENTER.DegreeTypes.es)
 
 # Tipos de titulación
 
-Puede ver un listado de los tipos de titulación y el número de titulaciones de cada tipo pulsando en el icono _Tipos de titulación_ de la esquina superior izquierda de [CENTRO > Titulaciones](CENTRE.Degrees.es).
+Puede ver un listado de los tipos de titulación y el número de titulaciones de cada tipo pulsando en el icono _Tipos de titulación_ de la esquina superior izquierda de [CENTRO > Titulaciones](CENTER.Degrees.es).
 
 ## Editar
 
