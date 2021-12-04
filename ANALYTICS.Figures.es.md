@@ -40,6 +40,7 @@ Se muestra un formulario con dos menús desplegables:
     * [Menú](#men%C3%BA)
     * [Tema](#tema)
     * [Columnas](#columnas)
+    * [Fotos de usuarios](#fotos-de-usuarios)
     * [Privacidad](#privacidad)
 
 Después de seleccionar el ámbito y el tipo de estadística, pulse el botón _Mostrar estadística_ para calcular y mostrar la estadística seleccionada.
@@ -386,11 +387,19 @@ Para cada [tema (colores)](PROFILE.Settings.es#tema), esta estadística muestra 
 
 ## Columnas
 
-Para uno de los cuatro [diseños de columnas](PROFILE.Settings.es#columnas), esta estadística muestra información sobre:
+Para cada uno de los cuatro [diseños de columnas](PROFILE.Settings.es#columnas), esta estadística muestra información sobre:
 
 * Diseño de columnas
 * Número de usuarios que han elegido ese diseño de columnas
 * Porcentaje de usuarios que han elegido ese diseño de columnas
+
+## Fotos de usuarios
+
+Para uno de los cuatro [formatos de fotos de usuarios](PROFILE.Settings.es#fotos-de-usuarios), esta estadística muestra información sobre:
+
+* Formato de fotos
+* Número de usuarios que han elegido ese formato de fotos
+* Porcentaje de usuarios que han elegido ese formato de fotos
 
 ## Privacidad
 
