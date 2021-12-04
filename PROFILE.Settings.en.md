@@ -13,6 +13,7 @@ In **PROFILE > Settings** you can change your preferences on the following featu
     * [Menu](#menu)
     * [Theme](#theme) (colors)
     * [Columns](#columns)
+    * [User photos](#user-photos)
 * [Privacy](#privacy)
 * [Cookies](#cookies)
 * [Notifications](#notifications)
@@ -69,6 +70,13 @@ In **PROFILE > Settings** you can change your preferences on the following featu
 * Display right column
 * Display left column
 * Display left and right columns (default)
+
+### User photos
+
+* Circulars (default option)
+* Ellipsoidal
+* Oval
+* Rectangular
 
 ## Privacy
 
