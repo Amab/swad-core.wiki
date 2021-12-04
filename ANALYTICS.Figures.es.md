@@ -395,7 +395,7 @@ Para cada uno de los cuatro [diseños de columnas](PROFILE.Settings.es#columnas)
 
 ## Fotos de usuarios
 
-Para uno de los cuatro [formatos de fotos de usuarios](PROFILE.Settings.es#fotos-de-usuarios), esta estadística muestra información sobre:
+Para cada uno de los cuatro [formatos de fotos de usuarios](PROFILE.Settings.es#fotos-de-usuarios), esta estadística muestra información sobre:
 
 * Formato de fotos
 * Número de usuarios que han elegido ese formato de fotos
