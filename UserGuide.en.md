@@ -231,7 +231,7 @@ Evaluation of students in the selected course:
 * [self-assessment tests](ASSESSMENT.Tests.en)
 * [games](ASSESSMENT.Games.en)
 * [surveys](ASSESSMENT.Surveys.en)
-* [exam announcements](ASSESSMENT.Announcements.en)
+* [calls for exams](ASSESSMENT.Calls_for_exams.en)
 * [student record card in the course](USERS.Students.en#course-record-card)
 
 ## Files
