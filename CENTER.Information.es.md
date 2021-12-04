@@ -1,4 +1,4 @@
-[English](CENTRE.Information.en) | [**Español**](CENTRE.Information.es)
+[English](CENTER.Information.en) | [**Español**](CENTER.Information.es)
 
 # Información sobre el centro
 
