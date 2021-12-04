@@ -1,4 +1,4 @@
-[English](CENTRE.Degrees.en) | [**Español**](CENTRE.Degrees.es)
+[English](CENTER.Degrees.en) | [**Español**](CENTER.Degrees.es)
 
 # Listado de titulaciones
 
@@ -7,7 +7,7 @@ La opción **CENTRO > Titulaciones** muestra un listado de todas las titulacione
 Cada una de las filas del listado contiene las siguientes columnas:
 
 * **Titulación**: logo y nombre de la titulación.
-* **Tipo**: tipo de titulación, por ejemplo pregrado, grado o máster. Los administradores del sistema pueden editar los tipos de titulaciones pulsando en el icono [Tipos de titulación](CENTRE.DegreeTypes.es) de la esquina superior izquierda del recuadro.
+* **Tipo**: tipo de titulación, por ejemplo pregrado, grado o máster. Los administradores del sistema pueden editar los tipos de titulaciones pulsando en el icono [Tipos de titulación](CENTER.DegreeTypes.es) de la esquina superior izquierda del recuadro.
 * **Asignaturas**: número de asignaturas en la titulación.
 * **Estado**: _Nueva_ (pendiente de revisión) o _Activa_.
 
@@ -19,7 +19,7 @@ En primer lugar SWAD muestra un formulario para **crear una nueva titulación**,
 
 * Nombre breve de la titulación.
 * Nombre completo de la titulación.
-* Tipo: un selector con todos los tipos disponibles. Los administradores del sistema pueden editar los tipos de titulaciones pulsando en el icono [Tipos de titulación](CENTRE.DegreeTypes.es) de la esquina superior izquierda del recuadro.
+* Tipo: un selector con todos los tipos disponibles. Los administradores del sistema pueden editar los tipos de titulaciones pulsando en el icono [Tipos de titulación](CENTER.DegreeTypes.es) de la esquina superior izquierda del recuadro.
 * WWW: URL completa, incluyendo `http://` o `https://`
 
 Cuando un usuario crea una nueva titulación, se le asigna el estado _Nueva_, que significa "pendiente de revisión", aunque ya es completamente utilizable. Los administradores del sistema pueden visitar [PLATAFORMA > Jerarquía > Pendientes](SYSTEM.Hierarchy.es#pending) para compronar los centros con titulaciones pendientes de revisar.
