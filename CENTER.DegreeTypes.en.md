@@ -1,8 +1,8 @@
-[**English**](CENTRE.DegreeTypes.en) | [Español](CENTRE.DegreeTypes.es)
+[**English**](CENTER.DegreeTypes.en) | [Español](CENTER.DegreeTypes.es)
 
 # Types of degree
 
-You can list the types of degree and the number of degrees for each type by clicking on the _Types of degree_ icon in the upper left corner of [CENTRE > Degrees](CENTRE.Degrees.en).
+You can list the types of degree and the number of degrees for each type by clicking on the _Types of degree_ icon in the upper left corner of [CENTER > Degrees](CENTER.Degrees.en).
 
 ## Edit
 
