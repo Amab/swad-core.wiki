@@ -23,9 +23,9 @@ Once filled in these fields, press the _Create game_ button. A confirmation mess
 
 ## Questions
 
-The questions of a game are taken from the [bank of test questions](ASSESSMENT.Tests.en#edit-questions).
+The questions of a game are taken from the [bank of test questions](ASSESSMENT.Tests.en#edit-questions). Only unique-choice questions can be used in games, with any number of options between 2 and 10.
 
-To **add questions**, click on the _Add questions_ icon (plus sign) in the upper left corner of the _Questions_ box or on the _New question_ button at the bottom of the box. A box titled _Select questions_ will appear, similar to the [one for editing test questions](ASSESSMENT.Tests.en#edit-questions). Select one or more descriptors and a range of dates, and click the _Show questions_ button. If there are questions that include any of the selected descriptors, and that have been edited in the indicated date range, they will be listed then. In the list of questions, select one or more questions and click on the _Add questions_ button to add them to the game.
+To **add questions**, click on the _Add questions_ icon (plus sign) in the upper left corner of the _Questions_ box or on the _New question_ button at the bottom of the box. A box titled _Select questions_ will appear, similar to the [one for editing test questions](ASSESSMENT.Tests.en#edit-questions). Select one or more descriptors and a range of dates, and click the _Show questions_ button. If there are unique-choice questions that include any of the selected descriptors, and that have been edited in the indicated date range, they will be listed then. In the list of questions, select one or more questions and click on the _Add questions_ button to add them to the game.
 
 Normally we will not want the questions to be used to be available in open in [ASSESSMENT > Tests](ASSESSMENT.Tests.en). To prevent this, we can add a descriptor when creating or editing them, for example _Exam Theme 1_, and mark that descriptor as prohibited in [ASSESSMENT > Tests > Configure](ASSESSMENT.Tests.en#configure-tests).
 
