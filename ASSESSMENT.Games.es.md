@@ -23,9 +23,9 @@ Cuando rellene estos campos, pulse el botón _Crear juego_. Se mostrará un mens
 
 ## Preguntas
 
-Las preguntas de un juego se toman del [banco de preguntas de test](ASSESSMENT.Tests.es#editar-preguntas).
+Las preguntas de un juego se toman del [banco de preguntas de test](ASSESSMENT.Tests.es#editar-preguntas). En los juegos solo se pueden utilizar preguntas de elección única, con cualquier número de opciones entre 2 y 10.
 
-Para **añadir preguntas**, pulse en el icono _Añadir preguntas_ (signo más) en la esquina superior izquierda del recuadro _Preguntas_ o en el botón _Nueva pregunta_ en la parte inferior del recuadro. Aparecerá un recuadro titulado _Seleccionar preguntas_, similar al de [edición de preguntas de test](ASSESSMENT.Tests.es#editar-preguntas). Seleccione uno o varios descriptores y un rango de fechas, y pulse en el botón _Mostrar preguntas_. Si existen preguntas que incluyan alguno de los descriptores seleccionados, y que hayan sido editadas en el rango de fechas indicado, se listarán a continuación. En el listado de preguntas, seleccione una o más preguntas y pulse en el botón _Añadir preguntas_ para incorporarlas al juego.
+Para **añadir preguntas**, pulse en el icono _Añadir preguntas_ (signo más) en la esquina superior izquierda del recuadro _Preguntas_ o en el botón _Nueva pregunta_ en la parte inferior del recuadro. Aparecerá un recuadro titulado _Seleccionar preguntas_, similar al de [edición de preguntas de test](ASSESSMENT.Tests.es#editar-preguntas). Seleccione uno o varios descriptores y un rango de fechas, y pulse en el botón _Mostrar preguntas_. Si existen preguntas de elección única que incluyan alguno de los descriptores seleccionados, y que hayan sido editadas en el rango de fechas indicado, se listarán a continuación. En el listado de preguntas, seleccione una o más preguntas y pulse en el botón _Añadir preguntas_ para incorporarlas al juego.
 
 Normalmente no querremos que las preguntas que se van a usar estén disponibles en abierto en [EVALUACIÓN > Test](ASSESSMENT.Tests.es). Para impedirlo, podemos añadirles un descriptor al [crearlas o editarlas](ASSESSMENT.Tests.es#escribir-una-pregunta), por ejemplo _Examen Tema 1_, y marcar dicho descriptor como prohibido en [EVALUACIÓN > Test > Configurar](ASSESSMENT.Tests.es#configurar-test).
 
