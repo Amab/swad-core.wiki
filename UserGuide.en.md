@@ -214,6 +214,7 @@ Management of courses of the selected degree:
 Information and documentation of the selected course:
 
 * [information](COURSE.Information.en) about the selected course
+* [program](COURSE.Program.en) of the course
 * [teaching guide](COURSE.Guide.en) of the course
 * [syllabus](COURSE.Syllabus.en) of lectures and practicals
 * [bibliography](COURSE.Bibliography.en)
@@ -223,16 +224,17 @@ Information and documentation of the selected course:
 
 ## Assessment
 
-Evaluation of students in the selected course:
+Assessment of students in the selected course:
 
 * information on the [assessment system](ASSESSMENT.System.en)
 * [assignments](ASSESSMENT.Assignments.en)
 * [projects](ASSESSMENT.Projects.en)
+* [calls for exams](ASSESSMENT.Calls_for_exams.en)
+* [questions](ASSESSMENT.Questions.en)
 * [self-assessment tests](ASSESSMENT.Tests.en)
+* [exams](ASSESSMENT.Exams.en)
 * [games](ASSESSMENT.Games.en)
 * [surveys](ASSESSMENT.Surveys.en)
-* [calls for exams](ASSESSMENT.Calls_for_exams.en)
-* [student record card in the course](USERS.Students.en#course-record-card)
 
 ## Files
 
