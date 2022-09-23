@@ -16,9 +16,21 @@ If you are a teacher of the course, you can edit the program by clicking on the 
 * _Level Up_ (left arrow) to unindent the item.
 * _Level Down_ (right arrow) to indent the item.
 
-## Edit resources
+## Resources
 
-Under the description of each item there is a box with the list of its associated resources. In edit mode you can click the _Edit_ (pencil) icon in the upper left corner of that resource box to edit them. Next to each resource of the item the following icons will appear that allow editing:
+Under the description of each item there is a box with the list of associated resources. Each resource consists of a title and a link. The link can point to:
+
+* An **assignments** ([ASSESSMENT > Assignments](ASSESSMENT.Assignments.en))
+* An **exam call** ([ASSESSMENT > Calls](ASSESSMENT.Calls_for_exams.en))
+* An **exam** ([ASSESSMENT > Exams](ASSESSMENT.Exams.en))
+* A **game** ([ASSESSMENT > Games](ASSESSMENT.Games.en))
+* A **survey** ([ASSESSMENT > Surveys](ASSESSMENT.Surveys.en))
+* A **document** of the subject ([FILES > Documents](FILES.Documents.en))
+* A file of **marks/grades** ([FILES > Marks](FILES.Marks.en))
+* An **attendance control** event ([USERS > Attendance](USERS.Attendance.en))
+* A **thread of the forum** of users of the subject ([COMMUNICATION > Forums](COMMUNICATION.Forums.en))
+
+In edit mode you can click the _Edit_ (pencil) icon in the upper left corner of that resource box to edit them. Next to each resource of the item the following icons will appear that allow editing:
 
 * _Delete_ (red trash can) to delete the resource. The platform will request your confirmation.
 * _Hide_/_Show_ (green eye/red eye crossed out) to hide/show the resource to students.
