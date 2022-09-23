@@ -2,7 +2,7 @@
 
 # Program
 
-The option **COURSE > Program** shows the program of the selected course, which consists of a list of nested items. Each item can include a description and a list of links to different resources of the course previously created on the platform, for example documents or exams. Items are by default collapsed and can be expanded by clicking on the _Expand_ icon (triangle pointing to the right). When an item is collapsed its nested items (children) are not shown. An expanded item can be collapsed by clicking the _Collapse_ icon (downward pointing triangle).
+The option **COURSE > Program** shows the program of the selected course, which consists of a **list of nested items**. Each item can include a description and a list of links to different resources of the course previously created on the platform, for example documents or exams. Items are by default collapsed and can be expanded by clicking on the _Expand_ icon (triangle pointing to the right). When an item is collapsed its nested items (children) are not shown. An expanded item can be collapsed by clicking the _Collapse_ icon (downward pointing triangle).
 
 ## Edit
 
@@ -18,7 +18,7 @@ If you are a teacher of the course, you can edit the program by clicking on the 
 
 ## Resources
 
-Under the description of each item there is a box with the list of associated resources. Each resource consists of a title and a link. The link can point to:
+Under the description of each item there is a box with the list of associated resources. Each resource consists of a **title** and a **link**. The link can point to:
 
 * An **assignments** ([ASSESSMENT > Assignments](ASSESSMENT.Assignments.en))
 * An **exam call** ([ASSESSMENT > Calls](ASSESSMENT.Calls_for_exams.en))
@@ -29,6 +29,8 @@ Under the description of each item there is a box with the list of associated re
 * A file of **marks/grades** ([FILES > Marks](FILES.Marks.en))
 * An **attendance control** event ([USERS > Attendance](USERS.Attendance.en))
 * A **thread of the forum** of users of the subject ([COMMUNICATION > Forums](COMMUNICATION.Forums.en))
+
+### Resource edition
 
 In edit mode you can click the _Edit_ (pencil) icon in the upper left corner of that resource box to edit them. Next to each resource of the item the following icons will appear that allow editing:
 
