@@ -16,7 +16,7 @@ If you are a teacher of the course, you can edit the program by clicking on the 
 * _Level Up_ (left arrow) to unindent the item.
 * _Level Down_ (right arrow) to indent the item.
 
-## Edit Resources
+## Edit resources
 
 Under the description of each item there is a box with the list of its associated resources. In edit mode you can click the _Edit_ (pencil) icon in the upper left corner of that resource box to edit them. Next to each resource of the item the following icons will appear that allow editing:
 
