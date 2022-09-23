@@ -2,7 +2,7 @@
 
 # Temario
 
-La opción **ASIGNATURA > Temario** muestra información sobre el programa o temario de la asignatura seleccionada, tanto de **teoría** (clases teóricas) como de **prácticas** (laboratorio), y es editable por los profesores de la asignatura. Los profesores pueden forzar a los estudiantes a leer esta información activando el selector o _checkbox_ _Obligar a los estudiantes a leer esta información_.
+La opción **ASIGNATURA > Temario** muestra información sobre el temario de la asignatura seleccionada, tanto de **teoría** (clases teóricas) como de **prácticas** (laboratorio), y es editable por los profesores de la asignatura. Los profesores pueden forzar a los estudiantes a leer esta información activando el selector o _checkbox_ _Obligar a los estudiantes a leer esta información_.
 
 ### Editar
 
