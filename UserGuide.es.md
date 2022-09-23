@@ -212,8 +212,9 @@ Gestión de asignaturas de la titulación seleccionada:
 Información y documentación de la asignatura seleccionada:
 
 * [información](COURSE.Information.es) sobre la asignatura seleccionada
-* [guía académica](COURSE.Guide.es) de la asignatura
-* [programa](COURSE.Syllabus.es) de teoría y prácticas
+* [programa](COURSE.Program.es) de la asignatura
+* [guía docente](COURSE.Guide.es) de la asignatura
+* [temario](COURSE.Syllabus.es) de teoría y prácticas
 * [bibliografía](COURSE.Bibliography.es)
 * [FAQ (Frequently Asked Questions)](COURSE.FAQ.es)
 * [enlaces](COURSE.Links.es)
@@ -226,11 +227,12 @@ Evaluación de estudiantes de la asignatura seleccionada:
 * información del [sistema de evaluación](ASSESSMENT.System.es)
 * [actividades](ASSESSMENT.Assignments.es)
 * [proyectos](ASSESSMENT.Projects.es)
+* [convocatorias de examen](ASSESSMENT.Calls_for_exams.es)
+* [preguntas](ASSESSMENT.Questions.es)
 * [test de autoevaluación](ASSESSMENT.Tests.es)
+* [exámenes](ASSESSMENT.Exams.es)
 * [juegos](ASSESSMENT.Games.es)
 * [encuestas](ASSESSMENT.Surveys.es)
-* [convocatorias de examen](ASSESSMENT.Announcements.es)
-* [ficha del estudiante en la asignatura](USERS.Students.es#ficha-de-la-asignatura)
 
 ## Archivos
 
