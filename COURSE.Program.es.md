@@ -2,7 +2,7 @@
 
 # Programa
 
-La opción **ASIGNATURA > Programa** muestra el programa de la asignatura seleccionada, que consiste en una lista de items anidados. Cada ítem puede incluir una descripción y una lista de enlaces a diferentes recursos de la asignatura creados previamente en la plataforma, por ejemplo documentos o exámenes. Los items por defecto están contraídos y pueden expandirse pulsando en el icono _Expandir_ (triángulo apuntando a la derecha). Cuando un ítem está contraído no se muestran sus items anidados (hijos). Un ítem expandido puede contraerse pulsando en el icono _Contraer_ (triángulo apuntando hacia abajo).
+La opción **ASIGNATURA > Programa** muestra el programa de la asignatura seleccionada, que consiste en una **lista de items anidados**. Cada ítem puede incluir una descripción y una lista de enlaces a diferentes recursos de la asignatura creados previamente en la plataforma, por ejemplo [documentos](FILES.Documents.es) o [exámenes](ASSESSMENT.Exams.es). Los items están contraídos por defecto y pueden expandirse pulsando en el icono _Expandir_ (triángulo apuntando a la derecha). Cuando un ítem está contraído no se muestran sus items anidados (hijos). Un ítem expandido puede contraerse pulsando en el icono _Contraer_ (triángulo apuntando hacia abajo).
 
 ## Editar
 
@@ -18,7 +18,7 @@ Si es profesor de la asignatura puede editar el programa pulsando en el icono _E
 
 ## Recursos
 
-Bajo la descripción de cada ítem aparece un recuadro con la lista de recursos asociados. Cada recurso consta de un título y un enlace. El enlace puede apuntar a:
+Bajo la descripción de cada ítem aparece un recuadro con una **lista de recursos** asociados a él. Cada recurso consta de un **título** y un **enlace**. El enlace puede apuntar a:
 
 * Una **actividad** ([EVALUACIÓN > Actividades](ASSESSMENT.Assignments.es))
 * Una **convocatoria de examen** ([EVALUACIÓN > Convocatorias](ASSESSMENT.Calls_for_exams.es))
@@ -30,6 +30,7 @@ Bajo la descripción de cada ítem aparece un recuadro con la lista de recursos 
 * Un evento de **control de asistencia** ([USUARIOS > Asistencia](USERS.Attendance.es))
 * Una **hebra del foro** de usuarios de la asignatura ([COMUNICACIÓN > Foros](COMMUNICATION.Forums.es))
 
+### Edición de recursos 
 En el modo de edición puede pulsar en el icono _Editar_ (lápiz) de la esquina superior izquierda de dicho recuadro de recursos para editarlos. Junto a cada recurso del ítem aparecerán los siguientes iconos que permiten su edición:
 
 * _Eliminar_ (papelera roja) para eliminar el recurso. La plataforma solicitará su confirmación.
